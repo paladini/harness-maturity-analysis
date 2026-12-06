@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-dbeaver-cloudbeaver",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\dev-infra-dbeaver-cloudbeaver",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -41,9 +41,9 @@
     "capped": false
   },
   "score": {
-    "earned": 66,
+    "earned": 69,
     "max": 105,
-    "percent": 63
+    "percent": 66
   },
   "dimensions": [
     {
@@ -73,9 +73,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 17,
+      "earned": 20,
       "max": 20,
-      "percent": 85,
+      "percent": 100,
       "applicable": true
     },
     {
@@ -116,7 +116,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "AGENTS.md: 71 non-empty lines, 15 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "AGENTS.md: 71 non-empty lines, 12 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -387,9 +387,9 @@
       "dimension": "sensors",
       "title": "Formatter configured",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No formatter configuration detected.",
+      "earned": 3,
+      "passed": true,
+      "evidence": "prettier configuration.",
       "remediation": "Add an auto-formatter (prettier/biome, black or ruff format, gofmt/rustfmt are built-in) — formatting noise in diffs hides real agent mistakes from review.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-04",
       "severity": "error",
@@ -575,9 +575,9 @@
       "capped": false
     },
     "score": {
-      "earned": 66,
+      "earned": 69,
       "max": 105,
-      "percent": 63
+      "percent": 66
     },
     "dimensions": [
       {
@@ -607,9 +607,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 17,
+        "earned": 20,
         "max": 20,
-        "percent": 85,
+        "percent": 100,
         "applicable": true
       },
       {
@@ -650,7 +650,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "AGENTS.md: 71 non-empty lines, 15 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "AGENTS.md: 71 non-empty lines, 12 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",
@@ -921,9 +921,9 @@
         "dimension": "sensors",
         "title": "Formatter configured",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No formatter configuration detected.",
+        "earned": 3,
+        "passed": true,
+        "evidence": "prettier configuration.",
         "remediation": "Add an auto-formatter (prettier/biome, black or ruff format, gofmt/rustfmt are built-in) — formatting noise in diffs hides real agent mistakes from review.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-04",
         "severity": "error",

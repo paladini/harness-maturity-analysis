@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\semantic-router",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\semantic-router",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -112,7 +112,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "AGENTS.md: 93 non-empty lines, 24 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "AGENTS.md: 93 non-empty lines, 16 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -647,7 +647,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "AGENTS.md: 93 non-empty lines, 24 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "AGENTS.md: 93 non-empty lines, 16 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",

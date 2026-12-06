@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\octelium-octelium",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\octelium-octelium",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 48,
+    "earned": 44,
     "max": 105,
-    "percent": 46
+    "percent": 42
   },
   "dimensions": [
     {
@@ -82,9 +82,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 18,
+      "earned": 14,
       "max": 20,
-      "percent": 90,
+      "percent": 70,
       "applicable": true
     }
   ],
@@ -484,9 +484,9 @@
       "dimension": "hygiene",
       "title": "No unprotected .env files in the tree",
       "points": 4,
-      "earned": 4,
-      "passed": true,
-      "evidence": "3 .env file(s) present but covered by .gitignore.",
+      "earned": 0,
+      "passed": false,
+      "evidence": "Env file(s) tracked by git: cluster/authserver/authserver/web/package/.env.development, cluster/portal/portal/web/package/.env.development, cluster/vigil/vigil/modes/webrdp/web/package/.env.development. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 48,
+      "earned": 44,
       "max": 105,
-      "percent": 46
+      "percent": 42
     },
     "dimensions": [
       {
@@ -616,9 +616,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 18,
+        "earned": 14,
         "max": 20,
-        "percent": 90,
+        "percent": 70,
         "applicable": true
       }
     ],
@@ -1018,9 +1018,9 @@
         "dimension": "hygiene",
         "title": "No unprotected .env files in the tree",
         "points": 4,
-        "earned": 4,
-        "passed": true,
-        "evidence": "3 .env file(s) present but covered by .gitignore.",
+        "earned": 0,
+        "passed": false,
+        "evidence": "Env file(s) tracked by git: cluster/authserver/authserver/web/package/.env.development, cluster/portal/portal/web/package/.env.development, cluster/vigil/vigil/modes/webrdp/web/package/.env.development. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",

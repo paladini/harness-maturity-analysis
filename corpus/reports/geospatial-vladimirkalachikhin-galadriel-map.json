@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "/home/fernando_paladini/harness-score-retry/.cache/repos/geospatial-vladimirkalachikhin-galadriel-map",
+  "root": "/tmp/harness-score-geospatial-vladimirkalachikhin-galadriel-map.3gaLVA",
   "truncated": false,
   "verdicts": {
     "maturity": {

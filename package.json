@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "corpus:run": "node corpus/run.mjs",
+    "corpus:run:parallel": "node corpus/run-parallel.mjs",
+    "corpus:run:linux-fallback": "node corpus/run-linux-fallback.mjs",
     "corpus:history": "node corpus/record-history.mjs",
     "corpus:discover-ai": "node corpus/discover-ai.mjs",
     "corpus:build": "node corpus/build-results.mjs",

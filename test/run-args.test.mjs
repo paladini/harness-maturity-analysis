@@ -23,12 +23,13 @@ describe('parseArgs', () => {
     expect(parseArgs(['--only']).only).toBeNull();
   });
 
-  it('enables cache pruning only as an explicit option', () => {
+  it('enables cache pruning for partial and full runs only as an explicit option', () => {
     expect(parseArgs(['--only', 'a,b', '--prune-cache'])).toEqual({
       only: new Set(['a', 'b']),
       skip: null,
       pruneCache: true,
     });
+    expect(parseArgs(['--prune-cache']).pruneCache).toBe(true);
     expect(parseArgs([]).pruneCache).toBe(false);
   });
 });

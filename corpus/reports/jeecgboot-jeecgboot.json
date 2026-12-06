@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\jeecgboot-jeecgboot",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\jeecgboot-jeecgboot",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -490,7 +490,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "Unignored env file(s): jeecgboot-vue3/.env, jeecgboot-vue3/.env.development, jeecgboot-vue3/.env.docker.",
+      "evidence": "Env file(s) tracked by git: jeecgboot-vue3/.env, jeecgboot-vue3/.env.development, jeecgboot-vue3/.env.docker. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -1024,7 +1024,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "Unignored env file(s): jeecgboot-vue3/.env, jeecgboot-vue3/.env.development, jeecgboot-vue3/.env.docker.",
+        "evidence": "Env file(s) tracked by git: jeecgboot-vue3/.env, jeecgboot-vue3/.env.development, jeecgboot-vue3/.env.docker. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",
