@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "date": "2026-12-06",
   "toolVersion": "harness-score@1.12.3",
-  "runId": "scanner-refresh-1-12-1",
+  "runId": "scanner-refresh-1-12-3",
   "entries": [
     {
       "name": "harness-score",
