@@ -2,7 +2,7 @@
 // Pinned-clone + harness-score scan runner. Zero dependencies, same invariant
 // as harness-score itself: given the same manifest, this produces the same
 // reports, byte for byte (module the machine-local `root` path).
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHistorySnapshot, writeHistorySnapshot } from './lib/history.mjs';
@@ -21,6 +21,17 @@ export function parseArgs(argv) {
   const skipIdx = argv.indexOf('--skip');
   const skip = skipIdx >= 0 && argv[skipIdx + 1] ? new Set(argv[skipIdx + 1].split(',')) : null;
   return { only, skip, pruneCache: argv.includes('--prune-cache') };
+}
+
+export function normalizeReportRoot(report, cacheAlias, cacheRealPath) {
+  if (typeof report.root !== 'string') return report;
+  const alias = path.resolve(cacheAlias);
+  const realPath = path.resolve(cacheRealPath);
+  const aliasPrefix = `${alias}${path.sep}`;
+  if (report.root.startsWith(aliasPrefix)) {
+    report.root = `${realPath}${report.root.slice(alias.length)}`;
+  }
+  return report;
 }
 
 // Guards the script body so vitest can import parseArgs (and, in principle,
@@ -50,7 +61,11 @@ if (isMain) {
       process.stdout.write(`  ${reused ? 'cache hit' : 'fetched'} @ ${entry.commit.slice(0, 12)}\n`);
 
       const scanTarget = entry.scanSubpath ? path.join(dest, entry.scanSubpath) : dest;
-      const report = runHarnessScore(manifest.toolVersion, scanTarget);
+      const report = normalizeReportRoot(
+        runHarnessScore(manifest.toolVersion, scanTarget),
+        CACHE_DIR,
+        realpathSync(CACHE_DIR),
+      );
 
       writeFileSync(
         path.join(REPORTS_DIR, `${entry.name}.json`),
