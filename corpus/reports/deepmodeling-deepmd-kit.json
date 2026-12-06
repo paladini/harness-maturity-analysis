@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\deepmodeling-deepmd-kit",
   "truncated": false,
@@ -397,7 +397,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 1284 test file(s), e.g. doc/test/index.rst.",
+      "evidence": "Found 1282 test file(s), e.g. doc/test/index.rst.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -931,7 +931,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 1284 test file(s), e.g. doc/test/index.rst.",
+        "evidence": "Found 1282 test file(s), e.g. doc/test/index.rst.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

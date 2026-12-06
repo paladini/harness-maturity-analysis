@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-serenedb-serenedb",
   "truncated": false,
@@ -398,7 +398,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 2926 test file(s), e.g. apps/serene-docs-search/packages/backend/test/ask.test.ts.",
+      "evidence": "Found 2924 test file(s), e.g. apps/serene-docs-search/packages/backend/test/ask.test.ts.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -932,7 +932,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 2926 test file(s), e.g. apps/serene-docs-search/packages/backend/test/ask.test.ts.",
+        "evidence": "Found 2924 test file(s), e.g. apps/serene-docs-search/packages/backend/test/ask.test.ts.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

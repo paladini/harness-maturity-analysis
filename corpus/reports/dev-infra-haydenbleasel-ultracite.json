@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-haydenbleasel-ultracite",
   "truncated": false,
@@ -42,17 +42,17 @@
     "capped": false
   },
   "score": {
-    "earned": 67,
+    "earned": 66,
     "max": 105,
-    "percent": 64
+    "percent": 63
   },
   "dimensions": [
     {
       "id": "context",
       "title": "Context & Guides",
-      "earned": 9,
+      "earned": 8,
       "max": 20,
-      "percent": 45,
+      "percent": 40,
       "applicable": true
     },
     {
@@ -180,9 +180,9 @@
       "dimension": "context",
       "title": "README present",
       "points": 1,
-      "earned": 1,
-      "passed": true,
-      "evidence": "README.md found at repository root.",
+      "earned": 0,
+      "passed": false,
+      "evidence": "No README.md at repository root.",
       "remediation": "Add a README.md — agents (and humans) use it as the first orientation document.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-07",
       "severity": "error",
@@ -533,7 +533,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Scanned 5 harness file(s); no credential signatures.",
+      "evidence": "Scanned 4 harness file(s); no credential signatures.",
       "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
       "severity": "error",
@@ -576,17 +576,17 @@
       "capped": false
     },
     "score": {
-      "earned": 67,
+      "earned": 66,
       "max": 105,
-      "percent": 64
+      "percent": 63
     },
     "dimensions": [
       {
         "id": "context",
         "title": "Context & Guides",
-        "earned": 9,
+        "earned": 8,
         "max": 20,
-        "percent": 45,
+        "percent": 40,
         "applicable": true
       },
       {
@@ -714,9 +714,9 @@
         "dimension": "context",
         "title": "README present",
         "points": 1,
-        "earned": 1,
-        "passed": true,
-        "evidence": "README.md found at repository root.",
+        "earned": 0,
+        "passed": false,
+        "evidence": "No README.md at repository root.",
         "remediation": "Add a README.md — agents (and humans) use it as the first orientation document.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-07",
         "severity": "error",
@@ -1067,7 +1067,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Scanned 5 harness file(s); no credential signatures.",
+        "evidence": "Scanned 4 harness file(s); no credential signatures.",
         "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
         "severity": "error",

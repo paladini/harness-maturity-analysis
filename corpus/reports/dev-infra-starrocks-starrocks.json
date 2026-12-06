@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-starrocks-starrocks",
   "truncated": false,
@@ -41,9 +41,9 @@
     "capped": false
   },
   "score": {
-    "earned": 66,
+    "earned": 69,
     "max": 108,
-    "percent": 61
+    "percent": 64
   },
   "dimensions": [
     {
@@ -89,9 +89,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 17,
+      "earned": 20,
       "max": 23,
-      "percent": 74,
+      "percent": 87,
       "applicable": true
     }
   ],
@@ -168,7 +168,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Oversized rules: fe/AGENTS.md",
+      "evidence": "Oversized rules: fe/AGENTS.md, fe/CLAUDE.md",
       "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
       "severity": "error",
@@ -564,9 +564,9 @@
       "dimension": "hygiene",
       "title": "MCP config uses env interpolation for credentials",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": ".mcp.json has credential-shaped field(s) not using ${VAR} interpolation.",
+      "earned": 3,
+      "passed": true,
+      "evidence": ".mcp.json: valid, and any credential-shaped fields use ${VAR} interpolation.",
       "remediation": "Reference credential-shaped values in MCP config via ${ENV_VAR} interpolation instead of literals — this rewards deliberate, safe tool-access configuration.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-08",
       "severity": "error",
@@ -583,9 +583,9 @@
       "capped": false
     },
     "score": {
-      "earned": 66,
+      "earned": 69,
       "max": 108,
-      "percent": 61
+      "percent": 64
     },
     "dimensions": [
       {
@@ -631,9 +631,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 17,
+        "earned": 20,
         "max": 23,
-        "percent": 74,
+        "percent": 87,
         "applicable": true
       }
     ],
@@ -710,7 +710,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Oversized rules: fe/AGENTS.md",
+        "evidence": "Oversized rules: fe/AGENTS.md, fe/CLAUDE.md",
         "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
         "severity": "error",
@@ -1106,9 +1106,9 @@
         "dimension": "hygiene",
         "title": "MCP config uses env interpolation for credentials",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": ".mcp.json has credential-shaped field(s) not using ${VAR} interpolation.",
+        "earned": 3,
+        "passed": true,
+        "evidence": ".mcp.json: valid, and any credential-shaped fields use ${VAR} interpolation.",
         "remediation": "Reference credential-shaped values in MCP config via ${ENV_VAR} interpolation instead of literals — this rewards deliberate, safe tool-access configuration.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-08",
         "severity": "error",

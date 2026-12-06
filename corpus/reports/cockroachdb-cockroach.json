@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\cockroachdb-cockroach",
   "truncated": false,
@@ -41,9 +41,9 @@
     "capped": false
   },
   "score": {
-    "earned": 82,
+    "earned": 85,
     "max": 108,
-    "percent": 76
+    "percent": 79
   },
   "dimensions": [
     {
@@ -89,9 +89,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 17,
+      "earned": 20,
       "max": 23,
-      "percent": 74,
+      "percent": 87,
       "applicable": true
     }
   ],
@@ -564,9 +564,9 @@
       "dimension": "hygiene",
       "title": "MCP config uses env interpolation for credentials",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": ".cursor/mcp.json is not valid JSON.",
+      "earned": 3,
+      "passed": true,
+      "evidence": ".cursor/mcp.json, .mcp.json: valid, and any credential-shaped fields use ${VAR} interpolation.",
       "remediation": "Reference credential-shaped values in MCP config via ${ENV_VAR} interpolation instead of literals — this rewards deliberate, safe tool-access configuration.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-08",
       "severity": "error",
@@ -584,9 +584,9 @@
       "capped": false
     },
     "score": {
-      "earned": 82,
+      "earned": 85,
       "max": 108,
-      "percent": 76
+      "percent": 79
     },
     "dimensions": [
       {
@@ -632,9 +632,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 17,
+        "earned": 20,
         "max": 23,
-        "percent": 74,
+        "percent": 87,
         "applicable": true
       }
     ],
@@ -1107,9 +1107,9 @@
         "dimension": "hygiene",
         "title": "MCP config uses env interpolation for credentials",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": ".cursor/mcp.json is not valid JSON.",
+        "earned": 3,
+        "passed": true,
+        "evidence": ".cursor/mcp.json, .mcp.json: valid, and any credential-shaped fields use ${VAR} interpolation.",
         "remediation": "Reference credential-shaped values in MCP config via ${ENV_VAR} interpolation instead of literals — this rewards deliberate, safe tool-access configuration.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-08",
         "severity": "error",

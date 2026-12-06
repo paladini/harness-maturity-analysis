@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
-  "root": "/home/fernando_paladini/.local/share/codex-harness-corpus-refresh-1-10-0/repos/predidit-kazumi",
+  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\predidit-kazumi",
   "truncated": false,
   "verdicts": {
     "maturity": {

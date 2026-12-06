@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "runId": "scanner-refresh-1-12-1",
+  "toolVersion": "harness-score@1.12.1",
+  "runDate": "2026-12-06",
+  "environment": "Ubuntu-24.04 (WSL2)",
+  "execution": "corpus/run.mjs with exact pinned commits; retries followed Windows checkout failures",
+  "reports": [
+    {
+      "name": "aidlearning-framework",
+      "commit": "84d0676baffa905c12189959480c9a1bb14619a6",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "045c10fe5f8461e40436a2a6595cd2d96e91f3a500bb64bcd9088f37c0244156"
+    },
+    {
+      "name": "cap-n-proud-robogarden",
+      "commit": "802f2daafcd11131f89395bd9858f7d65e1f5bca",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "3630922260b68266a1eba6d5ead7d9fa748f69624221c845ac2c2edb23ad2d79"
+    },
+    {
+      "name": "ccxt",
+      "commit": "f0aca06eb7482f083bed8406fadfcc0c05e45b1c",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "24bcb13cbc61490e6c04ce930cc14ceb0a9129e6863c0910b280cc0f12bc6aa0"
+    },
+    {
+      "name": "dennissergeev-octant",
+      "commit": "edbf3ae1e576dacc42480cf3c7e9801528db4104",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "ef445899695515adb064d1f42e54bb6f1845a624402b41d717ad5f682832e5b7"
+    },
+    {
+      "name": "dev-infra-claimed-framework-claimed",
+      "commit": "d86da9298ebe92f5a13332a48056b4e11e2d801b",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "fa2a790014d44b16ee5894824bd1f7bbfe753fcc0bdc40d97115911f92679ada"
+    },
+    {
+      "name": "dev-infra-covenantsql-covenantsql",
+      "commit": "ce1b3c0121e193a61e3558e8175c8e831b1c2057",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "501552bbe118e3621a5051a982422b9c6f5dacdd24784ec17fd018ca667f82c4"
+    },
+    {
+      "name": "dev-infra-flipkart-incubator-astra",
+      "commit": "092804a9f9abb3e019c60479e2968b01a76f4ea3",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "4246b60ca305e019c38261d151f9d3998e129480f15059ca1a6569d65d02801e"
+    },
+    {
+      "name": "dev-infra-mergesort-boutique",
+      "commit": "3474aa1d931c17ddcd099285b26b513b36b6969b",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "b4cbdde0b91d7886f52979b0039fda8b310855b1e4c6d824aa94cafa53758453"
+    },
+    {
+      "name": "dev-infra-nhost-nhost",
+      "commit": "a37f8cce0d7c033c1435869ec216a4cf83f10d7f",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "5b835ecb9df88ff04eaeec53f7941c1e99667dbe348584775a0c7542e91154b9"
+    },
+    {
+      "name": "dev-infra-orange-cyberdefense-grepmarx",
+      "commit": "35c491e8e7865b377082c61ed37336f7019b09f9",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "1aa6a613508c453870bfe2fc7731764155e2274ff82795b98294a0277764c103"
+    },
+    {
+      "name": "dev-infra-screwdriver-cd-screwdriver",
+      "commit": "5773fa90284c516c0b1b21bd8b178fe8c47b93ce",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "b33f72582a78d4e22e555aebdb76f18d2c2aca00b968bf0c70c6e5d85fba3547"
+    },
+    {
+      "name": "dev-infra-shakacode-react-on-rails",
+      "commit": "9fe6fc5b46b0e8f3266cccc240aa50383d26b931",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "d967fe7745e3ef7b32857cc73ca2761be3df61259b0236b3ec2b85dbf7488ea3"
+    },
+    {
+      "name": "dev-infra-ubicloud-ubicloud",
+      "commit": "fad16215cbf0b392ab5b9cfc8e4a4c7df382ac28",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "b4c2b38b01c4817f4986ae72578db60de7c85b4adb4efcc1e123bbd109d73f7e"
+    },
+    {
+      "name": "eiszapfen2000-tgda",
+      "commit": "d78a551e9baead24d006d0714eecb445e1c19722",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "d85bf05da0787af13d245ebfdaf2bbb1d17f9361bd02678f482c07fa4b09b97e"
+    },
+    {
+      "name": "envoyproxy-envoy",
+      "commit": "744a11b5bea643b80f002e8d4020c89e04cea62a",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "913141574e0066ee773d9dcfd545388a98e5cd8534bc00589fd1285c92b25e59"
+    },
+    {
+      "name": "fuellabs-fuels-ts",
+      "commit": "b3f37c91aca4aa9d5e4c0d3967f66237190826ea",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "ceeec375b97ce2d4083444c38f1fb99ea12bc80dfa7a47e646deb9adb660947b"
+    },
+    {
+      "name": "game-ai-ejbejaranosai-ai4vj",
+      "commit": "50f522bff47fd7a0c5ef82788d6a3ebde9c70045",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "e1808f096a6ee557b66cf48fe5fe4a53a65cdce124a711ade707ca9c34f6b7a3"
+    },
+    {
+      "name": "geospatial-awesome-spectral-indices-awesome-spectral-indices",
+      "commit": "dad4f08014fee3d784327985c72d42592842cf5d",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "dd2a4191bd1af4111dac147a97dcc0a582fc146af3f488af2e1c83589f3822b4"
+    },
+    {
+      "name": "geospatial-ethz-asl-maplab",
+      "commit": "0b4868efeb292851d71f98d31a1e6bb40ebb244b",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "15c704b804aceb09c3d2b5ce5449c88f668766b7e5ebbbcf36319645c0157468"
+    },
+    {
+      "name": "geospatial-mapforge-org-mapforge",
+      "commit": "99d1469c2b71ce1673bcc8bd9e9f082814e7b8e0",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "57edf4fc55bfbd8960a2fa36b3652dba8c1f94dbcd38400a224380654c04f79d"
+    },
+    {
+      "name": "geospatial-mapmint-mapmint",
+      "commit": "79b4221a795d3093a0d6ec51def0c1c0b3156fef",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "51c34551fe0746837c513920a29033def65eb935469bcb57e10abc63608f186d"
+    },
+    {
+      "name": "geospatial-merlos-mapcache",
+      "commit": "fbc0f644578d7ac109313f8ca472cb2c31cb414a",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "48f64b89999df617623526d444cdab60bf1e1f35819eec307e59c719dbcd64b5"
+    },
+    {
+      "name": "geospatial-opengeos-nasa-cmr-stac",
+      "commit": "a26fe75c354b0d49e3952191b929a7064e2f4574",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "28fa2899fd4914c5195fb70da8e8b605c4c8912f388f30ed48d6a7ae4d9fb588"
+    },
+    {
+      "name": "geospatial-osucartography-adaptive-composite-map-projections",
+      "commit": "bba9686faa2699c6b5b2ed1400a229d937e52f1f",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "de96753fde4c4a8d1e807911dd495db31f3a5bf4160e3001ded271888f36f451"
+    },
+    {
+      "name": "geospatial-pmlrsg-gisportal",
+      "commit": "6988ebe635dbcf803a974583c8bcac77f20b5b79",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "9c86ef4aac01d8e252211f5d3910f965de13d2668b361e6158e9de4c91cb75bb"
+    },
+    {
+      "name": "geospatial-vladimirkalachikhin-galadriel-map",
+      "commit": "3214c4a2087d5bf5d7f30916a993d79dfcc24124",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "fffc601fe755de89ba4d3e73597c8a73ca4db6d8525cf93bbacf86a2aba83432"
+    },
+    {
+      "name": "geospatial-wq-wq",
+      "commit": "c13e1394146a5a61c84f8134001efd102f85a14d",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "179fff4873c719a79f390ac08a64da35310799f38aacfb4ed2e75174c4e17ac9"
+    },
+    {
+      "name": "google-research-google-research",
+      "commit": "5b381db4139c3cbf25cc9a698c5fe9754215fae2",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "cd498be3b7aeb33b88fad9b79b1d633801203f02135cdc03fb793a24ffe73294"
+    },
+    {
+      "name": "gopiashokan-potato-disease-classification-using-deep-learning",
+      "commit": "08cf5efd03f1294cef92018e700b9f24915cc000",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "dcf3dbb5283a6b4e85779d83045eff666e09984e222af4cb9649578b564104c2"
+    },
+    {
+      "name": "influxdata-influxdb",
+      "commit": "06200ef96ba82c5f6727e5038a83af8e722c6875",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "ac8be4f592e510b5def1d99718393f3dc69e780eeb9dd258df5ca4df746d189e"
+    },
+    {
+      "name": "jedarden-gribtract",
+      "commit": "9445b8bc86d9435682dadc44ca9fea3bc0efcb80",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "ffbd5d26695ab8eea92a3a2c901324da487394fd1c6488b08f326a095f89b7b7"
+    },
+    {
+      "name": "jinghuazhao-inf",
+      "commit": "6216cc1c046c9a01deffa1e05c72558afb6e28f7",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "bcd45eadcfee80f01bcf57ce225102cfc2d6c50b151f9a359aeabaeaa72b3bc6"
+    },
+    {
+      "name": "juanfont-headscale",
+      "commit": "a8d6f5be81e578a078001b908e41611ec03ce69e",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "c36ba6c7663251f0430dd4ae4ed72cad7c7905e4f7a431fb5e8efd6232da8648"
+    },
+    {
+      "name": "kazulagi-plantfem",
+      "commit": "2abebf4028f89251dbf06ccb6c92570598869a77",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "0311cbaefd9212384d4aa03f5a02c41c62ac4790d784488010b2e66c91f5dd89"
+    },
+    {
+      "name": "lejubila-pigardenweb",
+      "commit": "3ed1930207d59d72de49fd8877880fe4d30592c2",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "fe75bdb6fa2170bf1de78e9ab1f242fafdff517d3f3a44786226101ac2df0bad"
+    },
+    {
+      "name": "liyupi-codefather",
+      "commit": "24587506abdee3f4257a873fed8e18163d925670",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "6720f6db842909cb094a00003510ec715d139fa7ff2346d6421fb3ed49f70aae"
+    },
+    {
+      "name": "mlin-genomicsqlite",
+      "commit": "eb9bd7b227cab21bbe8950b1b5232c8cc6b1afd3",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "e9a3bba96b1d040b462e982a6b35ec22f54758e2d4ef2f8ab5706c03839184f9"
+    },
+    {
+      "name": "raga-ai-hub-ragaai-catalyst",
+      "commit": "ab67893310891140211280a496402003e52cdab5",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "88908cc03298188f681cecc737045877435d131a7a4425658d83e4846df03c74"
+    },
+    {
+      "name": "vgteam-vg",
+      "commit": "ce79f1283b2eaee639d2d50ccc92f17c9cda17b9",
+      "environment": "Ubuntu-24.04",
+      "toolVersion": "1.12.1",
+      "reportSha256": "6b03e80c904b221b6e04f54477cf913dafac32da4e097a315cf152269c7d0c2e"
+    }
+  ]
+}

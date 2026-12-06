@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\browser-use-browser-harness",
   "truncated": false,
@@ -31,15 +31,14 @@
     "index": 1,
     "name": "Documented",
     "nextLevelGaps": [
-      "context ≥ 60%",
-      "skills ≥ 30% or hooks ≥ 30%"
+      "context ≥ 60%"
     ],
     "capped": false
   },
   "score": {
-    "earned": 42,
+    "earned": 47,
     "max": 105,
-    "percent": 40
+    "percent": 45
   },
   "dimensions": [
     {
@@ -53,9 +52,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 4,
+      "earned": 9,
       "max": 17,
-      "percent": 24,
+      "percent": 53,
       "applicable": true
     },
     {
@@ -214,9 +213,9 @@
       "dimension": "skills",
       "title": "Skills declare name and description",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills missing name/description frontmatter: skills/browser-harness/SKILL.md",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 1 skill(s) declare name and description.",
       "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
       "severity": "error",
@@ -240,9 +239,9 @@
       "dimension": "skills",
       "title": "Skill descriptions are trigger-worthy",
       "points": 2,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills with short/missing descriptions: skills/browser-harness/SKILL.md",
+      "earned": 2,
+      "passed": true,
+      "evidence": "All 1 skill description(s) are ≥40 characters.",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -566,15 +565,14 @@
       "index": 1,
       "name": "Documented",
       "nextLevelGaps": [
-        "context ≥ 60%",
-        "skills ≥ 30% or hooks ≥ 30%"
+        "context ≥ 60%"
       ],
       "capped": false
     },
     "score": {
-      "earned": 42,
+      "earned": 47,
       "max": 105,
-      "percent": 40
+      "percent": 45
     },
     "dimensions": [
       {
@@ -588,9 +586,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 4,
+        "earned": 9,
         "max": 17,
-        "percent": 24,
+        "percent": 53,
         "applicable": true
       },
       {
@@ -749,9 +747,9 @@
         "dimension": "skills",
         "title": "Skills declare name and description",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills missing name/description frontmatter: skills/browser-harness/SKILL.md",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 1 skill(s) declare name and description.",
         "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
         "severity": "error",
@@ -775,9 +773,9 @@
         "dimension": "skills",
         "title": "Skill descriptions are trigger-worthy",
         "points": 2,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills with short/missing descriptions: skills/browser-harness/SKILL.md",
+        "earned": 2,
+        "passed": true,
+        "evidence": "All 1 skill description(s) are ≥40 characters.",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

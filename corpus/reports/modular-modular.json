@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\modular-modular",
   "truncated": false,
@@ -39,17 +39,17 @@
     "capped": false
   },
   "score": {
-    "earned": 62,
+    "earned": 65,
     "max": 105,
-    "percent": 59
+    "percent": 62
   },
   "dimensions": [
     {
       "id": "context",
       "title": "Context & Guides",
-      "earned": 17,
+      "earned": 20,
       "max": 20,
-      "percent": 85,
+      "percent": 100,
       "applicable": true
     },
     {
@@ -112,9 +112,9 @@
       "dimension": "context",
       "title": "Agent context file is substantive",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "AGENTS.md: 1 non-empty lines, 0 headings (needs ≥20 lines and ≥2 headings).",
+      "earned": 3,
+      "passed": true,
+      "evidence": "AGENTS.md: 205 non-empty lines, 45 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -573,17 +573,17 @@
       "capped": false
     },
     "score": {
-      "earned": 62,
+      "earned": 65,
       "max": 105,
-      "percent": 59
+      "percent": 62
     },
     "dimensions": [
       {
         "id": "context",
         "title": "Context & Guides",
-        "earned": 17,
+        "earned": 20,
         "max": 20,
-        "percent": 85,
+        "percent": 100,
         "applicable": true
       },
       {
@@ -646,9 +646,9 @@
         "dimension": "context",
         "title": "Agent context file is substantive",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "AGENTS.md: 1 non-empty lines, 0 headings (needs ≥20 lines and ≥2 headings).",
+        "earned": 3,
+        "passed": true,
+        "evidence": "AGENTS.md: 205 non-empty lines, 45 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",

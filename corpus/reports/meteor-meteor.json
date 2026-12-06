@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\meteor-meteor",
   "truncated": false,
@@ -398,7 +398,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 1315 test file(s), e.g. .github/scripts/__tests__/inactive-issues.test.js.",
+      "evidence": "Found 1311 test file(s), e.g. .github/scripts/__tests__/inactive-issues.test.js.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -932,7 +932,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 1315 test file(s), e.g. .github/scripts/__tests__/inactive-issues.test.js.",
+        "evidence": "Found 1311 test file(s), e.g. .github/scripts/__tests__/inactive-issues.test.js.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

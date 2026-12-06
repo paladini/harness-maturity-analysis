@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\disler-claude-code-hooks-multi-agent-observability",
   "truncated": false,
@@ -42,17 +42,17 @@
     "capped": false
   },
   "score": {
-    "earned": 69,
+    "earned": 72,
     "max": 105,
-    "percent": 66
+    "percent": 69
   },
   "dimensions": [
     {
       "id": "context",
       "title": "Context & Guides",
-      "earned": 14,
+      "earned": 17,
       "max": 20,
-      "percent": 70,
+      "percent": 85,
       "applicable": true
     },
     {
@@ -141,9 +141,9 @@
       "dimension": "context",
       "title": "Rules have valid frontmatter",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Rules missing usable frontmatter: apps/server/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 2 rule(s) declare usable frontmatter.",
       "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
       "severity": "error",
@@ -156,7 +156,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "2 rule(s): 1 path-scoped, 0 always-on.",
+      "evidence": "2 rule(s): 2 path-scoped, 0 always-on.",
       "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
       "severity": "error",
@@ -424,7 +424,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
       "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
       "severity": "error",
@@ -585,17 +585,17 @@
       "capped": false
     },
     "score": {
-      "earned": 69,
+      "earned": 72,
       "max": 105,
-      "percent": 66
+      "percent": 69
     },
     "dimensions": [
       {
         "id": "context",
         "title": "Context & Guides",
-        "earned": 14,
+        "earned": 17,
         "max": 20,
-        "percent": 70,
+        "percent": 85,
         "applicable": true
       },
       {
@@ -684,9 +684,9 @@
         "dimension": "context",
         "title": "Rules have valid frontmatter",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Rules missing usable frontmatter: apps/server/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 2 rule(s) declare usable frontmatter.",
         "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
         "severity": "error",
@@ -699,7 +699,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "2 rule(s): 1 path-scoped, 0 always-on.",
+        "evidence": "2 rule(s): 2 path-scoped, 0 always-on.",
         "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
         "severity": "error",
@@ -967,7 +967,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
         "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
         "severity": "error",

@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\posthog-posthog",
   "truncated": false,
@@ -171,7 +171,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Oversized rules: packages/quill/packages/primitives/AGENTS.md, posthog/clickhouse/migrations/AGENTS.md",
+      "evidence": "Oversized rules: packages/quill/packages/primitives/AGENTS.md, packages/quill/packages/primitives/CLAUDE.md, posthog/clickhouse/migrations/AGENTS.md, posthog/clickhouse/migrations/CLAUDE.md",
       "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
       "severity": "error",
@@ -707,7 +707,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Oversized rules: packages/quill/packages/primitives/AGENTS.md, posthog/clickhouse/migrations/AGENTS.md",
+        "evidence": "Oversized rules: packages/quill/packages/primitives/AGENTS.md, packages/quill/packages/primitives/CLAUDE.md, posthog/clickhouse/migrations/AGENTS.md, posthog/clickhouse/migrations/CLAUDE.md",
         "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
         "severity": "error",

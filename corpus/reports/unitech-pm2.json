@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\unitech-pm2",
   "truncated": false,
@@ -395,7 +395,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 494 test file(s), e.g. modules/pm2-axon-rpc/test/index.js.",
+      "evidence": "Found 492 test file(s), e.g. modules/pm2-axon-rpc/test/index.js.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -929,7 +929,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 494 test file(s), e.g. modules/pm2-axon-rpc/test/index.js.",
+        "evidence": "Found 492 test file(s), e.g. modules/pm2-axon-rpc/test/index.js.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

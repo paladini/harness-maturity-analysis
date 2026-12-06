@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\game-ai-ludeme-ludiiexampleai",
   "truncated": false,
@@ -408,7 +408,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
       "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
       "severity": "error",
@@ -942,7 +942,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
         "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
         "severity": "error",

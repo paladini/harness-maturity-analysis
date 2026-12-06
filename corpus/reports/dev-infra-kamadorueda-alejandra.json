@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-kamadorueda-alejandra",
   "truncated": false,
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 32,
+    "earned": 36,
     "max": 105,
-    "percent": 30
+    "percent": 34
   },
   "dimensions": [
     {
@@ -74,9 +74,9 @@
     {
       "id": "ci",
       "title": "CI Feedback",
-      "earned": 0,
+      "earned": 4,
       "max": 14,
-      "percent": 0,
+      "percent": 29,
       "applicable": true
     },
     {
@@ -406,9 +406,9 @@
       "dimension": "ci",
       "title": "CI pipeline configured",
       "points": 4,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+      "earned": 4,
+      "passed": true,
+      "evidence": "Found: buildkite.yaml.",
       "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
       "severity": "error",
@@ -421,7 +421,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "No CI configuration to inspect.",
+      "evidence": "CI configuration does not appear to run tests.",
       "remediation": "Make CI execute the test suite (npm test, pytest, go test…) so no agent-authored change can merge without the sensors firing.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-02",
       "severity": "error",
@@ -434,7 +434,7 @@
       "points": 3,
       "earned": 0,
       "passed": false,
-      "evidence": "No CI configuration to inspect.",
+      "evidence": "CI configuration does not appear to run lint or type checks.",
       "remediation": "Add lint and typecheck steps to CI — cheap computational sensors belong on every push (\"keep quality left\").",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-03",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 32,
+      "earned": 36,
       "max": 105,
-      "percent": 30
+      "percent": 34
     },
     "dimensions": [
       {
@@ -608,9 +608,9 @@
       {
         "id": "ci",
         "title": "CI Feedback",
-        "earned": 0,
+        "earned": 4,
         "max": 14,
-        "percent": 0,
+        "percent": 29,
         "applicable": true
       },
       {
@@ -940,9 +940,9 @@
         "dimension": "ci",
         "title": "CI pipeline configured",
         "points": 4,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+        "earned": 4,
+        "passed": true,
+        "evidence": "Found: buildkite.yaml.",
         "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
         "severity": "error",
@@ -955,7 +955,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "No CI configuration to inspect.",
+        "evidence": "CI configuration does not appear to run tests.",
         "remediation": "Make CI execute the test suite (npm test, pytest, go test…) so no agent-authored change can merge without the sensors firing.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-02",
         "severity": "error",
@@ -968,7 +968,7 @@
         "points": 3,
         "earned": 0,
         "passed": false,
-        "evidence": "No CI configuration to inspect.",
+        "evidence": "CI configuration does not appear to run lint or type checks.",
         "remediation": "Add lint and typecheck steps to CI — cheap computational sensors belong on every push (\"keep quality left\").",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-03",
         "severity": "error",

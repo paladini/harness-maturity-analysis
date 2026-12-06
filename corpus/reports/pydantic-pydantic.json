@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\pydantic-pydantic",
   "truncated": false,
@@ -402,7 +402,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 358 test file(s), e.g. pydantic-core/tests/__init__.py.",
+      "evidence": "Found 357 test file(s), e.g. pydantic-core/tests/__init__.py.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -936,7 +936,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 358 test file(s), e.g. pydantic-core/tests/__init__.py.",
+        "evidence": "Found 357 test file(s), e.g. pydantic-core/tests/__init__.py.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",
