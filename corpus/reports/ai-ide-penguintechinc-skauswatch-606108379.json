@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-penguintechinc-skauswatch-606108379",
   "truncated": false,
@@ -25,10 +25,7 @@
   },
   "gate": "maturity",
   "detectedHarnesses": [
-    "claude-code",
-    "cline",
-    "copilot",
-    "opencode"
+    "claude-code"
   ],
   "level": {
     "index": 1,
@@ -39,9 +36,9 @@
     "capped": false
   },
   "score": {
-    "earned": 78,
+    "earned": 74,
     "max": 105,
-    "percent": 74
+    "percent": 70
   },
   "dimensions": [
     {
@@ -55,9 +52,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 4,
+      "earned": 0,
       "max": 17,
-      "percent": 24,
+      "percent": 0,
       "applicable": true
     },
     {
@@ -127,7 +124,7 @@
       "points": 4,
       "earned": 4,
       "passed": true,
-      "evidence": "Found 21 rule(s) (claude-code): .claude/rules/containers.md, .claude/rules/database.md, .claude/rules/development-rules.md, …",
+      "evidence": "Found 2 rule(s) (claude-code): darwin/CLAUDE.md, icebox/CLAUDE.md",
       "remediation": "Add at least one rule file for your AI tool (e.g. .cursor/rules/*.mdc, .windsurf/rules/*.md, .cline/rules/*.md, .devin/rules/*.md, .github/instructions/*.instructions.md, or .rules) or a nested AGENTS.md/CLAUDE.md in a subdirectory, stating the project non-negotiables.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-03",
       "severity": "error",
@@ -140,7 +137,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "All 21 rule(s) declare usable frontmatter.",
+      "evidence": "All 2 rule(s) declare usable frontmatter.",
       "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
       "severity": "error",
@@ -153,7 +150,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "21 rule(s): 2 path-scoped, 19 always-on.",
+      "evidence": "2 rule(s): 2 path-scoped, 0 always-on.",
       "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
       "severity": "error",
@@ -166,7 +163,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "All 21 rule(s) are ≤500 lines.",
+      "evidence": "All 2 rule(s) are ≤500 lines.",
       "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
       "severity": "error",
@@ -203,9 +200,9 @@
       "dimension": "skills",
       "title": "At least one agent skill defined",
       "points": 4,
-      "earned": 4,
-      "passed": true,
-      "evidence": "Found 16 skill(s) (claude-code): .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, …",
+      "earned": 0,
+      "passed": false,
+      "evidence": "No SKILL.md under .cursor/skills/, .claude/skills/, .cline/skills/, .devin/skills/, .opencode/skills/, .github/skills/, .agents/skills/, or a plugin skills/ directory at the scan root.",
       "remediation": "Create a SKILL.md under your tool skills directory (.cursor/skills/, .claude/skills/, .cline/skills/, .devin/skills/, .opencode/skills/, .github/skills/, or .agents/skills/) packaging a procedural workflow the agent should follow on demand.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-01",
       "severity": "error",
@@ -218,7 +215,7 @@
       "points": 3,
       "earned": 0,
       "passed": false,
-      "evidence": "Skills missing name/description frontmatter: .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, .claude/skills/gh-pr-edit/SKILL.md, .claude/skills/github-issue-tracking/SKILL.md, .claude/skills/microk8s-images/SKILL.md, .claude/skills/microk8s-setup/SKILL.md, .claude/skills/migrating-to-penguin-libs/SKILL.md, .claude/skills/running-e2e-tests/SKILL.md, .claude/skills/running-pre-commit-checks/SKILL.md, .claude/skills/running-security-scans/SKILL.md, .claude/skills/running-smoke-tests/SKILL.md, .claude/skills/switching-tlds/SKILL.md, .claude/skills/testing-beta-services/SKILL.md, .claude/skills/using-git-worktrees/SKILL.md, .claude/skills/validating-containers/SKILL.md",
+      "evidence": "No skills found to validate.",
       "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
       "severity": "error",
@@ -244,7 +241,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Skills with short/missing descriptions: .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, .claude/skills/gh-pr-edit/SKILL.md, .claude/skills/github-issue-tracking/SKILL.md, .claude/skills/microk8s-images/SKILL.md, .claude/skills/microk8s-setup/SKILL.md, .claude/skills/migrating-to-penguin-libs/SKILL.md, .claude/skills/running-e2e-tests/SKILL.md, .claude/skills/running-pre-commit-checks/SKILL.md, .claude/skills/running-security-scans/SKILL.md, .claude/skills/running-smoke-tests/SKILL.md, .claude/skills/switching-tlds/SKILL.md, .claude/skills/testing-beta-services/SKILL.md, .claude/skills/using-git-worktrees/SKILL.md, .claude/skills/validating-containers/SKILL.md",
+      "evidence": "No skills found.",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -530,7 +527,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Scanned 39 harness file(s); no credential signatures.",
+      "evidence": "Scanned 4 harness file(s); no credential signatures.",
       "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
       "severity": "error",
@@ -573,9 +570,9 @@
       "capped": false
     },
     "score": {
-      "earned": 78,
+      "earned": 74,
       "max": 105,
-      "percent": 74
+      "percent": 70
     },
     "dimensions": [
       {
@@ -589,9 +586,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 4,
+        "earned": 0,
         "max": 17,
-        "percent": 24,
+        "percent": 0,
         "applicable": true
       },
       {
@@ -661,7 +658,7 @@
         "points": 4,
         "earned": 4,
         "passed": true,
-        "evidence": "Found 21 rule(s) (claude-code): .claude/rules/containers.md, .claude/rules/database.md, .claude/rules/development-rules.md, …",
+        "evidence": "Found 2 rule(s) (claude-code): darwin/CLAUDE.md, icebox/CLAUDE.md",
         "remediation": "Add at least one rule file for your AI tool (e.g. .cursor/rules/*.mdc, .windsurf/rules/*.md, .cline/rules/*.md, .devin/rules/*.md, .github/instructions/*.instructions.md, or .rules) or a nested AGENTS.md/CLAUDE.md in a subdirectory, stating the project non-negotiables.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-03",
         "severity": "error",
@@ -674,7 +671,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "All 21 rule(s) declare usable frontmatter.",
+        "evidence": "All 2 rule(s) declare usable frontmatter.",
         "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
         "severity": "error",
@@ -687,7 +684,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "21 rule(s): 2 path-scoped, 19 always-on.",
+        "evidence": "2 rule(s): 2 path-scoped, 0 always-on.",
         "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
         "severity": "error",
@@ -700,7 +697,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "All 21 rule(s) are ≤500 lines.",
+        "evidence": "All 2 rule(s) are ≤500 lines.",
         "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
         "severity": "error",
@@ -737,9 +734,9 @@
         "dimension": "skills",
         "title": "At least one agent skill defined",
         "points": 4,
-        "earned": 4,
-        "passed": true,
-        "evidence": "Found 16 skill(s) (claude-code): .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, …",
+        "earned": 0,
+        "passed": false,
+        "evidence": "No SKILL.md under .cursor/skills/, .claude/skills/, .cline/skills/, .devin/skills/, .opencode/skills/, .github/skills/, .agents/skills/, or a plugin skills/ directory at the scan root.",
         "remediation": "Create a SKILL.md under your tool skills directory (.cursor/skills/, .claude/skills/, .cline/skills/, .devin/skills/, .opencode/skills/, .github/skills/, or .agents/skills/) packaging a procedural workflow the agent should follow on demand.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-01",
         "severity": "error",
@@ -752,7 +749,7 @@
         "points": 3,
         "earned": 0,
         "passed": false,
-        "evidence": "Skills missing name/description frontmatter: .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, .claude/skills/gh-pr-edit/SKILL.md, .claude/skills/github-issue-tracking/SKILL.md, .claude/skills/microk8s-images/SKILL.md, .claude/skills/microk8s-setup/SKILL.md, .claude/skills/migrating-to-penguin-libs/SKILL.md, .claude/skills/running-e2e-tests/SKILL.md, .claude/skills/running-pre-commit-checks/SKILL.md, .claude/skills/running-security-scans/SKILL.md, .claude/skills/running-smoke-tests/SKILL.md, .claude/skills/switching-tlds/SKILL.md, .claude/skills/testing-beta-services/SKILL.md, .claude/skills/using-git-worktrees/SKILL.md, .claude/skills/validating-containers/SKILL.md",
+        "evidence": "No skills found to validate.",
         "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
         "severity": "error",
@@ -778,7 +775,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Skills with short/missing descriptions: .claude/skills/deploying-to-alpha/SKILL.md, .claude/skills/deploying-to-beta/SKILL.md, .claude/skills/deploying-to-kubernetes/SKILL.md, .claude/skills/gh-pr-edit/SKILL.md, .claude/skills/github-issue-tracking/SKILL.md, .claude/skills/microk8s-images/SKILL.md, .claude/skills/microk8s-setup/SKILL.md, .claude/skills/migrating-to-penguin-libs/SKILL.md, .claude/skills/running-e2e-tests/SKILL.md, .claude/skills/running-pre-commit-checks/SKILL.md, .claude/skills/running-security-scans/SKILL.md, .claude/skills/running-smoke-tests/SKILL.md, .claude/skills/switching-tlds/SKILL.md, .claude/skills/testing-beta-services/SKILL.md, .claude/skills/using-git-worktrees/SKILL.md, .claude/skills/validating-containers/SKILL.md",
+        "evidence": "No skills found.",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",
@@ -1064,7 +1061,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Scanned 39 harness file(s); no credential signatures.",
+        "evidence": "Scanned 4 harness file(s); no credential signatures.",
         "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
         "severity": "error",
@@ -1098,10 +1095,7 @@
       }
     ],
     "detectedHarnesses": [
-      "claude-code",
-      "cline",
-      "copilot",
-      "opencode"
+      "claude-code"
     ]
   },
   "preset": {

@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\rails-rails",
   "truncated": false,
@@ -344,7 +344,7 @@
       "points": 6,
       "earned": 0,
       "passed": false,
-      "evidence": "Found 2797 test file(s), e.g. actioncable/rollup.config.test.js, but no test runner or standard entry point detected.",
+      "evidence": "Found 2796 test file(s), e.g. actioncable/rollup.config.test.js, but no test runner or standard entry point detected.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -396,7 +396,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 2797 test file(s), e.g. actioncable/rollup.config.test.js.",
+      "evidence": "Found 2796 test file(s), e.g. actioncable/rollup.config.test.js.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -879,7 +879,7 @@
         "points": 6,
         "earned": 0,
         "passed": false,
-        "evidence": "Found 2797 test file(s), e.g. actioncable/rollup.config.test.js, but no test runner or standard entry point detected.",
+        "evidence": "Found 2796 test file(s), e.g. actioncable/rollup.config.test.js, but no test runner or standard entry point detected.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",
@@ -931,7 +931,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 2797 test file(s), e.g. actioncable/rollup.config.test.js.",
+        "evidence": "Found 2796 test file(s), e.g. actioncable/rollup.config.test.js.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

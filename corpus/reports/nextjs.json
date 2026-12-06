@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\nextjs",
   "truncated": false,
@@ -405,7 +405,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Found 22053 test file(s), e.g. .github/actions/pr-stack-ci-gate/gate.test.js.",
+      "evidence": "Found 22043 test file(s), e.g. .github/actions/pr-stack-ci-gate/gate.test.js.",
       "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
       "severity": "error",
@@ -940,7 +940,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Found 22053 test file(s), e.g. .github/actions/pr-stack-ci-gate/gate.test.js.",
+        "evidence": "Found 22043 test file(s), e.g. .github/actions/pr-stack-ci-gate/gate.test.js.",
         "remediation": "Write at least one real test file — a configured runner with zero tests gives the agent a green light it did not earn.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-05",
         "severity": "error",

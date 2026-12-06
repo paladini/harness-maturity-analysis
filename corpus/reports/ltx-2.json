@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ltx-2",
   "truncated": false,
@@ -168,7 +168,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Oversized rules: packages/ltx-trainer/AGENTS.md",
+      "evidence": "Oversized rules: packages/ltx-trainer/AGENTS.md, packages/ltx-trainer/CLAUDE.md",
       "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
       "severity": "error",
@@ -415,7 +415,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+      "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
       "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
       "severity": "error",
@@ -702,7 +702,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Oversized rules: packages/ltx-trainer/AGENTS.md",
+        "evidence": "Oversized rules: packages/ltx-trainer/AGENTS.md, packages/ltx-trainer/CLAUDE.md",
         "remediation": "Split rules longer than 500 lines into focused, scoped rules or move procedural content into a skill — huge rules crowd out task context.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-06",
         "severity": "error",
@@ -949,7 +949,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI…).",
+        "evidence": "No CI configuration detected (GitHub Actions, GitLab CI, CircleCI, Buildkite, etc.).",
         "remediation": "Add a CI workflow (.github/workflows/ci.yml) — CI is the harness sensor that catches what slipped past local checks, on every push.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ci-01",
         "severity": "error",

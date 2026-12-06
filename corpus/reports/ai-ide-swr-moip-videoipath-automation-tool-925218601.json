@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-swr-moip-videoipath-automation-tool-925218601",
   "truncated": false,
@@ -38,17 +38,17 @@
     "capped": false
   },
   "score": {
-    "earned": 64,
+    "earned": 67,
     "max": 105,
-    "percent": 61
+    "percent": 64
   },
   "dimensions": [
     {
       "id": "context",
       "title": "Context & Guides",
-      "earned": 17,
+      "earned": 20,
       "max": 20,
-      "percent": 85,
+      "percent": 100,
       "applicable": true
     },
     {
@@ -137,9 +137,9 @@
       "dimension": "context",
       "title": "Rules have valid frontmatter",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Rules missing usable frontmatter: .cursor/rules/agent-rules-layout.mdc, .cursor/rules/python-quality.mdc, .cursor/rules/python-style.mdc, …",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 12 rule(s) declare usable frontmatter.",
       "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
       "severity": "error",
@@ -152,7 +152,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "12 rule(s): 4 path-scoped, 4 always-on.",
+      "evidence": "12 rule(s): 12 path-scoped, 0 always-on.",
       "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
       "severity": "error",
@@ -572,17 +572,17 @@
       "capped": false
     },
     "score": {
-      "earned": 64,
+      "earned": 67,
       "max": 105,
-      "percent": 61
+      "percent": 64
     },
     "dimensions": [
       {
         "id": "context",
         "title": "Context & Guides",
-        "earned": 17,
+        "earned": 20,
         "max": 20,
-        "percent": 85,
+        "percent": 100,
         "applicable": true
       },
       {
@@ -671,9 +671,9 @@
         "dimension": "context",
         "title": "Rules have valid frontmatter",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Rules missing usable frontmatter: .cursor/rules/agent-rules-layout.mdc, .cursor/rules/python-quality.mdc, .cursor/rules/python-style.mdc, …",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 12 rule(s) declare usable frontmatter.",
         "remediation": "Give every rule activation metadata in frontmatter (description, globs/trigger/paths/applyTo, or alwaysApply) so the agent knows when to load it.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-04",
         "severity": "error",
@@ -686,7 +686,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "12 rule(s): 4 path-scoped, 4 always-on.",
+        "evidence": "12 rule(s): 12 path-scoped, 0 always-on.",
         "remediation": "Scope rules to paths (globs, trigger glob, paths, applyTo) instead of making everything always-on — blanket rules consume context on every request.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-05",
         "severity": "error",

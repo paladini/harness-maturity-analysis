@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\mattpocock-sandcastle",
   "truncated": false,
@@ -117,7 +117,7 @@
       "points": 3,
       "earned": 0,
       "passed": false,
-      "evidence": "AGENTS.md: 1 non-empty lines, 0 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "AGENTS.md: 11 non-empty lines, 4 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -659,7 +659,7 @@
         "points": 3,
         "earned": 0,
         "passed": false,
-        "evidence": "AGENTS.md: 1 non-empty lines, 0 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "AGENTS.md: 11 non-empty lines, 4 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",

@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
-  "root": "/tmp/harness-score-v110-retry-20261116-attempt2/.cache/repos/mlin-genomicsqlite",
+  "root": "/home/fernando_paladini/harness-score-retry/.cache/repos/mlin-genomicsqlite",
   "truncated": false,
   "verdicts": {
     "maturity": {

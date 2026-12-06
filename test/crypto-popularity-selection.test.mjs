@@ -99,7 +99,13 @@ describe('Phase 1D cryptocurrency software cohort', () => {
       const report = json(`corpus/reports/${candidate.name}.json`);
       const historical = history.entries.find((item) => item.name === candidate.name);
       const current = currentHistory.entries.find((item) => item.name === candidate.name);
+      const manifestEntry = manifest.entries.find((item) => item.name === candidate.name);
       expect(historical.status).toBe('scored');
+      if (manifestEntry.scanStatus === 'failed') {
+        expect(current.status).toBe('failed');
+        expect(current.note).toBe(manifestEntry.scanNote);
+        continue;
+      }
       expect(report.tool.version).toBe(manifest.toolVersion.replace('harness-score@', ''));
       expect(current.status).toBe('scored');
       expect(current.score).toEqual(report.score);

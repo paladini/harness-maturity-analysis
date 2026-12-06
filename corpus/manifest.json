@@ -1,8 +1,8 @@
 {
   "$comment": "Each entry pins a repository to an exact commit for reproducible scanning. runDate and toolVersion identify the current historical run. toolVersion is the npm spec passed to `npx --yes <toolVersion>`. scanSubpath scans only part of a monorepo when set. checkoutExcludes omits platform-incompatible, non-harness data from checkout. isStressCase marks entries chosen because the scanner is expected to score them poorly or surprisingly — see METHODOLOGY.md. Never edit an existing entry's commit in place: add a new entry or a dated note instead.",
   "schemaVersion": 2,
-  "runDate": "2026-11-17",
-  "toolVersion": "harness-score@1.10.0",
+  "runDate": "2026-12-05",
+  "toolVersion": "harness-score@1.12.1",
   "entries": [
     {
       "name": "harness-score",
@@ -1346,7 +1346,9 @@
         "githubStars": 24786,
         "popularityRank": 13,
         "archived": false
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "hummingbot",
@@ -4364,7 +4366,7 @@
       "isStressCase": false,
       "notes": "Phase 1F AI popularity rank 265; observed GitHub stars 13734. Purpose: Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.",
       "scanStatus": "failed",
-      "scanNote": "The repository is available, but GitHub rejected the pinned SHA as not our ref during the Linux retry."
+      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
     },
     {
       "name": "omi",
@@ -29662,7 +29664,9 @@
         "canonicalSlug": "k1tbyte/Wand-Enhancer",
         "archived": false,
         "selectionMode": "popular"
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
     },
     {
       "name": "rikkaapps-shizuku",
@@ -37698,7 +37702,9 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 162
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "repowise-dev-repowise",
@@ -38034,7 +38040,9 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 87
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "lilimozi-openhanako",
@@ -40170,7 +40178,9 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 247
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "intuitem-ciso-assistant-community",
@@ -49535,7 +49545,9 @@
         "selectionMode": "popular",
         "assistantConfigPath": "AGENTS.md",
         "githubRepositoryId": 1220647753
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "ai-ide-fhoffa-geotab-vibe-guide-1139599760",
@@ -52853,7 +52865,9 @@
         "selectionMode": "popular",
         "assistantConfigPath": "CLAUDE.md",
         "githubRepositoryId": 1098806891
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "ai-ide-musichen-assimilator-1250570496",
@@ -53000,7 +53014,9 @@
         "selectionMode": "popular",
         "assistantConfigPath": "AGENTS.md",
         "githubRepositoryId": 999524026
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
     },
     {
       "name": "ai-ide-ianyangchina-ddbot-ieee-tro-2025-819476349",
@@ -53315,7 +53331,9 @@
         "selectionMode": "popular",
         "assistantConfigPath": "GEMINI.md",
         "githubRepositoryId": 1187105684
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "ai-ide-atlassianps-jiraagileps-135073611",
@@ -53905,9 +53923,7 @@
         "selectionMode": "popular",
         "assistantConfigPath": "AGENTS.md",
         "githubRepositoryId": 1347257888
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "ai-ide-yoavne26-hub-bgu-companion-chrome-extension-1164031568",
@@ -57497,7 +57513,9 @@
         "selectionMode": "random",
         "assistantConfigPath": "GEMINI.md",
         "githubRepositoryId": 1310445952
-      }
+      },
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "ai-ide-noa-marvin-1260383868",
@@ -66310,7 +66328,9 @@
       "commit": "54a47c792fdb866d8055dd569818f01b456f925b",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Popular agriculture software cohort agriculture-software-popularity-500; canonical GitHub ID=1337309583; observed stars=4 at 2026-10-13T04:28:50.677Z; pinned implementation=src/App.tsx. Selection popularity is not a Harness Score input. See corpus/selection-2026-10-13-agriculture-software-popularity-500.json."
+      "notes": "Popular agriculture software cohort agriculture-software-popularity-500; canonical GitHub ID=1337309583; observed stars=4 at 2026-10-13T04:28:50.677Z; pinned implementation=src/App.tsx. Selection popularity is not a Harness Score input. See corpus/selection-2026-10-13-agriculture-software-popularity-500.json.",
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
     },
     {
       "name": "seyedmuhammadhosseinmousavi-on-the-feasibility-of-estimating-fruits-weights-using-depth-sensors",
@@ -100038,5 +100058,5 @@
       }
     }
   ],
-  "runId": "scanner-refresh-1-10-0"
+  "runId": "scanner-refresh-1-12-1"
 }

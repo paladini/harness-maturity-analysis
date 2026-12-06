@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dyad",
   "truncated": false,
@@ -531,7 +531,7 @@
       "points": 2,
       "earned": 2,
       "passed": true,
-      "evidence": "Scanned 29 harness file(s); no credential signatures.",
+      "evidence": "Scanned 28 harness file(s); no credential signatures.",
       "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
       "severity": "error",
@@ -1065,7 +1065,7 @@
         "points": 2,
         "earned": 2,
         "passed": true,
-        "evidence": "Scanned 29 harness file(s); no credential signatures.",
+        "evidence": "Scanned 28 harness file(s); no credential signatures.",
         "remediation": "Remove any API keys or tokens from AGENTS.md, rules, and hooks configuration — harness files are loaded into model context on every session.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-06",
         "severity": "error",

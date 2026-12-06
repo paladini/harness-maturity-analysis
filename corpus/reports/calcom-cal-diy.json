@@ -1,7 +1,7 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.10.0"
+    "version": "1.12.1"
   },
   "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\calcom-cal-diy",
   "truncated": false,
@@ -498,7 +498,7 @@
       "points": 4,
       "earned": 4,
       "passed": true,
-      "evidence": "2 .env file(s) present but covered by .gitignore.",
+      "evidence": "1 .env file(s) present but covered by .gitignore.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -1040,7 +1040,7 @@
         "points": 4,
         "earned": 4,
         "passed": true,
-        "evidence": "2 .env file(s) present but covered by .gitignore.",
+        "evidence": "1 .env file(s) present but covered by .gitignore.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",
