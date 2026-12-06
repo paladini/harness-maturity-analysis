@@ -56,7 +56,8 @@ trees, run `npm run corpus:run:parallel -- --jobs 8`. It batches the manifest,
 reuses any matching `.cache/repos` entries, and removes newly fetched
 checkouts after scoring. Each fetch requests only the exact pinned commit at
 depth one when the host supports it; the complete commit history and other
-branches are not needed for the normal path. Per-batch logs are kept in
+branches are not needed for the normal path. Report roots use the physical
+cache path when a worktree cache is linked elsewhere. Per-batch logs are kept in
 `.cache/logs`, and the runner records history only after every report matches
 the scanner version in the manifest. Then run `npm run corpus:build` and
 `npm run site:build`. If a run is interrupted or a batch fails, repeat it with
