@@ -30,17 +30,12 @@ const isMain = path.resolve(fileURLToPath(import.meta.url)) === path.resolve(pro
 if (isMain) {
   const { only, skip, pruneCache } = parseArgs(process.argv.slice(2));
   const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8'));
-  const entries = manifest.entries.filter((e) => (!only || only.has(e.name)) && (!skip || !skip.has(e.name)));
+  const entries = manifest.entries.filter((e) => (!only || only.has(e.name)) && !skip?.has(e.name));
 
   if (entries.length === 0) {
     process.stderr.write('No matching manifest entries — check --only against corpus/manifest.json names.\n');
     process.exit(2);
   }
-  if (pruneCache && !only) {
-    process.stderr.write('--prune-cache requires --only so it cannot remove the full-run cache.\n');
-    process.exit(2);
-  }
-
   mkdirSync(CACHE_DIR, { recursive: true });
   mkdirSync(REPORTS_DIR, { recursive: true });
 

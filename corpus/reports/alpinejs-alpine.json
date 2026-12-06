@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\alpinejs-alpine",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\alpinejs-alpine",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -39,9 +39,9 @@
     "capped": false
   },
   "score": {
-    "earned": 54,
+    "earned": 47,
     "max": 105,
-    "percent": 51
+    "percent": 45
   },
   "dimensions": [
     {
@@ -87,9 +87,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 20,
+      "earned": 13,
       "max": 20,
-      "percent": 100,
+      "percent": 65,
       "applicable": true
     }
   ],
@@ -114,7 +114,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "CLAUDE.md: 64 non-empty lines, 18 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "CLAUDE.md: 64 non-empty lines, 14 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -476,9 +476,9 @@
       "dimension": "hygiene",
       "title": ".gitignore covers environment files",
       "points": 3,
-      "earned": 3,
-      "passed": true,
-      "evidence": ".gitignore contains a .env pattern.",
+      "earned": 0,
+      "passed": false,
+      "evidence": ".gitignore has no .env pattern.",
       "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
       "severity": "error",
@@ -489,9 +489,9 @@
       "dimension": "hygiene",
       "title": "No unprotected .env files in the tree",
       "points": 4,
-      "earned": 4,
-      "passed": true,
-      "evidence": "1 .env file(s) present but covered by .gitignore.",
+      "earned": 0,
+      "passed": false,
+      "evidence": "Env file(s) tracked by git: scripts/.env.example.json. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -573,9 +573,9 @@
       "capped": false
     },
     "score": {
-      "earned": 54,
+      "earned": 47,
       "max": 105,
-      "percent": 51
+      "percent": 45
     },
     "dimensions": [
       {
@@ -621,9 +621,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 20,
+        "earned": 13,
         "max": 20,
-        "percent": 100,
+        "percent": 65,
         "applicable": true
       }
     ],
@@ -648,7 +648,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "CLAUDE.md: 64 non-empty lines, 18 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "CLAUDE.md: 64 non-empty lines, 14 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",
@@ -1010,9 +1010,9 @@
         "dimension": "hygiene",
         "title": ".gitignore covers environment files",
         "points": 3,
-        "earned": 3,
-        "passed": true,
-        "evidence": ".gitignore contains a .env pattern.",
+        "earned": 0,
+        "passed": false,
+        "evidence": ".gitignore has no .env pattern.",
         "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
         "severity": "error",
@@ -1023,9 +1023,9 @@
         "dimension": "hygiene",
         "title": "No unprotected .env files in the tree",
         "points": 4,
-        "earned": 4,
-        "passed": true,
-        "evidence": "1 .env file(s) present but covered by .gitignore.",
+        "earned": 0,
+        "passed": false,
+        "evidence": "Env file(s) tracked by git: scripts/.env.example.json. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",

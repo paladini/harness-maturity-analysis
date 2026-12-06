@@ -1,8 +1,8 @@
 {
   "$comment": "Each entry pins a repository to an exact commit for reproducible scanning. runDate and toolVersion identify the current historical run. toolVersion is the npm spec passed to `npx --yes <toolVersion>`. scanSubpath scans only part of a monorepo when set. checkoutExcludes omits platform-incompatible, non-harness data from checkout. isStressCase marks entries chosen because the scanner is expected to score them poorly or surprisingly — see METHODOLOGY.md. Never edit an existing entry's commit in place: add a new entry or a dated note instead.",
   "schemaVersion": 2,
-  "runDate": "2026-12-05",
-  "toolVersion": "harness-score@1.12.1",
+  "runDate": "2026-12-06",
+  "toolVersion": "harness-score@1.12.3",
   "entries": [
     {
       "name": "harness-score",
@@ -1219,7 +1219,7 @@
       "commit": "f0aca06eb7482f083bed8406fadfcc0c05e45b1c",
       "scanSubpath": null,
       "isStressCase": true,
-      "notes": "Unified cryptocurrency exchange trading API library. Crypto popularity cohort: 44287 accumulated stars observed on 2026-10-08; not archived at selection. The complete authoritative report was read on a separate Ubuntu 24.04 filesystem because Windows Defender quarantined a tracked fixture; no paths were excluded and no target code executed. See scan-environment-2026-10-08-ccxt.json and the supplemental CCXT Linux audit. Pinned source evidence and exclusions in selection-2026-10-08-crypto-popularity.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "crypto-popularity",
         "date": "2026-10-08",
@@ -3237,7 +3237,7 @@
       "commit": "3a1e24448ec451108f448580fa8a37f04ee834f2",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Phase 1F AI popularity rank 140; observed GitHub stars 25145. Purpose: 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）"
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json."
     },
     {
       "name": "gin-vue-admin",
@@ -5950,7 +5950,7 @@
       "commit": "84d0676baffa905c12189959480c9a1bb14619a6",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Phase 1F AI popularity rank 441; observed GitHub stars 5814. Purpose: 🔥🔥🔥AidLearning is a powerful AIOT development platform, AidLearning builds a linux env supporting GUI, deep learning and visual IDE on Android...Now Aid supports CPU+GPU+NPU for inference with high performance acceleration...Linux on Android or HarmonyOS"
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json."
     },
     {
       "name": "daft",
@@ -14027,7 +14027,7 @@
       "commit": "50f522bff47fd7a0c5ef82788d6a3ebde9c70045",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Phase 1G video game AI popularity rank 420; observed GitHub stars 8. Purpose: AI4VJ: AI for Video Games 🎮🤖 Dive into AI techniques that revolutionize gaming! Learn pathfinding, ML, decision-making, and more. Perfect for students and developers eager to enhance gameplay. 🚀 Pinned selection and scope-amendment evidence in selection-game-ai-popularity-500-2026-10-10-relaxed.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "game-ai-popularity",
         "date": "2026-10-10",
@@ -22533,7 +22533,7 @@
       "commit": "a8d6f5be81e578a078001b908e41611ec03ce69e",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 44510 stars observed 2026-10-10T16:32:44.400Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -22933,7 +22933,7 @@
       "commit": "b3f37c91aca4aa9d5e4c0d3967f66237190826ea",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 42942 stars observed 2026-10-10T16:32:44.400Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -24753,7 +24753,7 @@
       "commit": "5b381db4139c3cbf25cc9a698c5fe9754215fae2",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 38886 stars observed 2026-10-10T16:32:44.400Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -29413,7 +29413,7 @@
       "commit": "06200ef96ba82c5f6727e5038a83af8e722c6875",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 31759 stars observed 2026-10-10T16:37:00.227Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -31615,7 +31615,7 @@
       "commit": "744a11b5bea643b80f002e8d4020c89e04cea62a",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 29057 stars observed 2026-10-10T16:37:00.227Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -32395,7 +32395,7 @@
       "commit": "d0cd58ec5ac6b2d41d42478fb4f3cc7c0c687db9",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "GitHub top-software popularity cohort; 28328 stars observed 2026-10-10T16:37:00.227Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -36319,7 +36319,7 @@
       "commit": "ab67893310891140211280a496402003e52cdab5",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Agent ecosystem popularity cohort (multi-agent-orchestration): Python SDK for Agent AI Observability, Monitoring and Evaluation Framework. Includes features like agent, llm and tools tracing, debugging multi-agentic system, self-hosted dashboard and advanced analytics with timeline and execution graph view . 16168 GitHub stars observed 2026-10-10T22:51:58.705Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-agent-ecosystem-500.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "agent-ecosystem-popularity",
         "date": "2026-10-10",
@@ -37327,7 +37327,7 @@
       "commit": "24587506abdee3f4257a873fed8e18163d925670",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Agent ecosystem popularity cohort (mcp-server-sdk): 程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、AI大模型应用开发教程、RAG开发实战、MCP开发教程、Prompt工程指南、LLM应用开发、技术知识分享、学习资源推荐、项目实战教程、热门面试题、求职经验、简历优化、编程自学指南等内容，适用于所有零基础学编程、学习AI开发、转行程序员、计算机专业学生、求职找工作的同学 💎 编程学习，就来编程导航！. 8796 GitHub stars observed 2026-10-10T22:51:58.705Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-agent-ecosystem-500.json.",
+      "notes": "Windows checkout fallback: complete scan on Ubuntu 24.04.4 under WSL2 at the same pinned commit; see corpus/scan-environment-2026-12-06-linux-fallback.json.",
       "selection": {
         "cohort": "agent-ecosystem-popularity",
         "date": "2026-10-10",
@@ -100058,5 +100058,5 @@
       }
     }
   ],
-  "runId": "scanner-refresh-1-12-1"
+  "runId": "scanner-refresh-1-12-3"
 }

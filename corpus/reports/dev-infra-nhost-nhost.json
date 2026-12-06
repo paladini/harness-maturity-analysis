@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "/home/fernando_paladini/harness-score-retry/.cache/repos/dev-infra-nhost-nhost",
+  "root": "/tmp/harness-score-dev-infra-nhost-nhost.kcqjSG",
   "truncated": false,
   "verdicts": {
     "maturity": {

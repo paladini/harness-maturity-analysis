@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "/home/fernando_paladini/harness-score-retry/.cache/repos/geospatial-wq-wq",
+  "root": "/tmp/harness-score-geospatial-wq-wq.L1gsI7",
   "truncated": false,
   "verdicts": {
     "maturity": {

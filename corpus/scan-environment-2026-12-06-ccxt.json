@@ -1,0 +1,23 @@
+{
+  "runDate": "2026-12-06",
+  "toolVersion": "harness-score@1.12.3",
+  "repository": "ccxt",
+  "repoUrl": "https://github.com/ccxt/ccxt.git",
+  "commit": "f0aca06eb7482f083bed8406fadfcc0c05e45b1c",
+  "windowsAttempt": {
+    "status": "incomplete",
+    "reason": "Windows Defender made a tracked fixture unreadable.",
+    "path": "js/src/pro/test/Exchange/test.watchOrderBook.js"
+  },
+  "linuxAttempt": {
+    "status": "complete",
+    "environment": "Ubuntu 24.04.4 LTS under WSL2",
+    "kernel": "6.18.58.1-microsoft-standard-WSL2",
+    "checkoutHead": "f0aca06eb7482f083bed8406fadfcc0c05e45b1c",
+    "checkoutDepth": 1,
+    "excludedPaths": [],
+    "targetCodeExecuted": false,
+    "report": "corpus/reports/ccxt.json",
+    "reportSha256": "dfb29785779fa1eb7fd35b67355fedbe361db714f9e8f131b1eb61cb82a7ce71"
+  }
+}

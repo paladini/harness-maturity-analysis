@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-prettier-prettier-eslint",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\dev-infra-prettier-prettier-eslint",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -382,7 +382,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "formatter in devDependencies.",
+      "evidence": "prettier configuration; formatter in devDependencies.",
       "remediation": "Add an auto-formatter (prettier/biome, black or ruff format, gofmt/rustfmt are built-in) — formatting noise in diffs hides real agent mistakes from review.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-04",
       "severity": "error",
@@ -916,7 +916,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "formatter in devDependencies.",
+        "evidence": "prettier configuration; formatter in devDependencies.",
         "remediation": "Add an auto-formatter (prettier/biome, black or ruff format, gofmt/rustfmt are built-in) — formatting noise in diffs hides real agent mistakes from review.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-04",
         "severity": "error",

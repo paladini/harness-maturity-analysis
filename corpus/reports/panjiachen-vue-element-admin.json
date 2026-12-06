@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\panjiachen-vue-element-admin",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\panjiachen-vue-element-admin",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -486,7 +486,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "Unignored env file(s): .env.development, .env.production, .env.staging.",
+      "evidence": "Env file(s) tracked by git: .env.development, .env.production, .env.staging. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -538,7 +538,7 @@
       "points": 3,
       "earned": 0,
       "passed": false,
-      "evidence": "Manifest present but no lockfile (expected one of: package-lock.json, pnpm-lock.yaml, yarn.lock, bun.lockb, bun.lock).",
+      "evidence": "Manifest present but no lockfile (expected one of: package-lock.json, npm-shrinkwrap.json, pnpm-lock.yaml, yarn.lock, bun.lockb, bun.lock).",
       "remediation": "Commit the lockfile (package-lock.json, uv.lock, Cargo.lock…) — reproducible installs mean the agent's sensors run against the same dependencies everywhere.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-07",
       "severity": "error",
@@ -1020,7 +1020,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "Unignored env file(s): .env.development, .env.production, .env.staging.",
+        "evidence": "Env file(s) tracked by git: .env.development, .env.production, .env.staging. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",
@@ -1072,7 +1072,7 @@
         "points": 3,
         "earned": 0,
         "passed": false,
-        "evidence": "Manifest present but no lockfile (expected one of: package-lock.json, pnpm-lock.yaml, yarn.lock, bun.lockb, bun.lock).",
+        "evidence": "Manifest present but no lockfile (expected one of: package-lock.json, npm-shrinkwrap.json, pnpm-lock.yaml, yarn.lock, bun.lockb, bun.lock).",
         "remediation": "Commit the lockfile (package-lock.json, uv.lock, Cargo.lock…) — reproducible installs mean the agent's sensors run against the same dependencies everywhere.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-07",
         "severity": "error",

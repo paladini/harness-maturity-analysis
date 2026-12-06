@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-popupmaker-popup-maker-28651590",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\ai-ide-popupmaker-popup-maker-28651590",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -37,9 +37,9 @@
     "capped": false
   },
   "score": {
-    "earned": 74,
+    "earned": 71,
     "max": 105,
-    "percent": 70
+    "percent": 68
   },
   "dimensions": [
     {
@@ -85,9 +85,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 18,
+      "earned": 15,
       "max": 20,
-      "percent": 90,
+      "percent": 75,
       "applicable": true
     }
   ],
@@ -112,7 +112,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "AGENTS.md: 389 non-empty lines, 44 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "AGENTS.md: 389 non-empty lines, 38 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -474,9 +474,9 @@
       "dimension": "hygiene",
       "title": ".gitignore covers environment files",
       "points": 3,
-      "earned": 3,
-      "passed": true,
-      "evidence": ".gitignore contains a .env pattern.",
+      "earned": 0,
+      "passed": false,
+      "evidence": ".gitignore has no .env pattern.",
       "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
       "severity": "error",
@@ -571,9 +571,9 @@
       "capped": false
     },
     "score": {
-      "earned": 74,
+      "earned": 71,
       "max": 105,
-      "percent": 70
+      "percent": 68
     },
     "dimensions": [
       {
@@ -619,9 +619,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 18,
+        "earned": 15,
         "max": 20,
-        "percent": 90,
+        "percent": 75,
         "applicable": true
       }
     ],
@@ -646,7 +646,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "AGENTS.md: 389 non-empty lines, 44 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "AGENTS.md: 389 non-empty lines, 38 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",
@@ -1008,9 +1008,9 @@
         "dimension": "hygiene",
         "title": ".gitignore covers environment files",
         "points": 3,
-        "earned": 3,
-        "passed": true,
-        "evidence": ".gitignore contains a .env pattern.",
+        "earned": 0,
+        "passed": false,
+        "evidence": ".gitignore has no .env pattern.",
         "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
         "severity": "error",

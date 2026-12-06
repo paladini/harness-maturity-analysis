@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\openbmb-minicpm-v",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\openbmb-minicpm-v",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -486,7 +486,7 @@
       "points": 4,
       "earned": 0,
       "passed": false,
-      "evidence": "Unignored env file(s): eval_mm/vlmevalkit/.env, web_demos/minicpm-o_2.6/web_server/.env.development, web_demos/minicpm-o_2.6/web_server/.env.production.",
+      "evidence": "Env file(s) tracked by git: eval_mm/vlmevalkit/.env, web_demos/minicpm-o_2.6/web_server/.env.development, web_demos/minicpm-o_2.6/web_server/.env.production. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -1020,7 +1020,7 @@
         "points": 4,
         "earned": 0,
         "passed": false,
-        "evidence": "Unignored env file(s): eval_mm/vlmevalkit/.env, web_demos/minicpm-o_2.6/web_server/.env.development, web_demos/minicpm-o_2.6/web_server/.env.production.",
+        "evidence": "Env file(s) tracked by git: eval_mm/vlmevalkit/.env, web_demos/minicpm-o_2.6/web_server/.env.development, web_demos/minicpm-o_2.6/web_server/.env.production. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",

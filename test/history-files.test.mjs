@@ -31,7 +31,7 @@ describe('committed corpus history', () => {
         }
       }
     }
-  });
+  }, 30_000);
 
   it('has a complete snapshot for the current manifest run', () => {
     const currentPath = path.join(

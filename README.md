@@ -7,7 +7,7 @@ repositories** — scored deterministically with
 a blind human read of the same repos, and used to find what harness-score's
 maturity model still gets wrong.
 
-> **Status: Phase 1H AI coding-assistant adoption expansion.** The corpus contains 3,186 pinned repositories: 2,686 prior entries and 500 new repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. The new cohort uses harness-score@1.8.1; popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery.
+> **Status: Phase 1H complete; corpus rescored on 2026-12-06 with harness-score@1.12.3.** The manifest contains 6,002 pinned repositories: 5,974 have complete scores and 28 previously marked unavailable remain unscored. The Phase 1H cohort added 500 repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. Popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery, and the [v1.12.3 release](https://github.com/paladini/harness-score/releases/tag/v1.12.3) for scanner changes.
 
 ## Why this exists
 
@@ -43,10 +43,30 @@ records the 25 selected repositories, observed stars, pinned commits, source
 evidence and higher-ranked exclusions. Its discovery snapshot is
 [here](corpus/popularity-search-2026-10-09-media-editing.json). The generated
 [`results/leaderboard.md`](results/leaderboard.md) contains the current
-scores for all 3,186 repositories; see also the
+scores for all 5,974 scannable repositories; the 28 unavailable pins have no
+numeric score. Compared with v1.12.1 on the same pins, 385 reports changed
+earned points (347 decreased, 38 increased); no repository changed maturity
+level. See also the
 [`results/dimension-heatmap.md`](results/dimension-heatmap.md),
 [`results/leaderboard.csv`](results/leaderboard.csv), and
 [`results/score-history.md`](results/score-history.md).
+
+To refresh the full pinned corpus without retaining thousands of checkout
+trees, run `npm run corpus:run:parallel -- --jobs 8`. It batches the manifest,
+reuses any matching `.cache/repos` entries, and removes newly fetched
+checkouts after scoring. Each fetch requests only the exact pinned commit at
+depth one when the host supports it; the complete commit history and other
+branches are not needed for the normal path. Per-batch logs are kept in
+`.cache/logs`, and the runner records history only after every report matches
+the scanner version in the manifest. Then run `npm run corpus:build` and
+`npm run site:build`. If a run is interrupted or a batch fails, repeat it with
+`npm run corpus:run:parallel -- --jobs 8 --resume`; current-version reports
+are kept and only missing or stale entries are scanned again.
+For pinned repositories whose paths Windows cannot check out, run
+`npm run corpus:run:linux-fallback -- --only repo-one,repo-two` from Linux or
+WSL. The fallback still verifies the exact commit and writes a receipt with
+the environment, report hashes, and scan completeness. It uses temporary
+depth-one checkouts; successful checkouts are removed after each scan.
 
 The Phase 1F [AI software selection](corpus/selection-2026-10-09-ai-500.json)
 records 500 new projects, canonical GitHub IDs, observed stars, immutable
@@ -224,8 +244,8 @@ METHODOLOGY.md  research questions, corpus design, protocol, limitations
 ## This repo dogfoods itself
 
 A repository studying harness maturity ought to have one. `harness-maturity-analysis`
-scanned itself at **L4 · Self-correcting — 96/108 (89%)** in the original
-baseline: a scoped `.cursor/rules/`
+scanned itself at **L4 · Self-correcting — 108/108 (100%)** on
+`harness-score@1.12.3`: a scoped `.cursor/rules/`
 rule governing the data-integrity discipline above, a skill for the one
 procedure Phase 1 repeated 17 times, real gate hooks (deny destructive
 shell commands, deny reading credential-shaped files) and a feedback hook

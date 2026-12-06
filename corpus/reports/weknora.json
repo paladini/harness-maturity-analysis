@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\weknora",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\weknora",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -38,9 +38,9 @@
     "capped": false
   },
   "score": {
-    "earned": 59,
+    "earned": 62,
     "max": 105,
-    "percent": 56
+    "percent": 59
   },
   "dimensions": [
     {
@@ -86,9 +86,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 17,
+      "earned": 20,
       "max": 20,
-      "percent": 85,
+      "percent": 100,
       "applicable": true
     }
   ],
@@ -475,9 +475,9 @@
       "dimension": "hygiene",
       "title": ".gitignore covers environment files",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": ".gitignore has no .env pattern.",
+      "earned": 3,
+      "passed": true,
+      "evidence": ".gitignore contains a .env pattern.",
       "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
       "severity": "error",
@@ -573,9 +573,9 @@
       "capped": false
     },
     "score": {
-      "earned": 59,
+      "earned": 62,
       "max": 105,
-      "percent": 56
+      "percent": 59
     },
     "dimensions": [
       {
@@ -621,9 +621,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 17,
+        "earned": 20,
         "max": 20,
-        "percent": 85,
+        "percent": 100,
         "applicable": true
       }
     ],
@@ -1010,9 +1010,9 @@
         "dimension": "hygiene",
         "title": ".gitignore covers environment files",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": ".gitignore has no .env pattern.",
+        "earned": 3,
+        "passed": true,
+        "evidence": ".gitignore contains a .env pattern.",
         "remediation": "Add \".env\" and \".env.*\" to .gitignore so an agent can never stage credentials by accident.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-02",
         "severity": "error",

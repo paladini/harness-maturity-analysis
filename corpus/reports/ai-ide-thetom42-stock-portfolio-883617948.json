@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.1"
+    "version": "1.12.3"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-thetom42-stock-portfolio-883617948",
+  "root": "C:\\Users\\Fernando Paladini\\.codex\\worktrees\\harness-score-1-12-3-refresh\\analysis\\.cache\\repos\\ai-ide-thetom42-stock-portfolio-883617948",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -39,9 +39,9 @@
     "capped": false
   },
   "score": {
-    "earned": 68,
+    "earned": 64,
     "max": 105,
-    "percent": 65
+    "percent": 61
   },
   "dimensions": [
     {
@@ -87,9 +87,9 @@
     {
       "id": "hygiene",
       "title": "Hygiene & Safety",
-      "earned": 18,
+      "earned": 14,
       "max": 20,
-      "percent": 90,
+      "percent": 70,
       "applicable": true
     }
   ],
@@ -114,7 +114,7 @@
       "points": 3,
       "earned": 3,
       "passed": true,
-      "evidence": "CLAUDE.md: 322 non-empty lines, 51 headings (needs ≥20 lines and ≥2 headings).",
+      "evidence": "CLAUDE.md: 322 non-empty lines, 47 headings (needs ≥20 lines and ≥2 headings).",
       "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
       "severity": "error",
@@ -491,9 +491,9 @@
       "dimension": "hygiene",
       "title": "No unprotected .env files in the tree",
       "points": 4,
-      "earned": 4,
-      "passed": true,
-      "evidence": "6 .env file(s) present but covered by .gitignore.",
+      "earned": 0,
+      "passed": false,
+      "evidence": "Env file(s) tracked by git: bff/.env.test, db/.env, db/.env.test. .gitignore does not untrack committed files; run git rm --cached.",
       "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
       "severity": "error",
@@ -575,9 +575,9 @@
       "capped": false
     },
     "score": {
-      "earned": 68,
+      "earned": 64,
       "max": 105,
-      "percent": 65
+      "percent": 61
     },
     "dimensions": [
       {
@@ -623,9 +623,9 @@
       {
         "id": "hygiene",
         "title": "Hygiene & Safety",
-        "earned": 18,
+        "earned": 14,
         "max": 20,
-        "percent": 90,
+        "percent": 70,
         "applicable": true
       }
     ],
@@ -650,7 +650,7 @@
         "points": 3,
         "earned": 3,
         "passed": true,
-        "evidence": "CLAUDE.md: 322 non-empty lines, 51 headings (needs ≥20 lines and ≥2 headings).",
+        "evidence": "CLAUDE.md: 322 non-empty lines, 47 headings (needs ≥20 lines and ≥2 headings).",
         "remediation": "Flesh out AGENTS.md: add sections for project overview, build & test commands, architecture, and conventions (aim for 20+ meaningful lines with headings).",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#ctx-02",
         "severity": "error",
@@ -1027,9 +1027,9 @@
         "dimension": "hygiene",
         "title": "No unprotected .env files in the tree",
         "points": 4,
-        "earned": 4,
-        "passed": true,
-        "evidence": "6 .env file(s) present but covered by .gitignore.",
+        "earned": 0,
+        "passed": false,
+        "evidence": "Env file(s) tracked by git: bff/.env.test, db/.env, db/.env.test. .gitignore does not untrack committed files; run git rm --cached.",
         "remediation": "Remove committed .env files (keep only .env.example) or at minimum ensure .gitignore excludes them — env files in an agent's working tree leak into context and commits.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#hyg-03",
         "severity": "error",
