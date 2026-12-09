@@ -10,8 +10,7 @@ const resultsByName = new Map();
 
 for (const entry of manifest.entries) {
   const reportPath = path.join(__dirname, 'reports', `${entry.name}.json`);
-  if (!existsSync(reportPath)) continue;
-  const report = JSON.parse(readFileSync(reportPath, 'utf8'));
+  const report = existsSync(reportPath) ? JSON.parse(readFileSync(reportPath, 'utf8')) : null;
   if (reportMatchesToolVersion(report, manifest.toolVersion)) {
     resultsByName.set(entry.name, { status: 'scored', report });
   } else if (entry.scanStatus === 'failed' || entry.scanStatus === 'not-scanned') {

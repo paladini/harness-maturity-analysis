@@ -2,6 +2,7 @@
 // Runs bounded batches of the pinned corpus concurrently while preserving the
 // single-entry runner's exact-commit checks and report format.
 import { spawn } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { createWriteStream, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { finished } from 'node:stream/promises';
@@ -12,6 +13,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const MANIFEST_PATH = path.join(__dirname, 'manifest.json');
 const REPORTS_DIR = path.join(__dirname, 'reports');
+const RECEIPTS_DIR = path.join(ROOT, '.cache', 'verified-checkouts');
 const LOGS_DIR = path.join(ROOT, '.cache', 'logs');
 const RUNNER_PATH = path.join(__dirname, 'run.mjs');
 const HISTORY_PATH = path.join(__dirname, 'record-history.mjs');
@@ -21,20 +23,44 @@ const MAX_BATCH_ARGUMENT_LENGTH = 14_000;
 export function parseArgs(argv) {
   const index = argv.indexOf('--jobs');
   const jobs = index < 0 ? 4 : Number(argv[index + 1]);
-  if (!Number.isInteger(jobs) || jobs < 1 || jobs > 8) {
-    throw new Error('--jobs must be an integer from 1 to 8');
+  if (!Number.isInteger(jobs) || jobs < 1 || jobs > 32) {
+    throw new Error('--jobs must be an integer from 1 to 32');
   }
-  return { jobs, resume: argv.includes('--resume') };
+  const cacheMode = argv.includes('--compact-cache')
+    ? '--compact-cache'
+    : argv.includes('--keep-cache')
+      ? '--keep-cache'
+      : '--prune-cache';
+  return { jobs, resume: argv.includes('--resume'), cacheMode };
 }
 
-export function selectEntries(entries, { resume = false, reportsDir, toolVersion }) {
+export function hasVerifiedReceipt(entry, reportPath, receiptsDir) {
+  const receiptPath = path.join(receiptsDir, `${entry.name}.json`);
+  if (!existsSync(receiptPath) || !existsSync(reportPath)) return false;
+  try {
+    const receipt = JSON.parse(readFileSync(receiptPath, 'utf8'));
+    const reportSha256 = createHash('sha256').update(readFileSync(reportPath)).digest('hex');
+    return (
+      receipt.repository === entry.name &&
+      receipt.repoUrl === entry.repoUrl &&
+      receipt.commit === entry.commit &&
+      receipt.checkoutHead === entry.commit &&
+      receipt.reportSha256 === reportSha256
+    );
+  } catch {
+    return false;
+  }
+}
+
+export function selectEntries(entries, { resume = false, reportsDir, receiptsDir, toolVersion }) {
   return entries.filter((entry) => {
-    if (entry.scanStatus) return false;
-    if (!resume) return true;
+    if (!resume) return !entry.scanStatus;
     const reportPath = path.join(reportsDir, `${entry.name}.json`);
-    if (!existsSync(reportPath)) return true;
+    if (!existsSync(reportPath)) return !entry.scanStatus;
     const report = JSON.parse(readFileSync(reportPath, 'utf8'));
-    return !reportMatchesToolVersion(report, toolVersion);
+    return (
+      !reportMatchesToolVersion(report, toolVersion) || !hasVerifiedReceipt(entry, reportPath, receiptsDir)
+    );
   });
 }
 
@@ -60,12 +86,17 @@ export function createBatches(entries, batchSize = BATCH_SIZE) {
   return batches;
 }
 
-async function runBatch(entries, index, total) {
+async function runBatch(entries, index, total, cacheMode) {
   const logPath = path.join(LOGS_DIR, `corpus-run-batch-${String(index + 1).padStart(3, '0')}.log`);
   const logStream = createWriteStream(logPath, 'utf8');
   const child = spawn(
     process.execPath,
-    [RUNNER_PATH, '--only', entries.map((entry) => entry.name).join(','), '--prune-cache'],
+    [
+      RUNNER_PATH,
+      '--only',
+      entries.map((entry) => entry.name).join(','),
+      ...(cacheMode === '--keep-cache' ? [] : [cacheMode]),
+    ],
     { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'] },
   );
   child.stdout.pipe(logStream, { end: false });
@@ -105,12 +136,13 @@ async function runScript(scriptPath) {
 const isMain = path.resolve(fileURLToPath(import.meta.url)) === path.resolve(process.argv[1] ?? '');
 if (isMain) {
   try {
-    const { jobs, resume } = parseArgs(process.argv.slice(2));
+    const { jobs, resume, cacheMode } = parseArgs(process.argv.slice(2));
     const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8'));
     const unavailable = manifest.entries.filter((entry) => entry.scanStatus);
     const entries = selectEntries(manifest.entries, {
       resume,
       reportsDir: REPORTS_DIR,
+      receiptsDir: RECEIPTS_DIR,
       toolVersion: manifest.toolVersion,
     });
     const batches = createBatches(entries);
@@ -126,7 +158,7 @@ if (isMain) {
       Array.from({ length: Math.min(jobs, batches.length) }, async () => {
         while (next < batches.length) {
           const index = next++;
-          results.push(await runBatch(batches[index], index, batches.length));
+          results.push(await runBatch(batches[index], index, batches.length, cacheMode));
         }
       }),
     );
@@ -160,7 +192,9 @@ if (isMain) {
           process.stderr.write(`History generation failed${history.error ? `: ${history.error}` : ''}.\n`);
           process.exitCode = 1;
         } else {
-          process.stdout.write(`All ${manifest.entries.length} repositories were scanned successfully.\n`);
+          process.stdout.write(
+            `${manifest.entries.length - unavailable.length}/${manifest.entries.length} reports verified for ${manifest.toolVersion}.\n`,
+          );
         }
       }
     }

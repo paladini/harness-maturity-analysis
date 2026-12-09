@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\996icu-996-icu",
+  "root": "/corpus/996icu-996-icu",
   "truncated": false,
   "verdicts": {
     "maturity": {

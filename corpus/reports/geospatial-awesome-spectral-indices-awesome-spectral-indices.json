@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-geospatial-awesome-spectral-indices-awesome-spectral-indices.LdhB8G",
+  "root": "/corpus/geospatial-awesome-spectral-indices-awesome-spectral-indices",
   "truncated": false,
   "verdicts": {
     "maturity": {

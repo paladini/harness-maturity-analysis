@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-lfariabr-masters-swe-ai-993944558",
+  "root": "/corpus/ai-ide-lfariabr-masters-swe-ai-993944558",
   "truncated": false,
   "verdicts": {
     "maturity": {

@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\signalapp-signal-android",
+  "root": "/corpus/signalapp-signal-android",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 32,
+    "earned": 37,
     "max": 105,
-    "percent": 30
+    "percent": 35
   },
   "dimensions": [
     {
@@ -66,9 +66,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 6,
+      "earned": 11,
       "max": 20,
-      "percent": 30,
+      "percent": 55,
       "applicable": true
     },
     {
@@ -354,9 +354,9 @@
       "dimension": "sensors",
       "title": "Linter configured",
       "points": 5,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No linter configuration detected.",
+      "earned": 5,
+      "passed": true,
+      "evidence": "Found: ktlint in build.gradle.kts.",
       "remediation": "Add a linter config (eslint/biome, ruff, golangci-lint, clippy.toml, rubocop…) — linters give the agent instant, deterministic feedback on every edit.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-02",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 32,
+      "earned": 37,
       "max": 105,
-      "percent": 30
+      "percent": 35
     },
     "dimensions": [
       {
@@ -600,9 +600,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 6,
+        "earned": 11,
         "max": 20,
-        "percent": 30,
+        "percent": 55,
         "applicable": true
       },
       {
@@ -888,9 +888,9 @@
         "dimension": "sensors",
         "title": "Linter configured",
         "points": 5,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No linter configuration detected.",
+        "earned": 5,
+        "passed": true,
+        "evidence": "Found: ktlint in build.gradle.kts.",
         "remediation": "Add a linter config (eslint/biome, ruff, golangci-lint, clippy.toml, rubocop…) — linters give the agent instant, deterministic feedback on every edit.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-02",
         "severity": "error",

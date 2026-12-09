@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-dev-infra-nhost-nhost.kcqjSG",
+  "root": "/corpus/dev-infra-nhost-nhost",
   "truncated": false,
   "verdicts": {
     "maturity": {

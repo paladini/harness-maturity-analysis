@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\operit",
+  "root": "/corpus/operit",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -344,7 +344,7 @@
       "points": 6,
       "earned": 6,
       "passed": true,
-      "evidence": "node:test built-in (node --test), e.g. examples/worldbook/tests-dist/toolpkg_hook_runner.test.js.",
+      "evidence": "Gradle test configuration in app/build.gradle.kts; node:test built-in (node --test), e.g. examples/worldbook/tests-dist/toolpkg_hook_runner.test.js.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -879,7 +879,7 @@
         "points": 6,
         "earned": 6,
         "passed": true,
-        "evidence": "node:test built-in (node --test), e.g. examples/worldbook/tests-dist/toolpkg_hook_runner.test.js.",
+        "evidence": "Gradle test configuration in app/build.gradle.kts; node:test built-in (node --test), e.g. examples/worldbook/tests-dist/toolpkg_hook_runner.test.js.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",

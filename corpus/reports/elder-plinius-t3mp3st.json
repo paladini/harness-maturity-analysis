@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\elder-plinius-t3mp3st",
+  "root": "/corpus/elder-plinius-t3mp3st",
   "truncated": false,
   "verdicts": {
     "maturity": {

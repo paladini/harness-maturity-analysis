@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\game-ai-n0zom1z0-th06-headless",
+  "root": "/corpus/game-ai-n0zom1z0-th06-headless",
   "truncated": false,
   "verdicts": {
     "maturity": {

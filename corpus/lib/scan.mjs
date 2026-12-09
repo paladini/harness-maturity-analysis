@@ -6,6 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { reportMatchesToolVersion } from './history.mjs';
 
 const GIT_HTTP_OPTIONS = [
@@ -51,16 +52,6 @@ export function currentHead(dir) {
   }
 }
 
-/**
- * Fetches `ref` (a full SHA, a branch, or a tag) into `dest`. Tries a
- * shallow fetch first (fast; GitHub/GitLab serve this for public repos even
- * for arbitrary SHAs, not just branch tips); falls back to a full clone for
- * hosts that reject it. Reuses an existing `dest` only when its current
- * HEAD already matches `ref` exactly (which in practice only ever happens
- * for full-SHA refs — a branch name never string-equals a HEAD SHA, so
- * branch/tag requests always re-fetch, which is correct: the branch may
- * have moved since last time).
- */
 export function sparseCheckoutPatterns(excludes = []) {
   const patterns = excludes.map((excludedPath) => {
     const normalized = excludedPath.replaceAll('\\', '/').replace(/^\/+|\/+$/g, '');
@@ -116,31 +107,61 @@ function checkoutMatches(ref, dest, checkoutExcludes) {
     return false;
   }
 
+  const marker = path.join(dest, '.git', 'harness-corpus-compact');
+  if (existsSync(marker)) {
+    try {
+      sh('git', ['checkout', '--force', '-q', '--detach', ref], dest, {
+        env: { GIT_LFS_SKIP_SMUDGE: '1' },
+      });
+    } catch {
+      return false;
+    }
+    rmSync(marker);
+  }
+
   return worktreeMatchesHead(dest);
 }
 
-export function cloneAtRef(repoUrl, ref, dest, { checkoutExcludes = [] } = {}) {
+export function compactPinnedCheckout(dest) {
+  const marker = path.join(dest, '.git', 'harness-corpus-compact');
+  writeFileSync(marker, '');
+  const emptyTree = sh('git', ['mktree'], dest).trim();
+  sh('git', ['read-tree', '--reset', '-u', emptyTree], dest);
+}
+
+// Pinned fetches request one commit. Ad-hoc branches and tags may fall back
+// to broader refs and are always fetched again because their tips can move.
+export function cloneAtRef(repoUrl, ref, dest, { checkoutExcludes = [], pinned = false } = {}) {
   if (existsSync(dest)) {
     if (checkoutMatches(ref, dest, checkoutExcludes)) return { reused: true, headSha: ref };
     rmSync(dest, { recursive: true, force: true, maxRetries: 3, retryDelay: 150 });
   }
   mkdirSync(dest, { recursive: true });
-  sh('git', ['init', '-q'], dest);
+  sh('git', ['init', '-q', '--template='], dest);
   // Git for Windows otherwise rejects deeply nested fixture paths even when
   // NTFS can represent them. Keep the full tree rather than dropping signals.
   sh('git', ['config', 'core.longpaths', 'true'], dest);
+  sh('git', ['config', 'core.autocrlf', 'false'], dest);
   sh('git', ['remote', 'add', 'origin', repoUrl], dest);
   if (checkoutExcludes.length > 0) {
     sh('git', ['config', 'core.sparseCheckout', 'true'], dest);
     sh('git', ['config', 'core.protectNTFS', 'false'], dest);
+    sh('git', ['config', 'remote.origin.promisor', 'true'], dest);
+    sh('git', ['config', 'remote.origin.partialclonefilter', 'blob:none'], dest);
     const sparseCheckoutPath = path.join(dest, '.git', 'info', 'sparse-checkout');
+    mkdirSync(path.dirname(sparseCheckoutPath), { recursive: true });
     writeFileSync(sparseCheckoutPath, `${sparseCheckoutPatterns(checkoutExcludes).join('\n')}\n`, 'utf8');
   }
   let checkoutTarget = 'FETCH_HEAD';
   const objectFilter = checkoutExcludes.length > 0 ? ['--filter=blob:none'] : [];
   try {
-    sh('git', [...GIT_HTTP_OPTIONS, 'fetch', ...objectFilter, '--depth', '1', 'origin', ref], dest);
-  } catch {
+    sh(
+      'git',
+      [...GIT_HTTP_OPTIONS, 'fetch', '--no-tags', ...objectFilter, '--depth', '1', 'origin', ref],
+      dest,
+    );
+  } catch (error) {
+    if (pinned) throw error;
     sh(
       'git',
       [
@@ -168,7 +189,7 @@ export function cloneAtRef(repoUrl, ref, dest, { checkoutExcludes = [] } = {}) {
 
 /** Strict: throws unless the checked-out HEAD is exactly `commit`. Corpus pipeline only. */
 export function pinnedClone(repoUrl, commit, dest, options) {
-  const { reused, headSha } = cloneAtRef(repoUrl, commit, dest, options);
+  const { reused, headSha } = cloneAtRef(repoUrl, commit, dest, { ...options, pinned: true });
   if (headSha !== commit) {
     throw new Error(`checked out ${headSha}, expected pinned commit ${commit}`);
   }
@@ -210,7 +231,19 @@ export function resolveDefaultRef(repoUrl) {
 }
 
 export function runHarnessScore(toolVersion, targetDir, extraArgs = []) {
-  const out = shViaShim('npx', ['--yes', toolVersion, targetDir, '--json', ...extraArgs], process.cwd());
+  const localPackage = new URL('../../node_modules/harness-score/package.json', import.meta.url);
+  const localVersion = existsSync(localPackage)
+    ? JSON.parse(readFileSync(localPackage, 'utf8')).version
+    : null;
+  const scanArgs = [targetDir, '--json', ...extraArgs];
+  const out =
+    toolVersion === `harness-score@${localVersion}`
+      ? sh(
+          process.execPath,
+          [fileURLToPath(new URL('dist/cli.js', localPackage)), ...scanArgs],
+          process.cwd(),
+        )
+      : shViaShim('npx', ['--yes', toolVersion, ...scanArgs], process.cwd());
   const report = JSON.parse(out);
   if (!reportMatchesToolVersion(report, toolVersion)) {
     throw new Error(

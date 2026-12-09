@@ -54,10 +54,11 @@ describe('committed corpus history', () => {
 
   it('keeps every current raw report on the pinned scanner version', () => {
     for (const entry of manifest.entries) {
-      const report = JSON.parse(readFileSync(path.join(corpusDir, 'reports', `${entry.name}.json`), 'utf8'));
+      const reportPath = path.join(corpusDir, 'reports', `${entry.name}.json`);
       if (entry.scanStatus) {
-        expect(reportMatchesToolVersion(report, manifest.toolVersion), entry.name).toBe(false);
+        expect(existsSync(reportPath), entry.name).toBe(false);
       } else {
+        const report = JSON.parse(readFileSync(reportPath, 'utf8'));
         expect(reportMatchesToolVersion(report, manifest.toolVersion), entry.name).toBe(true);
       }
     }

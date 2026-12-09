@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\geospatial-apache-sis",
+  "root": "/corpus/geospatial-apache-sis",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 26,
+    "earned": 30,
     "max": 105,
-    "percent": 25
+    "percent": 29
   },
   "dimensions": [
     {
@@ -66,9 +66,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 7,
+      "earned": 11,
       "max": 20,
-      "percent": 35,
+      "percent": 55,
       "applicable": true
     },
     {
@@ -367,9 +367,9 @@
       "dimension": "sensors",
       "title": "Type checking in place",
       "points": 4,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No language ecosystem detected, and no type-checker configuration found.",
+      "earned": 4,
+      "passed": true,
+      "evidence": "Gradle JVM or Android plugin in endorsed/build.gradle.kts.",
       "remediation": "Enable static type checking (tsconfig.json with strict: true, mypy/pyright/ty for Python) — typed code is dramatically more harnessable: the compiler catches agent mistakes for free.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-03",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 26,
+      "earned": 30,
       "max": 105,
-      "percent": 25
+      "percent": 29
     },
     "dimensions": [
       {
@@ -600,9 +600,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 7,
+        "earned": 11,
         "max": 20,
-        "percent": 35,
+        "percent": 55,
         "applicable": true
       },
       {
@@ -901,9 +901,9 @@
         "dimension": "sensors",
         "title": "Type checking in place",
         "points": 4,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No language ecosystem detected, and no type-checker configuration found.",
+        "earned": 4,
+        "passed": true,
+        "evidence": "Gradle JVM or Android plugin in endorsed/build.gradle.kts.",
         "remediation": "Enable static type checking (tsconfig.json with strict: true, mypy/pyright/ty for Python) — typed code is dramatically more harnessable: the compiler catches agent mistakes for free.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-03",
         "severity": "error",

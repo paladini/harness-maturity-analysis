@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\geospatial-darkmoonight-rain",
+  "root": "/corpus/geospatial-darkmoonight-rain",
   "truncated": false,
   "verdicts": {
     "maturity": {

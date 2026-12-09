@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-google-research-google-research.0Sc7TQ",
+  "root": "/corpus/google-research-google-research",
   "truncated": false,
   "verdicts": {
     "maturity": {

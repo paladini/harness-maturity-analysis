@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-dev-infra-shakacode-react-on-rails.BRfa8n",
+  "root": "/corpus/dev-infra-shakacode-react-on-rails",
   "truncated": false,
   "verdicts": {
     "maturity": {

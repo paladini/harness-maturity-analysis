@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\op7418-guizang-ppt-skill",
+  "root": "/corpus/op7418-guizang-ppt-skill",
   "truncated": false,
   "verdicts": {
     "maturity": {

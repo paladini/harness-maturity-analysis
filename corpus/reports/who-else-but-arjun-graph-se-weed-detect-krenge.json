@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\who-else-but-arjun-graph-se-weed-detect-krenge",
+  "root": "/corpus/who-else-but-arjun-graph-se-weed-detect-krenge",
   "truncated": false,
   "verdicts": {
     "maturity": {

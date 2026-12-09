@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-xenitv1-codex-anywhere-proxy-1251608713",
+  "root": "/corpus/ai-ide-xenitv1-codex-anywhere-proxy-1251608713",
   "truncated": false,
   "verdicts": {
     "maturity": {

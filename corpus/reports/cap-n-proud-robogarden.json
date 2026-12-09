@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-cap-n-proud-robogarden.EWXxPZ",
+  "root": "/corpus/cap-n-proud-robogarden",
   "truncated": false,
   "verdicts": {
     "maturity": {

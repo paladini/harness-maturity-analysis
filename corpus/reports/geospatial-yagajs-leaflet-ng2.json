@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\geospatial-yagajs-leaflet-ng2",
+  "root": "/corpus/geospatial-yagajs-leaflet-ng2",
   "truncated": false,
   "verdicts": {
     "maturity": {

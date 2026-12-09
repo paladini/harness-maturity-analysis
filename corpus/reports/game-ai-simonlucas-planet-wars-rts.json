@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\game-ai-simonlucas-planet-wars-rts",
+  "root": "/corpus/game-ai-simonlucas-planet-wars-rts",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 24,
+    "earned": 34,
     "max": 105,
-    "percent": 23
+    "percent": 32
   },
   "dimensions": [
     {
@@ -66,9 +66,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 2,
+      "earned": 12,
       "max": 20,
-      "percent": 10,
+      "percent": 60,
       "applicable": true
     },
     {
@@ -341,9 +341,9 @@
       "dimension": "sensors",
       "title": "Test runner configured",
       "points": 6,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Found 11 test file(s), e.g. app/src/test/kotlin/games/planetwars/agents/UnifiedAgentInterfaceTest.kt, but no test runner or standard entry point detected.",
+      "earned": 6,
+      "passed": true,
+      "evidence": "Gradle test configuration in app/build.gradle.kts.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -367,9 +367,9 @@
       "dimension": "sensors",
       "title": "Type checking in place",
       "points": 4,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No language ecosystem detected, and no type-checker configuration found.",
+      "earned": 4,
+      "passed": true,
+      "evidence": "Gradle JVM or Android plugin in app/build.gradle.kts.",
       "remediation": "Enable static type checking (tsconfig.json with strict: true, mypy/pyright/ty for Python) — typed code is dramatically more harnessable: the compiler catches agent mistakes for free.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-03",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 24,
+      "earned": 34,
       "max": 105,
-      "percent": 23
+      "percent": 32
     },
     "dimensions": [
       {
@@ -600,9 +600,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 2,
+        "earned": 12,
         "max": 20,
-        "percent": 10,
+        "percent": 60,
         "applicable": true
       },
       {
@@ -875,9 +875,9 @@
         "dimension": "sensors",
         "title": "Test runner configured",
         "points": 6,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Found 11 test file(s), e.g. app/src/test/kotlin/games/planetwars/agents/UnifiedAgentInterfaceTest.kt, but no test runner or standard entry point detected.",
+        "earned": 6,
+        "passed": true,
+        "evidence": "Gradle test configuration in app/build.gradle.kts.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",
@@ -901,9 +901,9 @@
         "dimension": "sensors",
         "title": "Type checking in place",
         "points": 4,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No language ecosystem detected, and no type-checker configuration found.",
+        "earned": 4,
+        "passed": true,
+        "evidence": "Gradle JVM or Android plugin in app/build.gradle.kts.",
         "remediation": "Enable static type checking (tsconfig.json with strict: true, mypy/pyright/ty for Python) — typed code is dramatically more harnessable: the compiler catches agent mistakes for free.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-03",
         "severity": "error",

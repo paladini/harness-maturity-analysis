@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-geospatial-mapforge-org-mapforge.Nh3Ku9",
+  "root": "/corpus/geospatial-mapforge-org-mapforge",
   "truncated": false,
   "verdicts": {
     "maturity": {

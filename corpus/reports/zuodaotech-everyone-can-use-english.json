@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\zuodaotech-everyone-can-use-english",
+  "root": "/corpus/zuodaotech-everyone-can-use-english",
   "truncated": false,
   "verdicts": {
     "maturity": {

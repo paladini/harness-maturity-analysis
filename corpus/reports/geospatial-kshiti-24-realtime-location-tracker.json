@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\geospatial-kshiti-24-realtime-location-tracker",
+  "root": "/corpus/geospatial-kshiti-24-realtime-location-tracker",
   "truncated": false,
   "verdicts": {
     "maturity": {

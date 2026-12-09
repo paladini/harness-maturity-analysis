@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-dev-infra-covenantsql-covenantsql.PjNb1U",
+  "root": "/corpus/dev-infra-covenantsql-covenantsql",
   "truncated": false,
   "verdicts": {
     "maturity": {

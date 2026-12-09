@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-raga-ai-hub-ragaai-catalyst.pikNQh",
+  "root": "/corpus/raga-ai-hub-ragaai-catalyst",
   "truncated": false,
   "verdicts": {
     "maturity": {

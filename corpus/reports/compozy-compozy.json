@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\compozy-compozy",
+  "root": "/corpus/compozy-compozy",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -41,9 +41,9 @@
     "capped": false
   },
   "score": {
-    "earned": 94,
+    "earned": 97,
     "max": 108,
-    "percent": 87
+    "percent": 90
   },
   "dimensions": [
     {
@@ -57,9 +57,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 9,
+      "earned": 12,
       "max": 17,
-      "percent": 53,
+      "percent": 71,
       "applicable": true
     },
     {
@@ -218,9 +218,9 @@
       "dimension": "skills",
       "title": "Skills declare name and description",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills missing name/description frontmatter: .agents/skills/vercel-composition-patterns/SKILL.md",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 109 skill(s) declare name and description.",
       "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
       "severity": "error",
@@ -246,7 +246,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Skills with short/missing descriptions: .agents/skills/vercel-composition-patterns/SKILL.md, packages/launch-video/.agents/skills/remotion-best-practices/SKILL.md, packages/launch-video/.agents/skills/remotion-create/SKILL.md, packages/launch-video/.agents/skills/remotion-docs/SKILL.md, packages/launch-video/.agents/skills/remotion-maps/SKILL.md, packages/launch-video/.agents/skills/remotion-multimedia/SKILL.md, packages/launch-video/.agents/skills/remotion-render/SKILL.md, packages/launch-video/.agents/skills/remotion-saas/SKILL.md, packages/launch-video/.agents/skills/remotion-studio/SKILL.md, packages/launch-video/.agents/skills/remotion-upgrade/SKILL.md",
+      "evidence": "Skills with short/missing descriptions: packages/launch-video/.agents/skills/remotion-best-practices/SKILL.md, packages/launch-video/.agents/skills/remotion-create/SKILL.md, packages/launch-video/.agents/skills/remotion-docs/SKILL.md, packages/launch-video/.agents/skills/remotion-maps/SKILL.md, packages/launch-video/.agents/skills/remotion-multimedia/SKILL.md, packages/launch-video/.agents/skills/remotion-render/SKILL.md, packages/launch-video/.agents/skills/remotion-saas/SKILL.md, packages/launch-video/.agents/skills/remotion-studio/SKILL.md, packages/launch-video/.agents/skills/remotion-upgrade/SKILL.md",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -586,9 +586,9 @@
       "capped": false
     },
     "score": {
-      "earned": 94,
+      "earned": 97,
       "max": 108,
-      "percent": 87
+      "percent": 90
     },
     "dimensions": [
       {
@@ -602,9 +602,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 9,
+        "earned": 12,
         "max": 17,
-        "percent": 53,
+        "percent": 71,
         "applicable": true
       },
       {
@@ -763,9 +763,9 @@
         "dimension": "skills",
         "title": "Skills declare name and description",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills missing name/description frontmatter: .agents/skills/vercel-composition-patterns/SKILL.md",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 109 skill(s) declare name and description.",
         "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
         "severity": "error",
@@ -791,7 +791,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Skills with short/missing descriptions: .agents/skills/vercel-composition-patterns/SKILL.md, packages/launch-video/.agents/skills/remotion-best-practices/SKILL.md, packages/launch-video/.agents/skills/remotion-create/SKILL.md, packages/launch-video/.agents/skills/remotion-docs/SKILL.md, packages/launch-video/.agents/skills/remotion-maps/SKILL.md, packages/launch-video/.agents/skills/remotion-multimedia/SKILL.md, packages/launch-video/.agents/skills/remotion-render/SKILL.md, packages/launch-video/.agents/skills/remotion-saas/SKILL.md, packages/launch-video/.agents/skills/remotion-studio/SKILL.md, packages/launch-video/.agents/skills/remotion-upgrade/SKILL.md",
+        "evidence": "Skills with short/missing descriptions: packages/launch-video/.agents/skills/remotion-best-practices/SKILL.md, packages/launch-video/.agents/skills/remotion-create/SKILL.md, packages/launch-video/.agents/skills/remotion-docs/SKILL.md, packages/launch-video/.agents/skills/remotion-maps/SKILL.md, packages/launch-video/.agents/skills/remotion-multimedia/SKILL.md, packages/launch-video/.agents/skills/remotion-render/SKILL.md, packages/launch-video/.agents/skills/remotion-saas/SKILL.md, packages/launch-video/.agents/skills/remotion-studio/SKILL.md, packages/launch-video/.agents/skills/remotion-upgrade/SKILL.md",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

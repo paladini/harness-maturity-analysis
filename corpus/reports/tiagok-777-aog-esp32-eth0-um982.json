@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\tiagok-777-aog-esp32-eth0-um982",
+  "root": "/corpus/tiagok-777-aog-esp32-eth0-um982",
   "truncated": false,
   "verdicts": {
     "maturity": {

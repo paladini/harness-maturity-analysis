@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\phodal-auto-dev",
+  "root": "/corpus/phodal-auto-dev",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -35,9 +35,9 @@
     "capped": false
   },
   "score": {
-    "earned": 52,
+    "earned": 57,
     "max": 105,
-    "percent": 50
+    "percent": 54
   },
   "dimensions": [
     {
@@ -67,9 +67,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 12,
+      "earned": 17,
       "max": 20,
-      "percent": 60,
+      "percent": 85,
       "applicable": true
     },
     {
@@ -344,7 +344,7 @@
       "points": 6,
       "earned": 6,
       "passed": true,
-      "evidence": "mpp-ui/vitest.config.ts.",
+      "evidence": "mpp-ui/vitest.config.ts; Gradle test configuration in mpp-server/build.gradle.kts.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -355,9 +355,9 @@
       "dimension": "sensors",
       "title": "Linter configured",
       "points": 5,
-      "earned": 0,
-      "passed": false,
-      "evidence": "No linter configuration detected.",
+      "earned": 5,
+      "passed": true,
+      "evidence": "Found: ktlint in mpp-ui/build.gradle.kts.",
       "remediation": "Add a linter config (eslint/biome, ruff, golangci-lint, clippy.toml, rubocop…) — linters give the agent instant, deterministic feedback on every edit.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-02",
       "severity": "error",
@@ -570,9 +570,9 @@
       "capped": false
     },
     "score": {
-      "earned": 52,
+      "earned": 57,
       "max": 105,
-      "percent": 50
+      "percent": 54
     },
     "dimensions": [
       {
@@ -602,9 +602,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 12,
+        "earned": 17,
         "max": 20,
-        "percent": 60,
+        "percent": 85,
         "applicable": true
       },
       {
@@ -879,7 +879,7 @@
         "points": 6,
         "earned": 6,
         "passed": true,
-        "evidence": "mpp-ui/vitest.config.ts.",
+        "evidence": "mpp-ui/vitest.config.ts; Gradle test configuration in mpp-server/build.gradle.kts.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",
@@ -890,9 +890,9 @@
         "dimension": "sensors",
         "title": "Linter configured",
         "points": 5,
-        "earned": 0,
-        "passed": false,
-        "evidence": "No linter configuration detected.",
+        "earned": 5,
+        "passed": true,
+        "evidence": "Found: ktlint in mpp-ui/build.gradle.kts.",
         "remediation": "Add a linter config (eslint/biome, ruff, golangci-lint, clippy.toml, rubocop…) — linters give the agent instant, deterministic feedback on every edit.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-02",
         "severity": "error",

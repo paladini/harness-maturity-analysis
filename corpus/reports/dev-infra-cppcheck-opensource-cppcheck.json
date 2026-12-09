@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-cppcheck-opensource-cppcheck",
+  "root": "/corpus/dev-infra-cppcheck-opensource-cppcheck",
   "truncated": false,
   "verdicts": {
     "maturity": {

@@ -17,8 +17,8 @@ invariant harness-score itself holds).
 ```bash
 npm run corpus:run                    # clone every pinned repo (or reuse cache) + scan -> corpus/reports/*.json
 npm run corpus:run:parallel           # bounded four-job full run; reuses matching cache and prunes new checkouts
-npm run corpus:run:parallel -- --resume # continue after interruption, skipping current-version reports
-npm run corpus:run:parallel -- --jobs 2 # choose a smaller concurrency limit (1–8)
+npm run corpus:run:parallel -- --resume # retry missing/stale reports or exact-SHA receipts
+npm run corpus:run:parallel -- --jobs 2 # set the concurrency limit (1–32)
 npm run corpus:history                # backfill a history snapshot from the current matching reports
 npm run corpus:build                  # regenerate leaderboard, heatmap, and score-history results
 npm run site:build                    # regenerate docs/index.html (the GitHub Pages site)
@@ -35,11 +35,12 @@ npm run format                        # biome check --write
 `corpus:run:parallel` processes the full manifest in small batches to stay
 within Windows command-line limits. It keeps matching cached checkouts,
 removes newly fetched checkouts after scoring, and writes per-batch logs under
-`.cache/logs`. It records the append-only history snapshot only after every
+`.cache/logs`. Use `--keep-cache` to retain new checkouts and
+`HARNESS_CORPUS_CACHE_DIR` to share a dedicated cache between runs. It records the append-only history snapshot only after every
 batch succeeds and every report for a scannable manifest entry matches the
-pinned scanner version. Entries already marked unavailable remain recorded as
-such in history. Pass `--resume` to scan only missing or stale reports after an
-interruption or a failed batch.
+pinned scanner version and a matching exact-SHA/report-hash receipt. Entries
+already marked unavailable remain recorded as such in history. Pass `--resume`
+to retry reports or receipts that are missing, stale, or no longer match.
 
 CI (`.github/workflows/ci.yml`) runs lint, tests, and a data-integrity check
 that regenerates `results/` and `docs/index.html` from the committed
@@ -55,7 +56,7 @@ instead of just documented.
   `commit` in place — add a new entry or a dated note instead. The point of
   this study is that every claim traces back to a specific commit.
 - **`corpus/reports/*.json` are generated, not hand-edited.** They are the
-  raw, versioned output of `npx harness-score@<pinned> <path> --json`. If a
+  versioned output of `harness-score@<pinned> <path> --json` with stable corpus scan roots. If a
   number looks wrong, fix the manifest or file a critique — never hand-edit
   a report.
 - **`corpus/history/*.json` is append-only run evidence.** A complete

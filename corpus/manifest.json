@@ -1,8 +1,9 @@
 {
-  "$comment": "Each entry pins a repository to an exact commit for reproducible scanning. runDate and toolVersion identify the current historical run. toolVersion is the npm spec passed to `npx --yes <toolVersion>`. scanSubpath scans only part of a monorepo when set. checkoutExcludes omits platform-incompatible, non-harness data from checkout. isStressCase marks entries chosen because the scanner is expected to score them poorly or surprisingly — see METHODOLOGY.md. Never edit an existing entry's commit in place: add a new entry or a dated note instead.",
+  "$comment": "Each entry pins a repository to an exact commit for reproducible scanning. runDate and toolVersion identify the current historical run. toolVersion is the npm spec used to resolve the pinned scanner. scanSubpath scans only part of a monorepo when set. checkoutExcludes omits platform-incompatible, non-harness data from checkout. isStressCase marks entries chosen because the scanner is expected to score them poorly or surprisingly — see METHODOLOGY.md. Never edit an existing entry's commit in place: add a new entry or a dated note instead.",
   "schemaVersion": 2,
-  "runDate": "2026-12-06",
-  "toolVersion": "harness-score@1.12.3",
+  "runDate": "2026-12-09",
+  "runId": "scanner-refresh-1-12-5",
+  "toolVersion": "harness-score@1.12.5",
   "entries": [
     {
       "name": "harness-score",
@@ -20,7 +21,9 @@
       "commit": "62dd3cb61bbe6a6e6acbd0f171e0ea1067331445",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Known-good anchor from harness-score's own v0.1.2 real-world test — extensive .cursor/rules, skills, and subagents."
+      "notes": "Known-good anchor from harness-score's own v0.1.2 real-world test — extensive .cursor/rules, skills, and subagents.",
+      "scanStatus": "failed",
+      "scanNote": "GitHub API returned 404 for the pinned repository URL and pinned commit; the source was unavailable for a v1.12.5 scan."
     },
     {
       "name": "execa",
@@ -384,7 +387,9 @@
       "commit": "dc56a44fee5ac036807348bc48653bc93d714953",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "helm/helm adds the cloud-platforms stratum in Phase 1B wave 2. Tests whether infrastructure configuration and conventional automation are distinguished from agent-harness signals."
+      "notes": "helm/helm adds the cloud-platforms stratum in Phase 1B wave 2. Tests whether infrastructure configuration and conventional automation are distinguished from agent-harness signals.",
+      "scanStatus": "failed",
+      "scanNote": "harness-score@1.12.5 refused a complete maturity verdict because internal/chart/v3/loader/testdata/frobnitz_with_dev_null/null is an outside-root symlink."
     },
     {
       "name": "crossplane",
@@ -4364,9 +4369,7 @@
       "commit": "ef3cf7543204d99878c0dd913a05f6a506da4be8",
       "scanSubpath": null,
       "isStressCase": false,
-      "notes": "Phase 1F AI popularity rank 265; observed GitHub stars 13734. Purpose: Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.",
-      "scanStatus": "failed",
-      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
+      "notes": "Phase 1F AI popularity rank 265; observed GitHub stars 13734. Purpose: Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, ASR, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers."
     },
     {
       "name": "omi",
@@ -11476,9 +11479,7 @@
         "popularityRank": 301,
         "selectionMode": "popular",
         "archived": false
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "game-ai-arman-aminian-risk-game-ai-agent",
@@ -15530,9 +15531,7 @@
         "popularityRank": 258,
         "selectionMode": "popular",
         "archived": false
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "game-ai-llsourcell-ai-for-video-games-demo",
@@ -28894,6 +28893,8 @@
       "scanSubpath": null,
       "isStressCase": false,
       "notes": "GitHub top-software popularity cohort; 32188 stars observed 2026-10-10T16:37:00.227Z. Popularity is selection metadata, not Harness Score maturity. Selection ledger: corpus/selection-2026-10-10-github-top-software-1000.json.",
+      "scanStatus": "failed",
+      "scanNote": "harness-score@1.12.5 could not produce a complete maturity verdict because deploy/iso/minikube-iso/board/minikube/aarch64/rootfs-overlay/etc/systemd/system/getty.target.wants/getty@tty1.service is an absolute symlink to /usr/lib/systemd/system/getty@.service outside the repository root.",
       "selection": {
         "cohort": "github-top-software-popularity",
         "date": "2026-10-10",
@@ -29664,9 +29665,7 @@
         "canonicalSlug": "k1tbyte/Wand-Enhancer",
         "archived": false,
         "selectionMode": "popular"
-      },
-      "scanStatus": "failed",
-      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
+      }
     },
     {
       "name": "rikkaapps-shizuku",
@@ -37702,9 +37701,7 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 162
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "repowise-dev-repowise",
@@ -38040,9 +38037,7 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 87
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "lilimozi-openhanako",
@@ -40178,9 +40173,7 @@
         "focusCategory": "mcp-server-sdk",
         "starsObservedAt": "2026-10-10T22:51:58.705Z",
         "categorySearchRank": 247
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "intuitem-ciso-assistant-community",
@@ -52865,9 +52858,7 @@
         "selectionMode": "popular",
         "assistantConfigPath": "CLAUDE.md",
         "githubRepositoryId": 1098806891
-      },
-      "scanStatus": "failed",
-      "scanNote": "GitHub API returned 404 for the pinned repository URL; no public source was available for a Linux retry."
+      }
     },
     {
       "name": "ai-ide-musichen-assimilator-1250570496",
@@ -53014,9 +53005,7 @@
         "selectionMode": "popular",
         "assistantConfigPath": "AGENTS.md",
         "githubRepositoryId": 999524026
-      },
-      "scanStatus": "failed",
-      "scanNote": "The repository is available, but GitHub reported no commit found for the pinned SHA during the Linux retry."
+      }
     },
     {
       "name": "ai-ide-ianyangchina-ddbot-ieee-tro-2025-819476349",
@@ -55650,7 +55639,9 @@
       },
       "checkoutExcludes": [
         "test-videos"
-      ]
+      ],
+      "scanStatus": "failed",
+      "scanNote": "harness-score@1.12.5 refused a complete maturity verdict because bin/python is an outside-root symlink."
     },
     {
       "name": "ai-ide-siena30-prompt-engineering-1031772273",
@@ -100057,6 +100048,5 @@
         "selectionMode": "popular"
       }
     }
-  ],
-  "runId": "scanner-refresh-1-12-3"
+  ]
 }

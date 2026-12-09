@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\openmontage",
+  "root": "/corpus/openmontage",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -46,9 +46,9 @@
     "capped": false
   },
   "score": {
-    "earned": 65,
+    "earned": 70,
     "max": 105,
-    "percent": 62
+    "percent": 67
   },
   "dimensions": [
     {
@@ -62,9 +62,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 7,
+      "earned": 12,
       "max": 17,
-      "percent": 41,
+      "percent": 71,
       "applicable": true
     },
     {
@@ -223,9 +223,9 @@
       "dimension": "skills",
       "title": "Skills declare name and description",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills missing name/description frontmatter: .agents/skills/vercel-composition-patterns/SKILL.md, .claude/skills/vercel-composition-patterns/SKILL.md",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 139 skill(s) declare name and description.",
       "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
       "severity": "error",
@@ -249,9 +249,9 @@
       "dimension": "skills",
       "title": "Skill descriptions are trigger-worthy",
       "points": 2,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills with short/missing descriptions: .agents/skills/vercel-composition-patterns/SKILL.md, .claude/skills/vercel-composition-patterns/SKILL.md",
+      "earned": 2,
+      "passed": true,
+      "evidence": "All 139 skill description(s) are ≥40 characters.",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -581,9 +581,9 @@
       "capped": false
     },
     "score": {
-      "earned": 65,
+      "earned": 70,
       "max": 105,
-      "percent": 62
+      "percent": 67
     },
     "dimensions": [
       {
@@ -597,9 +597,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 7,
+        "earned": 12,
         "max": 17,
-        "percent": 41,
+        "percent": 71,
         "applicable": true
       },
       {
@@ -758,9 +758,9 @@
         "dimension": "skills",
         "title": "Skills declare name and description",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills missing name/description frontmatter: .agents/skills/vercel-composition-patterns/SKILL.md, .claude/skills/vercel-composition-patterns/SKILL.md",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 139 skill(s) declare name and description.",
         "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
         "severity": "error",
@@ -784,9 +784,9 @@
         "dimension": "skills",
         "title": "Skill descriptions are trigger-worthy",
         "points": 2,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills with short/missing descriptions: .agents/skills/vercel-composition-patterns/SKILL.md, .claude/skills/vercel-composition-patterns/SKILL.md",
+        "earned": 2,
+        "passed": true,
+        "evidence": "All 139 skill description(s) are ≥40 characters.",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",
