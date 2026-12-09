@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-niri-wm-niri.e3QLvV",
+  "root": "/corpus/niri-wm-niri",
   "truncated": false,
   "verdicts": {
     "maturity": {

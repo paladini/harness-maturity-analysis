@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-mlin-genomicsqlite.ZQ6X0d",
+  "root": "/corpus/mlin-genomicsqlite",
   "truncated": false,
   "verdicts": {
     "maturity": {

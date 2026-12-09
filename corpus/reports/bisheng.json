@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\bisheng",
+  "root": "/corpus/bisheng",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -247,7 +247,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Skills with short/missing descriptions: .claude/skills/code-review/SKILL.md, .claude/skills/sdd-review/SKILL.md, .claude/skills/task-review/SKILL.md, .cursor/skills/sdd-review/SKILL.md, .cursor/skills/task-review/SKILL.md",
+      "evidence": "Skills with short/missing descriptions: .claude/skills/code-review/SKILL.md",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -787,7 +787,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Skills with short/missing descriptions: .claude/skills/code-review/SKILL.md, .claude/skills/sdd-review/SKILL.md, .claude/skills/task-review/SKILL.md, .cursor/skills/sdd-review/SKILL.md, .cursor/skills/task-review/SKILL.md",
+        "evidence": "Skills with short/missing descriptions: .claude/skills/code-review/SKILL.md",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

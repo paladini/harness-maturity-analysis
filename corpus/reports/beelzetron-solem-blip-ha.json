@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\beelzetron-solem-blip-ha",
+  "root": "/corpus/beelzetron-solem-blip-ha",
   "truncated": false,
   "verdicts": {
     "maturity": {

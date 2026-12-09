@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\mukul975-anthropic-cybersecurity-skills",
+  "root": "/corpus/mukul975-anthropic-cybersecurity-skills",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -37,9 +37,9 @@
     "capped": false
   },
   "score": {
-    "earned": 49,
+    "earned": 47,
     "max": 105,
-    "percent": 47
+    "percent": 45
   },
   "dimensions": [
     {
@@ -53,9 +53,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 9,
+      "earned": 7,
       "max": 17,
-      "percent": 53,
+      "percent": 41,
       "applicable": true
     },
     {
@@ -240,9 +240,9 @@
       "dimension": "skills",
       "title": "Skill descriptions are trigger-worthy",
       "points": 2,
-      "earned": 2,
-      "passed": true,
-      "evidence": "All 818 skill description(s) are ≥40 characters.",
+      "earned": 0,
+      "passed": false,
+      "evidence": "Skills with short/missing descriptions: skills/implementing-beyondcorp-zero-trust-access-model/SKILL.md, skills/scanning-containers-with-trivy-in-cicd/SKILL.md",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -571,9 +571,9 @@
       "capped": false
     },
     "score": {
-      "earned": 49,
+      "earned": 47,
       "max": 105,
-      "percent": 47
+      "percent": 45
     },
     "dimensions": [
       {
@@ -587,9 +587,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 9,
+        "earned": 7,
         "max": 17,
-        "percent": 53,
+        "percent": 41,
         "applicable": true
       },
       {
@@ -774,9 +774,9 @@
         "dimension": "skills",
         "title": "Skill descriptions are trigger-worthy",
         "points": 2,
-        "earned": 2,
-        "passed": true,
-        "evidence": "All 818 skill description(s) are ≥40 characters.",
+        "earned": 0,
+        "passed": false,
+        "evidence": "Skills with short/missing descriptions: skills/implementing-beyondcorp-zero-trust-access-model/SKILL.md, skills/scanning-containers-with-trivy-in-cicd/SKILL.md",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

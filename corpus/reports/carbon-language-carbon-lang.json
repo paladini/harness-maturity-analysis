@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\carbon-language-carbon-lang",
+  "root": "/corpus/carbon-language-carbon-lang",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -36,15 +36,14 @@
     "index": 1,
     "name": "Documented",
     "nextLevelGaps": [
-      "context ≥ 60%",
-      "skills ≥ 30% or hooks ≥ 30%"
+      "context ≥ 60%"
     ],
     "capped": false
   },
   "score": {
-    "earned": 52,
+    "earned": 57,
     "max": 105,
-    "percent": 50
+    "percent": 54
   },
   "dimensions": [
     {
@@ -58,9 +57,9 @@
     {
       "id": "skills",
       "title": "Skills & Commands",
-      "earned": 4,
+      "earned": 9,
       "max": 17,
-      "percent": 24,
+      "percent": 53,
       "applicable": true
     },
     {
@@ -219,9 +218,9 @@
       "dimension": "skills",
       "title": "Skills declare name and description",
       "points": 3,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills missing name/description frontmatter: .agents/skills/agent_tools/SKILL.md, .agents/skills/bazel/SKILL.md, .agents/skills/builtins/SKILL.md, .agents/skills/code_style/SKILL.md, .agents/skills/diagnostics/SKILL.md, .agents/skills/github_cli/SKILL.md, .agents/skills/github_issues/SKILL.md, .agents/skills/jj/SKILL.md, .agents/skills/language_server/SKILL.md, .agents/skills/prek/SKILL.md, .agents/skills/proposals/SKILL.md, .agents/skills/review_testdata_changes/SKILL.md, .agents/skills/summarize_testdata_changes/SKILL.md, .agents/skills/toolchain_development/SKILL.md, .agents/skills/toolchain_tests/SKILL.md",
+      "earned": 3,
+      "passed": true,
+      "evidence": "All 15 skill(s) declare name and description.",
       "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
       "severity": "error",
@@ -245,9 +244,9 @@
       "dimension": "skills",
       "title": "Skill descriptions are trigger-worthy",
       "points": 2,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Skills with short/missing descriptions: .agents/skills/agent_tools/SKILL.md, .agents/skills/bazel/SKILL.md, .agents/skills/builtins/SKILL.md, .agents/skills/code_style/SKILL.md, .agents/skills/diagnostics/SKILL.md, .agents/skills/github_cli/SKILL.md, .agents/skills/github_issues/SKILL.md, .agents/skills/jj/SKILL.md, .agents/skills/language_server/SKILL.md, .agents/skills/prek/SKILL.md, .agents/skills/proposals/SKILL.md, .agents/skills/review_testdata_changes/SKILL.md, .agents/skills/summarize_testdata_changes/SKILL.md, .agents/skills/toolchain_development/SKILL.md, .agents/skills/toolchain_tests/SKILL.md",
+      "earned": 2,
+      "passed": true,
+      "evidence": "All 15 skill description(s) are ≥40 characters.",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -571,15 +570,14 @@
       "index": 1,
       "name": "Documented",
       "nextLevelGaps": [
-        "context ≥ 60%",
-        "skills ≥ 30% or hooks ≥ 30%"
+        "context ≥ 60%"
       ],
       "capped": false
     },
     "score": {
-      "earned": 52,
+      "earned": 57,
       "max": 105,
-      "percent": 50
+      "percent": 54
     },
     "dimensions": [
       {
@@ -593,9 +591,9 @@
       {
         "id": "skills",
         "title": "Skills & Commands",
-        "earned": 4,
+        "earned": 9,
         "max": 17,
-        "percent": 24,
+        "percent": 53,
         "applicable": true
       },
       {
@@ -754,9 +752,9 @@
         "dimension": "skills",
         "title": "Skills declare name and description",
         "points": 3,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills missing name/description frontmatter: .agents/skills/agent_tools/SKILL.md, .agents/skills/bazel/SKILL.md, .agents/skills/builtins/SKILL.md, .agents/skills/code_style/SKILL.md, .agents/skills/diagnostics/SKILL.md, .agents/skills/github_cli/SKILL.md, .agents/skills/github_issues/SKILL.md, .agents/skills/jj/SKILL.md, .agents/skills/language_server/SKILL.md, .agents/skills/prek/SKILL.md, .agents/skills/proposals/SKILL.md, .agents/skills/review_testdata_changes/SKILL.md, .agents/skills/summarize_testdata_changes/SKILL.md, .agents/skills/toolchain_development/SKILL.md, .agents/skills/toolchain_tests/SKILL.md",
+        "earned": 3,
+        "passed": true,
+        "evidence": "All 15 skill(s) declare name and description.",
         "remediation": "Add frontmatter with name: and description: to every SKILL.md — the agent decides whether to load a skill from those two fields alone.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-02",
         "severity": "error",
@@ -780,9 +778,9 @@
         "dimension": "skills",
         "title": "Skill descriptions are trigger-worthy",
         "points": 2,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Skills with short/missing descriptions: .agents/skills/agent_tools/SKILL.md, .agents/skills/bazel/SKILL.md, .agents/skills/builtins/SKILL.md, .agents/skills/code_style/SKILL.md, .agents/skills/diagnostics/SKILL.md, .agents/skills/github_cli/SKILL.md, .agents/skills/github_issues/SKILL.md, .agents/skills/jj/SKILL.md, .agents/skills/language_server/SKILL.md, .agents/skills/prek/SKILL.md, .agents/skills/proposals/SKILL.md, .agents/skills/review_testdata_changes/SKILL.md, .agents/skills/summarize_testdata_changes/SKILL.md, .agents/skills/toolchain_development/SKILL.md, .agents/skills/toolchain_tests/SKILL.md",
+        "earned": 2,
+        "passed": true,
+        "evidence": "All 15 skill description(s) are ≥40 characters.",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

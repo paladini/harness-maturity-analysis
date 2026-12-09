@@ -7,6 +7,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { pinnedClone, runHarnessScore } from './lib/scan.mjs';
+import { normalizeReportRoot } from './run.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MANIFEST_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), 'manifest.json');
@@ -53,7 +54,11 @@ for (const entry of entries) {
     const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: checkout, encoding: 'utf8' }).trim();
     if (head !== entry.commit) throw new Error(`Checked out ${head}; expected ${entry.commit}`);
     const scanTarget = entry.scanSubpath ? path.join(checkout, entry.scanSubpath) : checkout;
-    const report = runHarnessScore(manifest.toolVersion, scanTarget);
+    const report = normalizeReportRoot(
+      runHarnessScore(manifest.toolVersion, scanTarget),
+      entry.name,
+      entry.scanSubpath,
+    );
     const complete =
       report.verdicts?.maturity?.status === 'complete' || (!report.verdicts && Array.isArray(report.checks));
     const reportPath = path.join(REPORTS_DIR, `${entry.name}.json`);

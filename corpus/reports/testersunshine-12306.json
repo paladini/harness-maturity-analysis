@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\testersunshine-12306",
+  "root": "/corpus/testersunshine-12306",
   "truncated": false,
   "verdicts": {
     "maturity": {

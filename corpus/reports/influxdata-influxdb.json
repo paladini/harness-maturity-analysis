@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-influxdata-influxdb.gNm1FM",
+  "root": "/corpus/influxdata-influxdb",
   "truncated": false,
   "verdicts": {
     "maturity": {

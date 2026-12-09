@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\lukefire5156-smart-irrigation-using-artificial-intelligence-and-iot",
+  "root": "/corpus/lukefire5156-smart-irrigation-using-artificial-intelligence-and-iot",
   "truncated": false,
   "verdicts": {
     "maturity": {

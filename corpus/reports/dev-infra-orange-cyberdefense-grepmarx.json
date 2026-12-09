@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-dev-infra-orange-cyberdefense-grepmarx.8SDwrc",
+  "root": "/corpus/dev-infra-orange-cyberdefense-grepmarx",
   "truncated": false,
   "verdicts": {
     "maturity": {

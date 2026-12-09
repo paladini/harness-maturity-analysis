@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-xtdb-xtdb",
+  "root": "/corpus/dev-infra-xtdb-xtdb",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -39,9 +39,9 @@
     "capped": false
   },
   "score": {
-    "earned": 59,
+    "earned": 65,
     "max": 108,
-    "percent": 55
+    "percent": 60
   },
   "dimensions": [
     {
@@ -71,9 +71,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 6,
+      "earned": 12,
       "max": 20,
-      "percent": 30,
+      "percent": 60,
       "applicable": true
     },
     {
@@ -346,9 +346,9 @@
       "dimension": "sensors",
       "title": "Test runner configured",
       "points": 6,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Found 1149 test file(s), e.g. api/src/test/clojure/xtdb/api_require_test.clj, but no test runner or standard entry point detected.",
+      "earned": 6,
+      "passed": true,
+      "evidence": "Gradle test configuration in build.gradle.kts.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -573,9 +573,9 @@
       "capped": false
     },
     "score": {
-      "earned": 59,
+      "earned": 65,
       "max": 108,
-      "percent": 55
+      "percent": 60
     },
     "dimensions": [
       {
@@ -605,9 +605,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 6,
+        "earned": 12,
         "max": 20,
-        "percent": 30,
+        "percent": 60,
         "applicable": true
       },
       {
@@ -880,9 +880,9 @@
         "dimension": "sensors",
         "title": "Test runner configured",
         "points": 6,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Found 1149 test file(s), e.g. api/src/test/clojure/xtdb/api_require_test.clj, but no test runner or standard entry point detected.",
+        "earned": 6,
+        "passed": true,
+        "evidence": "Gradle test configuration in build.gradle.kts.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",

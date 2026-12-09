@@ -1,16 +1,17 @@
 #!/usr/bin/env node
 // Pinned-clone + harness-score scan runner. Zero dependencies, same invariant
 // as harness-score itself: given the same manifest, this produces the same
-// reports, byte for byte (module the machine-local `root` path).
-import { mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+// reports without embedding machine-local cache paths.
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, realpathSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHistorySnapshot, writeHistorySnapshot } from './lib/history.mjs';
-import { pinnedClone, runHarnessScore } from './lib/scan.mjs';
+import { compactPinnedCheckout, currentHead, pinnedClone, runHarnessScore, sh } from './lib/scan.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const CACHE_DIR = path.join(ROOT, '.cache', 'repos');
+const CACHE_DIR = path.resolve(process.env.HARNESS_CORPUS_CACHE_DIR || path.join(ROOT, '.cache', 'repos'));
 const REPORTS_DIR = path.join(__dirname, 'reports');
 const HISTORY_DIR = path.join(__dirname, 'history');
 const MANIFEST_PATH = path.join(__dirname, 'manifest.json');
@@ -23,15 +24,34 @@ export function parseArgs(argv) {
   return { only, skip, pruneCache: argv.includes('--prune-cache') };
 }
 
-export function normalizeReportRoot(report, cacheAlias, cacheRealPath) {
-  if (typeof report.root !== 'string') return report;
-  const alias = path.resolve(cacheAlias);
-  const realPath = path.resolve(cacheRealPath);
-  const aliasPrefix = `${alias}${path.sep}`;
-  if (report.root.startsWith(aliasPrefix)) {
-    report.root = `${realPath}${report.root.slice(alias.length)}`;
-  }
+export function normalizeReportRoot(report, name, scanSubpath) {
+  report.root = path.posix.join('/corpus', name, ...(scanSubpath ? [scanSubpath.replaceAll('\\', '/')] : []));
   return report;
+}
+
+function writeCheckoutReceipt(entry, reportPath, checkout) {
+  const bytes = readFileSync(reportPath);
+  const checkoutHead = currentHead(checkout);
+  if (checkoutHead !== entry.commit) {
+    throw new Error(`receipt checkout SHA ${checkoutHead} does not match pin ${entry.commit}`);
+  }
+  const receiptDir = path.join(__dirname, '..', '.cache', 'verified-checkouts');
+  mkdirSync(receiptDir, { recursive: true });
+  const receiptPath = path.join(receiptDir, `${entry.name}.json`);
+  const receipt = {
+    repository: entry.name,
+    repoUrl: entry.repoUrl,
+    commit: entry.commit,
+    checkoutHead,
+    checkoutDepth: Number(sh('git', ['rev-list', '--count', 'HEAD'], checkout).trim()),
+    excludedPaths: entry.checkoutExcludes ?? [],
+    scanSubpath: entry.scanSubpath,
+    report: `corpus/reports/${entry.name}.json`,
+    reportSha256: createHash('sha256').update(bytes).digest('hex'),
+  };
+  const temporaryReceipt = `${receiptPath}.${process.pid}.tmp`;
+  writeFileSync(temporaryReceipt, `${JSON.stringify(receipt)}\n`, 'utf8');
+  renameSync(temporaryReceipt, receiptPath);
 }
 
 // Guards the script body so vitest can import parseArgs (and, in principle,
@@ -41,7 +61,9 @@ const isMain = path.resolve(fileURLToPath(import.meta.url)) === path.resolve(pro
 if (isMain) {
   const { only, skip, pruneCache } = parseArgs(process.argv.slice(2));
   const manifest = JSON.parse(readFileSync(MANIFEST_PATH, 'utf8'));
-  const entries = manifest.entries.filter((e) => (!only || only.has(e.name)) && !skip?.has(e.name));
+  const entries = manifest.entries.filter(
+    (entry) => (only ? only.has(entry.name) : !entry.scanStatus) && !skip?.has(entry.name),
+  );
 
   if (entries.length === 0) {
     process.stderr.write('No matching manifest entries — check --only against corpus/manifest.json names.\n');
@@ -50,9 +72,14 @@ if (isMain) {
   mkdirSync(CACHE_DIR, { recursive: true });
   mkdirSync(REPORTS_DIR, { recursive: true });
 
+  const cacheRoot = realpathSync(CACHE_DIR);
+  const compactCache = process.argv.includes('--compact-cache');
   const summary = [];
   for (const entry of entries) {
-    const dest = path.join(CACHE_DIR, entry.name);
+    if (!/^[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(entry.name)) {
+      throw new Error(`invalid corpus cache name: ${entry.name}`);
+    }
+    const dest = path.join(cacheRoot, entry.name);
     process.stdout.write(`\n▶ ${entry.name}  (${entry.category})\n`);
     try {
       const { reused } = pinnedClone(entry.repoUrl, entry.commit, dest, {
@@ -63,21 +90,22 @@ if (isMain) {
       const scanTarget = entry.scanSubpath ? path.join(dest, entry.scanSubpath) : dest;
       const report = normalizeReportRoot(
         runHarnessScore(manifest.toolVersion, scanTarget),
-        CACHE_DIR,
-        realpathSync(CACHE_DIR),
+        entry.name,
+        entry.scanSubpath,
       );
 
-      writeFileSync(
-        path.join(REPORTS_DIR, `${entry.name}.json`),
-        `${JSON.stringify(report, null, 2)}\n`,
-        'utf8',
-      );
+      if (report.truncated || (report.verdicts && report.verdicts.maturity?.status !== 'complete')) {
+        throw new Error('scanner could not produce a complete maturity verdict');
+      }
+      const reportPath = path.join(REPORTS_DIR, `${entry.name}.json`);
+      const temporaryReport = `${reportPath}.${process.pid}.tmp`;
+      writeFileSync(temporaryReport, `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+      renameSync(temporaryReport, reportPath);
+      writeCheckoutReceipt(entry, reportPath, dest);
 
-      const { level, score, truncated, detectedHarnesses } = report;
-      const flags = [truncated ? 'TRUNCATED' : null].filter(Boolean).join(', ');
+      const { level, score, detectedHarnesses } = report;
       process.stdout.write(
         `  L${level.index} · ${level.name} — ${score.earned}/${score.max} (${score.percent}%)` +
-          `${flags ? ` [${flags}]` : ''}` +
           `${detectedHarnesses.length ? ` — detected: ${detectedHarnesses.join(', ')}` : ''}\n`,
       );
       summary.push({
@@ -88,8 +116,9 @@ if (isMain) {
         level: level.index,
         percent: score.percent,
       });
-      if (pruneCache && !reused) {
-        const cacheRoot = path.resolve(CACHE_DIR);
+      if (compactCache) {
+        compactPinnedCheckout(dest);
+      } else if (pruneCache && !reused) {
         const resolvedDest = path.resolve(dest);
         const relative = path.relative(cacheRoot, resolvedDest);
         if (
@@ -119,7 +148,11 @@ if (isMain) {
   const failed = summary.filter((s) => !s.ok);
   process.stdout.write(`\n${summary.length - failed.length}/${summary.length} scanned successfully.\n`);
   if (!only && !skip && failed.length === 0) {
-    const snapshot = createHistorySnapshot(manifest, new Map(summary.map((result) => [result.name, result])));
+    const results = new Map(summary.map((result) => [result.name, result]));
+    for (const entry of manifest.entries.filter((item) => item.scanStatus)) {
+      results.set(entry.name, { status: entry.scanStatus, error: entry.scanNote });
+    }
+    const snapshot = createHistorySnapshot(manifest, results);
     const snapshotPath = writeHistorySnapshot(HISTORY_DIR, snapshot);
     process.stdout.write(`History verified: ${path.relative(ROOT, snapshotPath)}\n`);
   } else if (!only) {

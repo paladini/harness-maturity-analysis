@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-souvikmajumder26-multi-agent-medical-assistant",
+  "root": "/corpus/dev-infra-souvikmajumder26-multi-agent-medical-assistant",
   "truncated": false,
   "verdicts": {
     "maturity": {

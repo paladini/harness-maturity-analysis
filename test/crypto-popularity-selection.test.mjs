@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 const json = (file) => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'));
@@ -96,16 +96,18 @@ describe('Phase 1D cryptocurrency software cohort', () => {
       expect(entry.commit).toBe(candidate.commit);
       expect(entry.checkoutStatus).toBe('complete');
       expect(entry.codeEvidence).toEqual({ ...candidate.codeEvidence, status: 'verified' });
-      const report = json(`corpus/reports/${candidate.name}.json`);
+      const reportPath = new URL(`../corpus/reports/${candidate.name}.json`, import.meta.url);
       const historical = history.entries.find((item) => item.name === candidate.name);
       const current = currentHistory.entries.find((item) => item.name === candidate.name);
       const manifestEntry = manifest.entries.find((item) => item.name === candidate.name);
       expect(historical.status).toBe('scored');
       if (manifestEntry.scanStatus === 'failed') {
+        expect(existsSync(reportPath)).toBe(false);
         expect(current.status).toBe('failed');
         expect(current.note).toBe(manifestEntry.scanNote);
         continue;
       }
+      const report = JSON.parse(readFileSync(reportPath, 'utf8'));
       expect(report.tool.version).toBe(manifest.toolVersion.replace('harness-score@', ''));
       expect(current.status).toBe('scored');
       expect(current.score).toEqual(report.score);

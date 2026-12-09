@@ -1,6 +1,6 @@
 # Dimension Heatmap
 
-_Percent earned per dimension, `harness-score@1.12.3`._
+_Percent earned per dimension, `harness-score@1.12.5`._
 
 | Repository | Context & Guides | Skills & Commands | Hooks & Guardrails | Sensors & Feedback | CI Feedback | Hygiene & Safety |
 |---|---|---|---|---|---|---|
@@ -9,6 +9,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ecc | 100% | 100% | 100% | 100% | 79% | 100% |
 | streamlit-streamlit | 100% | 88% | 100% | 100% | 100% | 85% |
 | yeachan-heo-oh-my-claudecode | 100% | 100% | 100% | 100% | 79% | 91% |
+| litefuse-litefuse | 90% | 100% | 71% | 100% | 100% | 100% |
 | ai-ide-shyftlabs-continuum-1250579815 | 100% | 71% | 86% | 100% | 100% | 100% |
 | dev-infra-shakacode-react-on-rails | 85% | 100% | 100% | 100% | 100% | 85% |
 | anthropic-cookbook | 100% | 100% | 57% | 100% | 100% | 100% |
@@ -22,8 +23,8 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | diegosouzapw-omniroute | 90% | 71% | 71% | 100% | 100% | 100% |
 | tw93-mole | 100% | 82% | 71% | 100% | 100% | 85% |
 | gastownhall-beads | 100% | 71% | 86% | 100% | 100% | 85% |
+| compozy-compozy | 90% | 71% | 71% | 100% | 100% | 100% |
 | idavidov13-agentic-playwright | 100% | 71% | 86% | 100% | 100% | 85% |
-| litefuse-litefuse | 90% | 71% | 71% | 100% | 100% | 100% |
 | kastalien-research-thoughtbox | 90% | 71% | 100% | 85% | 100% | 100% |
 | n8n | 100% | 53% | 71% | 100% | 100% | 100% |
 | oven-sh-bun | 100% | 71% | 100% | 100% | 79% | 80% |
@@ -34,13 +35,13 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-ktnyt-cclsp | 100% | 71% | 71% | 100% | 79% | 100% |
 | posthog-posthog | 90% | 100% | 57% | 100% | 100% | 83% |
 | bit | 100% | 53% | 86% | 100% | 100% | 87% |
+| game-ai-tristan578-project-forge | 75% | 100% | 86% | 85% | 79% | 100% |
 | ruvnet-ruview | 100% | 41% | 100% | 100% | 79% | 100% |
 | payloadcms-payload | 100% | 71% | 71% | 100% | 100% | 83% |
 | actualbudget-actual | 100% | 53% | 86% | 100% | 100% | 85% |
 | ai-ide-meowlynxsea-steward-1196309899 | 100% | 47% | 86% | 100% | 100% | 90% |
 | mlflow | 100% | 53% | 86% | 100% | 100% | 80% |
 | dyad | 100% | 53% | 86% | 100% | 100% | 80% |
-| compozy-compozy | 90% | 53% | 71% | 100% | 100% | 100% |
 | dev-infra-unstablebuild-rune | 100% | 47% | 86% | 100% | 100% | 87% |
 | onyx | 100% | 53% | 57% | 100% | 100% | 100% |
 | tambo | 100% | 100% | 0% | 100% | 100% | 100% |
@@ -69,7 +70,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | archon | 45% | 100% | 57% | 100% | 100% | 100% |
 | archestra-ai-archestra | 85% | 100% | 86% | 100% | 100% | 48% |
 | zcf | 85% | 53% | 71% | 85% | 100% | 100% |
-| game-ai-tristan578-project-forge | 75% | 71% | 86% | 85% | 79% | 100% |
 | home-assistant-core | 95% | 82% | 0% | 100% | 100% | 100% |
 | ai-ide-micheltlutz-dev-challenge-693855872 | 100% | 100% | 0% | 80% | 100% | 100% |
 | dify | 85% | 53% | 86% | 85% | 79% | 100% |
@@ -87,6 +87,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | nimbalyst-nimbalyst | 85% | 47% | 86% | 85% | 79% | 100% |
 | ai-ide-khan-wonder-blocks-123198469 | 90% | 53% | 71% | 100% | 79% | 87% |
 | playwright | 100% | 100% | 0% | 85% | 79% | 100% |
+| dagster | 100% | 100% | 0% | 100% | 100% | 70% |
 | apify-apify-mcp-server | 100% | 82% | 0% | 100% | 79% | 100% |
 | dev-infra-superset-sh-superset | 100% | 82% | 0% | 100% | 79% | 100% |
 | cline | 55% | 71% | 57% | 100% | 100% | 100% |
@@ -120,6 +121,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | getpaseo-paseo | 100% | 53% | 0% | 100% | 100% | 100% |
 | dograh-hq-dograh | 100% | 71% | 0% | 85% | 100% | 100% |
 | ascending-llc-jarvis-registry | 100% | 53% | 0% | 100% | 100% | 100% |
+| colemurray-background-agents | 100% | 53% | 0% | 100% | 100% | 100% |
 | doobidoo-mcp-memory-service | 100% | 71% | 71% | 60% | 57% | 100% |
 | ai-ide-jf1shh-agentic-app-harness-1307809416 | 75% | 53% | 71% | 85% | 79% | 100% |
 | dev-infra-libredb-libredb-studio | 90% | 82% | 0% | 100% | 79% | 100% |
@@ -134,6 +136,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-samuelclay-newsblur | 100% | 71% | 71% | 40% | 79% | 100% |
 | hermes-desktop | 45% | 53% | 71% | 100% | 100% | 100% |
 | tldraw-tldraw | 45% | 53% | 100% | 100% | 100% | 80% |
+| langfuse | 90% | 53% | 0% | 100% | 100% | 100% |
 | airflow | 90% | 53% | 0% | 100% | 100% | 100% |
 | react | 85% | 82% | 43% | 100% | 79% | 65% |
 | cherry-studio | 90% | 53% | 0% | 100% | 100% | 100% |
@@ -156,7 +159,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | vllm | 100% | 53% | 0% | 100% | 100% | 85% |
 | pulumi | 100% | 53% | 0% | 100% | 79% | 100% |
 | pytorch | 100% | 53% | 0% | 100% | 79% | 100% |
-| dagster | 100% | 71% | 0% | 100% | 100% | 70% |
 | deepseek-harness | 100% | 53% | 0% | 85% | 100% | 100% |
 | suna | 100% | 53% | 0% | 100% | 100% | 83% |
 | kornia | 100% | 53% | 0% | 100% | 100% | 85% |
@@ -211,14 +213,12 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ag-ui-protocol-ag-ui | 85% | 53% | 0% | 100% | 100% | 87% |
 | spec-kitty-spec-kitty | 100% | 41% | 0% | 100% | 79% | 100% |
 | ai-ide-cleaniquecoders-kickoff-1029706155 | 75% | 100% | 0% | 100% | 79% | 75% |
-| ai-ide-shrimpshiro-monet-kove-1304715394 | 100% | 71% | 0% | 85% | 79% | 90% |
 | ai-ide-phazzie-tarotoutmyheart-1091371041 | 75% | 53% | 0% | 100% | 100% | 100% |
 | dev-infra-eclipse-che-che | 100% | 71% | 0% | 70% | 100% | 87% |
 | dev-infra-liam-hq-liam | 100% | 47% | 0% | 100% | 100% | 80% |
 | dragonflydb-dragonfly | 85% | 53% | 71% | 55% | 100% | 85% |
 | ai-ide-benkruger-flow-1162158683 | 90% | 82% | 100% | 75% | 0% | 85% |
 | langflow | 100% | 24% | 0% | 100% | 100% | 100% |
-| colemurray-background-agents | 100% | 24% | 0% | 100% | 100% | 100% |
 | cocoindex-io-cocoindex-code | 45% | 53% | 57% | 100% | 79% | 100% |
 | autogpt | 90% | 53% | 0% | 100% | 100% | 80% |
 | opik | 90% | 53% | 0% | 100% | 100% | 80% |
@@ -226,11 +226,13 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | doris | 100% | 53% | 0% | 85% | 100% | 85% |
 | opensandbox | 100% | 53% | 0% | 85% | 79% | 100% |
 | md | 100% | 53% | 0% | 100% | 100% | 70% |
+| koog | 100% | 53% | 0% | 85% | 79% | 100% |
 | mui-material-ui | 100% | 53% | 0% | 100% | 57% | 100% |
 | makeplane-plane | 90% | 53% | 0% | 100% | 71% | 100% |
 | cypress-io-cypress | 100% | 53% | 0% | 85% | 79% | 100% |
 | davila7-claude-code-templates | 90% | 47% | 86% | 60% | 79% | 78% |
 | grafana-loki | 100% | 53% | 0% | 100% | 79% | 85% |
+| charmbracelet-crush | 100% | 53% | 0% | 100% | 57% | 100% |
 | prest-prest | 85% | 53% | 0% | 100% | 79% | 100% |
 | ai-ide-os-factory-har-1283354974 | 100% | 53% | 0% | 100% | 57% | 100% |
 | ai-ide-homeassistant-extras-whisker-1182006131 | 100% | 53% | 0% | 100% | 57% | 100% |
@@ -268,7 +270,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | addyosmani-agent-skills | 100% | 100% | 0% | 40% | 79% | 100% |
 | chen08209-flclash | 100% | 53% | 71% | 40% | 79% | 87% |
 | ai-ide-n4m3z-forge-obsidian-1153107832 | 100% | 53% | 57% | 45% | 71% | 100% |
-| langfuse | 90% | 24% | 0% | 100% | 100% | 100% |
 | mempalace | 45% | 71% | 0% | 100% | 100% | 100% |
 | zeroclaw | 100% | 24% | 0% | 100% | 100% | 90% |
 | dicklesworthstone-mcp-agent-mail | 45% | 0% | 86% | 100% | 100% | 100% |
@@ -278,6 +279,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | lmcache | 90% | 53% | 0% | 100% | 100% | 70% |
 | plano | 90% | 53% | 0% | 70% | 100% | 100% |
 | max-sixty-worktrunk | 100% | 53% | 0% | 75% | 100% | 85% |
+| ai-ide-consensys-incorporated-doc-linea-559899547 | 95% | 53% | 0% | 100% | 50% | 100% |
 | mem0 | 100% | 0% | 0% | 100% | 100% | 100% |
 | daily-stock-analysis | 100% | 24% | 0% | 100% | 79% | 100% |
 | oh-my-pi | 100% | 0% | 0% | 100% | 100% | 100% |
@@ -301,6 +303,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | github-copilot-sdk | 100% | 53% | 0% | 100% | 79% | 70% |
 | kagent-dev-kagent | 100% | 53% | 0% | 85% | 79% | 80% |
 | matrixorigin-matrixone | 65% | 53% | 0% | 100% | 79% | 100% |
+| ai-ide-jvsena42-mandacaru-939392945 | 100% | 71% | 0% | 85% | 57% | 85% |
 | ai-ide-feliperochadev-little-words-1173950629 | 100% | 18% | 43% | 85% | 50% | 100% |
 | ai-ide-tournymasterbot-shattered-archive-927790861 | 100% | 53% | 0% | 100% | 79% | 70% |
 | dev-infra-jetbrains-intellij-community | 100% | 53% | 0% | 85% | 100% | 65% |
@@ -346,6 +349,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | disler-claude-code-hooks-multi-agent-observability | 85% | 100% | 100% | 30% | 0% | 90% |
 | ai-ide-involvex-happy-vibecode-1192337987 | 85% | 82% | 0% | 90% | 29% | 91% |
 | openhands | 45% | 53% | 0% | 100% | 100% | 100% |
+| docling | 45% | 53% | 0% | 100% | 100% | 100% |
 | librechat | 45% | 53% | 0% | 100% | 100% | 100% |
 | qwen-code | 45% | 53% | 0% | 100% | 100% | 100% |
 | qm | 45% | 53% | 0% | 100% | 100% | 100% |
@@ -356,7 +360,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | colinhacks-zod | 40% | 53% | 0% | 100% | 100% | 100% |
 | karakeep-app-karakeep | 45% | 53% | 0% | 100% | 100% | 100% |
 | pmndrs-react-spring | 45% | 53% | 0% | 100% | 100% | 100% |
-| charmbracelet-crush | 100% | 24% | 0% | 100% | 57% | 100% |
 | modelcontextprotocol-python-sdk | 45% | 71% | 0% | 100% | 79% | 100% |
 | op7418-codepilot | 100% | 0% | 0% | 85% | 100% | 100% |
 | microsoft-agent-governance-toolkit | 100% | 0% | 0% | 85% | 100% | 100% |
@@ -385,6 +388,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-flexprice-flexprice | 100% | 53% | 0% | 75% | 79% | 80% |
 | geospatial-ruvnet-worldgraph | 85% | 71% | 0% | 75% | 79% | 78% |
 | ai-ide-hamidrezarezaeigithub-man-agent-ment-1223084030 | 85% | 100% | 57% | 0% | 79% | 90% |
+| ai-ide-ldanh270-dev-core-erp-1246755772 | 90% | 71% | 0% | 100% | 29% | 85% |
 | ai-ide-omarsuniaga-suniplayer-1051931255 | 100% | 71% | 0% | 85% | 29% | 90% |
 | keycloak | 85% | 0% | 0% | 100% | 100% | 100% |
 | hermes-agent | 100% | 0% | 0% | 100% | 79% | 100% |
@@ -398,6 +402,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | intentkit | 100% | 0% | 0% | 100% | 79% | 100% |
 | louislam-uptime-kuma | 100% | 0% | 0% | 100% | 79% | 100% |
 | openinterpreter-openinterpreter | 100% | 0% | 0% | 100% | 79% | 100% |
+| chakra-ui-chakra-ui | 45% | 47% | 0% | 100% | 100% | 100% |
 | chatwoot-chatwoot | 85% | 0% | 0% | 100% | 100% | 100% |
 | wailsapp-wails | 100% | 0% | 0% | 100% | 79% | 100% |
 | getzep-graphiti | 100% | 0% | 0% | 100% | 79% | 100% |
@@ -431,6 +436,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-hishamkaram-gismanager | 45% | 82% | 0% | 100% | 79% | 85% |
 | vscode | 60% | 59% | 43% | 85% | 100% | 57% |
 | dbt | 100% | 53% | 0% | 100% | 79% | 50% |
+| openmontage | 75% | 71% | 0% | 60% | 79% | 100% |
 | openvino | 65% | 71% | 0% | 100% | 79% | 70% |
 | shadcn-ui-ui | 65% | 53% | 0% | 100% | 79% | 85% |
 | microsoft-typescript | 65% | 53% | 0% | 85% | 79% | 100% |
@@ -458,7 +464,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | galaxy-dawn-claude-scholar | 45% | 100% | 100% | 10% | 57% | 100% |
 | evermind-ai-raven | 100% | 0% | 0% | 100% | 100% | 80% |
 | jordanhubbard-loom | 90% | 0% | 0% | 100% | 79% | 100% |
-| ai-ide-consensys-incorporated-doc-linea-559899547 | 95% | 24% | 0% | 100% | 50% | 100% |
 | ai-ide-nogic1008-ha-aircloudhome-1163192909 | 100% | 18% | 0% | 100% | 71% | 85% |
 | ai-ide-aliou-obsidian-flint-1240829846 | 45% | 53% | 0% | 100% | 100% | 90% |
 | ai-ide-estebangarviso-nextjs-template-1346942186 | 100% | 0% | 0% | 90% | 100% | 90% |
@@ -475,7 +480,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | homebrew-brew | 100% | 0% | 71% | 35% | 79% | 100% |
 | modelscope-ms-agent | 100% | 53% | 0% | 30% | 100% | 100% |
 | geospatial-lipas-liikuntapaikat-lipas | 65% | 82% | 100% | 10% | 71% | 80% |
-| fakeflix | 45% | 82% | 0% | 100% | 79% | 78% |
 | claude-mem | 85% | 18% | 0% | 100% | 79% | 87% |
 | voicestudio | 45% | 82% | 0% | 75% | 79% | 100% |
 | gradio | 45% | 53% | 0% | 100% | 79% | 100% |
@@ -491,7 +495,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | moment-moment | 45% | 53% | 0% | 100% | 100% | 85% |
 | meteor-meteor | 45% | 53% | 0% | 100% | 100% | 85% |
 | herdrdev-herdr | 45% | 53% | 0% | 100% | 100% | 85% |
-| chakra-ui-chakra-ui | 45% | 35% | 0% | 100% | 100% | 100% |
 | ant-design-ant-design-pro | 45% | 53% | 0% | 100% | 100% | 85% |
 | tirth8205-code-review-graph | 100% | 0% | 0% | 100% | 79% | 87% |
 | atuinsh-atuin | 45% | 53% | 0% | 100% | 79% | 100% |
@@ -553,6 +556,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-tikoci-lsp-routeros-ts-999266979 | 100% | 0% | 0% | 100% | 79% | 85% |
 | ai-ide-evgeniiklepilin-open-coupon-1117670595 | 45% | 29% | 0% | 100% | 100% | 100% |
 | ai-ide-stifler7-memex-1233986887 | 100% | 0% | 0% | 100% | 79% | 85% |
+| ai-ide-decimozs-portfolio-999524026 | 45% | 53% | 0% | 100% | 71% | 100% |
 | ai-ide-vbonk-ccstatusline-1181106481 | 100% | 0% | 0% | 85% | 79% | 100% |
 | dev-infra-mochajs-mocha | 100% | 0% | 0% | 100% | 57% | 100% |
 | dev-infra-baserow-baserow | 45% | 53% | 0% | 100% | 100% | 80% |
@@ -566,7 +570,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | zai-org-zcode | 90% | 53% | 0% | 100% | 21% | 83% |
 | dev-infra-starrocks-starrocks | 90% | 53% | 29% | 35% | 79% | 87% |
 | headroom | 65% | 0% | 0% | 100% | 100% | 100% |
-| docling | 45% | 24% | 0% | 100% | 100% | 100% |
 | fastgpt | 45% | 41% | 0% | 100% | 100% | 85% |
 | cog | 45% | 59% | 0% | 100% | 79% | 85% |
 | mini-swe-agent | 100% | 0% | 0% | 80% | 100% | 85% |
@@ -575,6 +578,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | freecodecamp-freecodecamp | 65% | 0% | 0% | 100% | 100% | 100% |
 | remix-run-react-router | 45% | 53% | 0% | 90% | 79% | 100% |
 | seleniumhq-selenium | 100% | 0% | 0% | 100% | 79% | 80% |
+| k1tbyte-wand-enhancer | 100% | 0% | 0% | 100% | 50% | 100% |
 | bloopai-vibe-kanban | 100% | 0% | 0% | 100% | 50% | 100% |
 | othmanadi-planning-with-files | 45% | 71% | 86% | 30% | 79% | 85% |
 | rollup-rollup | 100% | 0% | 0% | 100% | 100% | 65% |
@@ -586,6 +590,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | kaiban-ai-kaibanjs | 65% | 0% | 0% | 100% | 100% | 100% |
 | ai-ide-trevor-nichols-agentrules-architect-896599737 | 100% | 18% | 0% | 100% | 29% | 100% |
 | ai-ide-panoptes-pocs-13283219 | 100% | 0% | 0% | 80% | 79% | 100% |
+| ai-ide-rensongroup-home-assistant-92548761 | 100% | 18% | 0% | 100% | 50% | 85% |
 | ai-ide-swr-moip-videoipath-automation-tool-925218601 | 100% | 0% | 0% | 80% | 79% | 100% |
 | ai-ide-vadolasi-codelabs-817640356 | 100% | 18% | 0% | 100% | 21% | 100% |
 | ai-ide-bobberrisford-affiliatemcp-1245964107 | 45% | 53% | 0% | 100% | 79% | 90% |
@@ -599,13 +604,14 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-lakeday-org-perch | 45% | 53% | 0% | 85% | 79% | 100% |
 | monkeycode | 65% | 53% | 0% | 100% | 79% | 65% |
 | game-ai-alexeyperov-unity-open-mcp | 100% | 53% | 0% | 60% | 79% | 70% |
+| dev-infra-get-convex-convex-backend | 65% | 53% | 0% | 100% | 79% | 65% |
+| dev-infra-kotest-kotest | 100% | 53% | 0% | 60% | 57% | 85% |
 | dev-infra-wannabespace-conar | 85% | 53% | 0% | 100% | 50% | 65% |
-| koog | 100% | 53% | 0% | 30% | 79% | 100% |
 | ai-ide-featurefactory-io-mimir-1067951860 | 85% | 71% | 0% | 40% | 57% | 100% |
-| ai-ide-ldanh270-dev-core-erp-1246755772 | 90% | 41% | 0% | 100% | 29% | 85% |
 | superzero11-openfarm | 90% | 53% | 0% | 45% | 71% | 100% |
 | dev-infra-kurrent-io-kurrentdb | 100% | 47% | 0% | 45% | 79% | 87% |
 | dev-infra-agent-sh-agentsys | 100% | 0% | 71% | 40% | 57% | 100% |
+| dev-infra-r3bl-org-r3bl-open-core | 100% | 53% | 0% | 75% | 29% | 87% |
 | rust | 100% | 0% | 0% | 100% | 79% | 75% |
 | mnn | 100% | 0% | 0% | 60% | 100% | 100% |
 | figma-context-mcp | 45% | 18% | 0% | 100% | 100% | 100% |
@@ -652,7 +658,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | sveltejs-svelte | 30% | 53% | 0% | 100% | 79% | 100% |
 | dev-infra-brocoders-nestjs-boilerplate | 30% | 53% | 0% | 100% | 79% | 100% |
 | geospatial-cablate-mcp-google-map | 30% | 53% | 0% | 100% | 79% | 100% |
-| openmontage | 75% | 41% | 0% | 60% | 79% | 100% |
 | clickhouse-clickhouse | 85% | 53% | 0% | 70% | 57% | 85% |
 | ai-ide-kshishtovsky-fluint-1313797996 | 100% | 41% | 0% | 75% | 57% | 75% |
 | flower | 100% | 53% | 0% | 10% | 100% | 100% |
@@ -728,7 +733,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | zi-yue-1129-datagen | 65% | 0% | 0% | 100% | 79% | 100% |
 | nk3750-clawlens | 65% | 0% | 0% | 100% | 79% | 100% |
 | ai-ide-martialbe-one-hub-689214770 | 100% | 0% | 0% | 100% | 29% | 100% |
-| ai-ide-rensongroup-home-assistant-92548761 | 85% | 18% | 0% | 100% | 50% | 85% |
 | ai-ide-sourcesurfer-vibeyard-windows-1203532891 | 45% | 71% | 0% | 60% | 79% | 100% |
 | ai-ide-ita-social-projects-victorycenter-client-958011135 | 100% | 0% | 0% | 100% | 79% | 65% |
 | ai-ide-thetom42-stock-portfolio-883617948 | 45% | 71% | 71% | 60% | 50% | 70% |
@@ -742,11 +746,11 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | recharts-recharts | 30% | 41% | 0% | 100% | 100% | 85% |
 | dev-infra-alexfazio-plankton | 10% | 0% | 100% | 100% | 79% | 85% |
 | dev-infra-citusdata-citus | 65% | 53% | 0% | 80% | 79% | 70% |
+| game-ai-xeldaralz-everything-claude-unity | 90% | 47% | 100% | 10% | 29% | 85% |
 | hiyouga-llamafactory | 100% | 53% | 0% | 50% | 79% | 65% |
 | halo-dev-halo | 100% | 71% | 0% | 55% | 50% | 65% |
 | standardagents-dmux | 100% | 0% | 71% | 60% | 29% | 85% |
 | ai-ide-ui5-openui5-15085215 | 100% | 53% | 0% | 85% | 0% | 85% |
-| ai-ide-jvsena42-mandacaru-939392945 | 100% | 71% | 0% | 30% | 57% | 85% |
 | ai-ide-finos-morphir-dotnet-251394937 | 85% | 53% | 0% | 30% | 100% | 85% |
 | ai-ide-projectbenyehuda-bybe-2914163 | 100% | 0% | 86% | 35% | 79% | 65% |
 | ai-ide-fly-onlyone-qingyi-1112969081 | 100% | 71% | 100% | 0% | 0% | 85% |
@@ -773,6 +777,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | corsairdev-corsair | 45% | 0% | 0% | 100% | 100% | 100% |
 | open-multi-agent-open-multi-agent | 100% | 0% | 0% | 60% | 79% | 100% |
 | tabularisdb-tabularis | 45% | 53% | 0% | 85% | 79% | 85% |
+| flowelement-xinliuyuansu-m-flow | 45% | 0% | 0% | 100% | 100% | 100% |
 | langroid-langroid | 45% | 0% | 0% | 100% | 100% | 100% |
 | runmaestro-maestro | 45% | 0% | 0% | 100% | 100% | 100% |
 | vercel-labs-fx | 100% | 0% | 0% | 60% | 79% | 100% |
@@ -797,6 +802,8 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | caseywebb-firefly | 45% | 0% | 0% | 100% | 100% | 100% |
 | dev-infra-web-infra-dev-midscene | 45% | 0% | 0% | 100% | 100% | 100% |
 | dev-infra-joemccann-dillinger | 100% | 18% | 0% | 100% | 0% | 100% |
+| dev-infra-moonrepo-moon | 45% | 53% | 0% | 100% | 79% | 70% |
+| dev-infra-xtdb-xtdb | 40% | 82% | 0% | 60% | 79% | 87% |
 | dev-infra-nizos-tdd-guard | 45% | 0% | 0% | 100% | 100% | 100% |
 | dev-infra-hexmostech-git-lrc | 100% | 0% | 0% | 75% | 57% | 100% |
 | geospatial-opengeos-geolibre | 45% | 0% | 0% | 100% | 100% | 100% |
@@ -862,9 +869,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-kulesh-canopy-1152912212 | 100% | 0% | 0% | 75% | 79% | 75% |
 | ai-ide-qepting91-claude-agent-suite-1148368795 | 45% | 29% | 0% | 80% | 79% | 100% |
 | ai-ide-sternelee-sendme-app-1043674986 | 100% | 0% | 0% | 75% | 57% | 90% |
-| dev-infra-get-convex-convex-backend | 65% | 24% | 0% | 100% | 79% | 65% |
 | dev-infra-github-codeql-action | 65% | 0% | 0% | 85% | 100% | 85% |
-| dev-infra-r3bl-org-r3bl-open-core | 100% | 24% | 0% | 75% | 29% | 87% |
 | geospatial-fityannugroho-idn-area-map | 65% | 0% | 0% | 100% | 79% | 85% |
 | unstract | 10% | 53% | 0% | 100% | 100% | 80% |
 | game-ai-jaylfc-taos | 30% | 53% | 0% | 60% | 100% | 100% |
@@ -877,7 +882,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-jamesoleinik-launch-control-1222961665 | 100% | 53% | 0% | 55% | 0% | 100% |
 | ai-ide-sayuru-akash-cca-lms-1140072253 | 90% | 53% | 0% | 45% | 29% | 100% |
 | ai-ide-aharbii-movie-finder-1188363063 | 100% | 71% | 0% | 0% | 50% | 100% |
-| dev-infra-kotest-kotest | 100% | 53% | 0% | 30% | 57% | 85% |
 | dev-infra-nunit-nunit | 100% | 53% | 0% | 30% | 57% | 85% |
 | dev-infra-supabase-supabase-swift | 100% | 53% | 0% | 0% | 79% | 100% |
 | vite | 65% | 0% | 0% | 100% | 100% | 65% |
@@ -1001,7 +1005,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | llnl-sundials | 45% | 53% | 0% | 80% | 79% | 70% |
 | pasteurlabs-tesseract-core | 45% | 0% | 0% | 80% | 100% | 100% |
 | antitoine-ha-solem-irrigation | 45% | 0% | 0% | 80% | 100% | 100% |
-| dev-infra-moonrepo-moon | 45% | 24% | 0% | 100% | 79% | 70% |
 | dev-infra-datazip-inc-olake | 65% | 0% | 0% | 100% | 100% | 60% |
 | game-ai-lxsolutions-studio-foundation | 30% | 53% | 0% | 60% | 79% | 100% |
 | fastapi-fastapi | 10% | 53% | 0% | 100% | 79% | 85% |
@@ -1036,15 +1039,16 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | undp-undp-national-carbon-registry | 45% | 47% | 0% | 85% | 57% | 80% |
 | nf-core-scdownstream | 85% | 0% | 0% | 50% | 100% | 85% |
 | dev-infra-xo-usql | 45% | 53% | 0% | 75% | 57% | 85% |
-| dev-infra-xtdb-xtdb | 40% | 82% | 0% | 30% | 79% | 87% |
 | dev-infra-dineug-erd-editor | 90% | 0% | 0% | 60% | 79% | 85% |
 | geospatial-jordangunn-gdal-mcp | 65% | 0% | 0% | 55% | 100% | 100% |
 | next-ai-draw-io | 10% | 0% | 0% | 100% | 100% | 100% |
 | mattpocock-sandcastle | 30% | 53% | 0% | 75% | 79% | 85% |
 | repowise-dev-repowise | 10% | 0% | 0% | 100% | 100% | 100% |
 | dev-infra-cloudquery-cloudquery | 10% | 29% | 0% | 100% | 79% | 100% |
+| flutter-flutter | 65% | 53% | 0% | 35% | 79% | 85% |
 | fastlane-fastlane | 85% | 53% | 0% | 35% | 57% | 80% |
 | worldflowai-everything-claude-code | 65% | 71% | 86% | 10% | 0% | 90% |
+| ai-ide-patrickdorneles-t20attributecalculator-545436943 | 90% | 53% | 0% | 60% | 0% | 90% |
 | eslint | 45% | 0% | 0% | 100% | 100% | 70% |
 | argo-cd | 45% | 0% | 0% | 100% | 79% | 85% |
 | pandas | 45% | 0% | 0% | 100% | 100% | 70% |
@@ -1075,6 +1079,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | langchain-ai-langgraph | 45% | 0% | 0% | 85% | 79% | 100% |
 | hashicorp-vault | 65% | 0% | 0% | 100% | 79% | 65% |
 | filebrowser-filebrowser | 45% | 0% | 0% | 100% | 79% | 85% |
+| carbon-language-carbon-lang | 45% | 53% | 0% | 70% | 79% | 70% |
 | twigpine-openclaude | 45% | 0% | 0% | 85% | 79% | 100% |
 | alibaba-nacos | 45% | 0% | 0% | 100% | 79% | 85% |
 | cjpais-handy | 45% | 0% | 0% | 100% | 79% | 85% |
@@ -1089,6 +1094,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | junhoyeo-tokscale | 45% | 0% | 0% | 100% | 79% | 85% |
 | openclaw-peekaboo | 45% | 53% | 0% | 40% | 79% | 100% |
 | natebjones-projects-ob1 | 45% | 0% | 0% | 85% | 79% | 100% |
+| phodal-auto-dev | 45% | 0% | 0% | 85% | 79% | 100% |
 | haris-musa-excel-mcp-server | 45% | 0% | 0% | 100% | 79% | 85% |
 | spacering-net-codeg | 45% | 0% | 0% | 100% | 79% | 85% |
 | dembrandt-dembrandt | 45% | 0% | 0% | 85% | 79% | 100% |
@@ -1265,6 +1271,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-n0freelunch-d2r-core-1168812027 | 100% | 0% | 0% | 75% | 0% | 100% |
 | ai-ide-slegroux-westside-la-events-1094790435 | 45% | 53% | 0% | 40% | 79% | 90% |
 | ad-si-woxi | 40% | 0% | 0% | 75% | 100% | 90% |
+| dev-infra-jetbrains-exposed | 45% | 53% | 0% | 60% | 57% | 85% |
 | dev-infra-snouzy-workout-cool | 40% | 0% | 0% | 100% | 50% | 100% |
 | dev-infra-orneryd-nornicdb | 45% | 0% | 0% | 75% | 100% | 85% |
 | dev-infra-itsallcode-openfasttrace | 45% | 53% | 0% | 60% | 57% | 85% |
@@ -1275,7 +1282,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | xberg-io-xberg | 10% | 0% | 0% | 100% | 79% | 100% |
 | microsoft-flint-chart | 10% | 0% | 0% | 100% | 79% | 100% |
 | paperdebugger-paperdebugger | 10% | 53% | 0% | 100% | 29% | 100% |
-| helm | 45% | 0% | 0% | 100% | 57% | 85% |
 | opentelemetry-collector | 45% | 0% | 0% | 100% | 57% | 85% |
 | siyuan | 45% | 0% | 0% | 85% | 79% | 85% |
 | reader | 45% | 0% | 0% | 85% | 57% | 100% |
@@ -1300,6 +1306,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-xusnitdinov-uzbek-humanizer-1328586939 | 45% | 53% | 0% | 40% | 79% | 85% |
 | ai-ide-nouradinabdurahman-devforgekit-1288715699 | 45% | 0% | 0% | 85% | 79% | 85% |
 | ai-ide-asmoyou-linx-1137950454 | 45% | 0% | 0% | 55% | 100% | 100% |
+| ai-ide-sps-l-joulie-1221127426 | 45% | 0% | 0% | 85% | 79% | 85% |
 | seevee-cap-alerts | 45% | 0% | 0% | 85% | 79% | 85% |
 | martinwoodward-haharvst | 65% | 0% | 0% | 80% | 79% | 70% |
 | dev-infra-pestphp-pest | 45% | 0% | 0% | 100% | 79% | 70% |
@@ -1325,6 +1332,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | influxdata-influxdb | 10% | 18% | 0% | 100% | 79% | 90% |
 | google-labs-code-design-md | 10% | 53% | 0% | 60% | 79% | 100% |
 | mark3labs-mcp-go | 30% | 0% | 0% | 100% | 57% | 100% |
+| aipentest-cyberstrikeai | 10% | 53% | 0% | 75% | 57% | 100% |
 | alphaxiv-openresearch | 30% | 0% | 0% | 100% | 79% | 85% |
 | tnt-likely-panwatch | 10% | 53% | 0% | 60% | 79% | 100% |
 | yyassin-floralyfe | 10% | 0% | 0% | 100% | 100% | 90% |
@@ -1363,7 +1371,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | game-ai-1deaaa-spark-arc-studio | 45% | 0% | 0% | 60% | 79% | 100% |
 | game-ai-yakoub-ai-phaser4-gamedev | 45% | 100% | 86% | 0% | 0% | 75% |
 | game-ai-vl4dt-godot-skills | 45% | 0% | 57% | 30% | 79% | 87% |
-| flutter-flutter | 65% | 24% | 0% | 35% | 79% | 85% |
 | rustdesk-rustdesk | 45% | 0% | 0% | 75% | 79% | 90% |
 | hakimel-reveal-js | 65% | 0% | 0% | 75% | 57% | 85% |
 | nektos-act | 45% | 0% | 0% | 100% | 57% | 80% |
@@ -1375,7 +1382,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | alexsjones-llmfit | 45% | 0% | 0% | 75% | 79% | 85% |
 | adguardteam-adguardhome | 55% | 0% | 0% | 100% | 29% | 85% |
 | alan2207-bulletproof-react | 45% | 0% | 0% | 100% | 100% | 50% |
-| carbon-language-carbon-lang | 45% | 24% | 0% | 70% | 79% | 70% |
 | filamentphp-filament | 45% | 0% | 0% | 100% | 79% | 65% |
 | grafana-k6 | 45% | 0% | 0% | 75% | 79% | 85% |
 | the1812-bilibili-evolved | 45% | 53% | 0% | 60% | 50% | 75% |
@@ -1390,7 +1396,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | openjiuwen-ai-jiuwenswarm | 65% | 0% | 0% | 100% | 0% | 100% |
 | generalaction-emdash | 45% | 0% | 0% | 75% | 57% | 100% |
 | peonping-peon-ping | 45% | 0% | 0% | 60% | 79% | 100% |
-| phodal-auto-dev | 45% | 0% | 0% | 60% | 79% | 100% |
 | vibiumdev-vibium | 45% | 0% | 0% | 60% | 79% | 100% |
 | yologdev-yoyo-evolve | 45% | 0% | 0% | 75% | 79% | 85% |
 | mezmo-aura | 45% | 0% | 0% | 75% | 57% | 100% |
@@ -1411,7 +1416,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-louisbrulenaudet-bodyboard-1046989201 | 100% | 0% | 0% | 60% | 29% | 85% |
 | ai-ide-enuno-tailscale-acl-1074008368 | 85% | 0% | 0% | 40% | 50% | 100% |
 | ai-ide-gewuyou-gframework-godot-template-1132800610 | 45% | 53% | 0% | 30% | 79% | 85% |
-| ai-ide-patrickdorneles-t20attributecalculator-545436943 | 90% | 24% | 0% | 60% | 0% | 90% |
 | ai-ide-ethicks-x-smaran-1347205999 | 100% | 0% | 0% | 60% | 21% | 90% |
 | ai-ide-mmzen-mm-nes-1061725322 | 45% | 0% | 0% | 75% | 79% | 85% |
 | ai-ide-iurykrieger-claude-yoke-1220508464 | 45% | 82% | 0% | 10% | 79% | 85% |
@@ -1426,6 +1430,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-bahdotsh-wrkflw | 45% | 0% | 0% | 75% | 79% | 85% |
 | dev-infra-sqlpage-sqlpage | 45% | 0% | 0% | 100% | 79% | 65% |
 | dev-infra-toss-frontend-fundamentals | 65% | 0% | 0% | 75% | 29% | 100% |
+| dev-infra-lemonappdev-konsist | 65% | 0% | 0% | 60% | 79% | 85% |
 | dev-infra-wgzhao-addax | 45% | 53% | 0% | 50% | 50% | 85% |
 | dev-infra-openfoodfacts-openfoodfacts-server | 65% | 0% | 0% | 65% | 79% | 80% |
 | dev-infra-icefiredb-icefiredb | 45% | 0% | 0% | 75% | 57% | 100% |
@@ -1629,6 +1634,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | docker-compose | 45% | 0% | 0% | 100% | 57% | 65% |
 | gchq-cyberchef | 45% | 0% | 0% | 65% | 79% | 85% |
 | zilliztech-claude-context | 45% | 0% | 0% | 85% | 29% | 100% |
+| tradesdontlie-tradingview-mcp | 45% | 0% | 0% | 65% | 79% | 85% |
 | letsfg-letsfg | 45% | 0% | 0% | 60% | 79% | 87% |
 | ai-ide-ilib-js-ilib-46331486 | 100% | 0% | 0% | 40% | 57% | 70% |
 | ai-ide-trebuchetdynamics-gormes-agent-1214791594 | 45% | 0% | 0% | 75% | 57% | 90% |
@@ -1693,7 +1699,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | restic-restic | 10% | 0% | 0% | 100% | 79% | 85% |
 | casey-just | 10% | 0% | 0% | 100% | 79% | 85% |
 | immutable-js-immutable-js | 10% | 0% | 0% | 100% | 79% | 85% |
-| kubernetes-minikube | 10% | 0% | 0% | 100% | 79% | 85% |
 | niklasvh-html2canvas | 10% | 0% | 0% | 100% | 79% | 85% |
 | iced-rs-iced | 10% | 0% | 0% | 100% | 79% | 85% |
 | parallax-jspdf | 10% | 0% | 0% | 100% | 79% | 85% |
@@ -1803,7 +1808,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-serapeum-org-pyramids | 10% | 0% | 0% | 100% | 79% | 85% |
 | geospatial-get-convex-geospatial | 10% | 0% | 0% | 100% | 79% | 85% |
 | game-ai-bgrenat-godot-game-dev-studio | 85% | 53% | 0% | 10% | 29% | 85% |
-| mukul975-anthropic-cybersecurity-skills | 90% | 53% | 0% | 0% | 50% | 75% |
 | 12-factor-agents | 100% | 0% | 0% | 60% | 0% | 85% |
 | ekko-studio | 45% | 0% | 0% | 60% | 57% | 100% |
 | game-ai-loomle-loomle | 45% | 0% | 0% | 60% | 79% | 85% |
@@ -1822,6 +1826,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-asaf5767-kai-1141366982 | 45% | 0% | 0% | 60% | 57% | 100% |
 | ai-ide-cuevaio-opencoder-1191170369 | 45% | 0% | 0% | 100% | 0% | 100% |
 | ai-ide-hillairet-ciftt-961170884 | 45% | 0% | 0% | 100% | 0% | 100% |
+| ai-ide-azyrn-pulsesms-1182848438 | 100% | 0% | 0% | 60% | 0% | 85% |
 | ai-ide-luongduy2798-local-coding-agent-1293406499 | 45% | 0% | 0% | 60% | 57% | 100% |
 | ai-ide-overture-stack-lyric-753239950 | 45% | 0% | 0% | 100% | 29% | 80% |
 | ai-ide-seshanktangudu-hackcrib-ai-1287446329 | 45% | 0% | 0% | 100% | 0% | 100% |
@@ -1834,9 +1839,10 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | beelzetron-solem-blip-ha | 45% | 0% | 0% | 60% | 79% | 85% |
 | bareli-schedule-wizard | 65% | 0% | 0% | 40% | 57% | 100% |
 | dev-infra-seleniumbase-seleniumbase | 45% | 0% | 0% | 40% | 79% | 100% |
-| dev-infra-jetbrains-exposed | 45% | 53% | 0% | 30% | 57% | 85% |
+| dev-infra-ktlint-ktlint | 45% | 0% | 0% | 60% | 79% | 85% |
 | dev-infra-px0-ai-px0 | 45% | 0% | 0% | 75% | 57% | 85% |
 | dev-infra-zhenorzz-goploy | 45% | 0% | 0% | 100% | 29% | 80% |
+| dev-infra-sonarsource-sonarlint-intellij | 45% | 0% | 0% | 60% | 79% | 85% |
 | geospatial-felixpalmer-a5 | 45% | 0% | 0% | 75% | 57% | 85% |
 | geospatial-dronedb-dronedb | 65% | 0% | 0% | 40% | 79% | 85% |
 | geospatial-camptocamp-tilecloud-chain | 45% | 0% | 0% | 80% | 50% | 85% |
@@ -1971,6 +1977,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-claimed-framework-claimed | 10% | 0% | 0% | 75% | 100% | 85% |
 | geospatial-paullecam-react-leaflet | 10% | 0% | 0% | 90% | 79% | 85% |
 | geospatial-mapcomponents-react-map-components-maplibre | 10% | 0% | 0% | 100% | 79% | 75% |
+| mukul975-anthropic-cybersecurity-skills | 90% | 41% | 0% | 0% | 50% | 75% |
 | better-shot | 45% | 53% | 0% | 20% | 57% | 85% |
 | toonflow-app | 45% | 0% | 0% | 35% | 79% | 100% |
 | game-ai-merlinhu1-codex-game-studio | 45% | 53% | 0% | 60% | 0% | 85% |
@@ -1988,6 +1995,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-onflow-flowyieldvaults-983638615 | 100% | 0% | 0% | 10% | 57% | 85% |
 | ai-ide-rm2thaddeus-pixel-detective-946078032 | 75% | 0% | 0% | 55% | 29% | 85% |
 | ai-ide-govtech-responsibleai-playbook-894357188 | 45% | 53% | 0% | 20% | 50% | 90% |
+| ai-ide-modelcode-ai-mcode-benchmark-1098806891 | 45% | 47% | 0% | 30% | 29% | 100% |
 | ai-ide-scbd-absch-cbd-int-15262773 | 45% | 0% | 0% | 85% | 29% | 85% |
 | ai-ide-pzhenzhou-leibrix-worker-1097149355 | 100% | 0% | 0% | 75% | 0% | 60% |
 | ai-ide-billcshi-jobbot-1262380674 | 45% | 0% | 0% | 60% | 57% | 90% |
@@ -1999,7 +2007,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ukhd-np-proteopy | 45% | 0% | 0% | 35% | 100% | 85% |
 | calvinmclean-automated-garden | 45% | 0% | 0% | 65% | 57% | 85% |
 | dev-infra-garden-io-garden | 45% | 0% | 0% | 70% | 79% | 65% |
-| dev-infra-lemonappdev-konsist | 65% | 0% | 0% | 30% | 79% | 85% |
 | geospatial-lolochristen-openlayers-blazor | 65% | 0% | 0% | 30% | 79% | 85% |
 | hyperledger-fabric | 10% | 0% | 0% | 100% | 57% | 85% |
 | lossless-cut | 10% | 0% | 0% | 85% | 79% | 85% |
@@ -2063,6 +2070,8 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-pressly-goose | 10% | 0% | 0% | 100% | 57% | 85% |
 | dev-infra-super-linter-super-linter | 10% | 0% | 0% | 70% | 79% | 100% |
 | dev-infra-abhivaikar-howtheytest | 10% | 0% | 0% | 85% | 57% | 100% |
+| dev-infra-robolectric-robolectric | 10% | 0% | 0% | 85% | 79% | 85% |
+| dev-infra-diffplug-spotless | 10% | 0% | 0% | 100% | 57% | 85% |
 | dev-infra-rosedblabs-rosedb | 10% | 0% | 0% | 100% | 57% | 85% |
 | dev-infra-vuejs-eslint-plugin-vue | 10% | 0% | 0% | 100% | 79% | 70% |
 | dev-infra-unum-cloud-usearch | 10% | 0% | 0% | 100% | 79% | 70% |
@@ -2139,6 +2148,8 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | datalab-org-datalab | 45% | 0% | 0% | 50% | 79% | 80% |
 | dev-infra-manticoresoftware-manticoresearch | 65% | 0% | 0% | 10% | 79% | 100% |
 | dev-infra-jrnl-org-jrnl | 45% | 0% | 0% | 80% | 29% | 85% |
+| dev-infra-objectbox-objectbox-java | 45% | 0% | 0% | 60% | 57% | 85% |
+| dev-infra-sonarsource-sonarqube-mcp-server | 45% | 0% | 0% | 60% | 57% | 85% |
 | geospatial-chengchuu-vue-china-map | 45% | 0% | 0% | 55% | 79% | 75% |
 | geospatial-koordinates-kart-qgis-plugin | 45% | 0% | 0% | 50% | 50% | 100% |
 | aider | 10% | 0% | 0% | 65% | 100% | 85% |
@@ -2252,6 +2263,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | vgteam-vg | 45% | 0% | 0% | 40% | 79% | 85% |
 | cloudless-garden-ha-gardena-smart-local-preview | 45% | 0% | 0% | 40% | 79% | 85% |
 | dev-infra-scylladb-scylladb | 85% | 0% | 0% | 10% | 79% | 75% |
+| dev-infra-detekt-detekt | 45% | 0% | 0% | 55% | 57% | 85% |
 | dev-infra-spotbugs-spotbugs | 65% | 0% | 0% | 55% | 29% | 85% |
 | dev-infra-kubenetworks-kubevpn | 45% | 0% | 0% | 75% | 29% | 85% |
 | geospatial-wybert-georouting | 45% | 0% | 0% | 40% | 57% | 100% |
@@ -2384,6 +2396,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | frappe-erpnext | 10% | 0% | 0% | 100% | 79% | 55% |
 | fastify-fastify | 10% | 0% | 0% | 85% | 57% | 85% |
 | inkonchain-ink-kit | 10% | 0% | 0% | 90% | 50% | 85% |
+| bumptech-glide | 10% | 0% | 0% | 85% | 57% | 85% |
 | openbmb-chatdev | 10% | 53% | 0% | 65% | 29% | 80% |
 | vuejs-vuex | 10% | 0% | 0% | 85% | 57% | 85% |
 | emscripten-core-emscripten | 10% | 0% | 0% | 70% | 79% | 85% |
@@ -2395,6 +2408,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dgehringer-sqsgenerator | 10% | 0% | 0% | 70% | 79% | 85% |
 | vanstinator-raincloudy | 5% | 0% | 0% | 80% | 50% | 100% |
 | dev-infra-transact-rs-sqlx | 10% | 0% | 0% | 100% | 79% | 55% |
+| dev-infra-mockito-mockito | 10% | 0% | 0% | 85% | 57% | 85% |
 | dev-infra-devexpress-testcafe | 10% | 0% | 0% | 85% | 57% | 85% |
 | dev-infra-jsx-eslint-eslint-plugin-react | 10% | 0% | 0% | 85% | 79% | 70% |
 | dev-infra-spatie-laravel-backup | 10% | 0% | 0% | 85% | 79% | 70% |
@@ -2436,14 +2450,10 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-amsterdam-amsterdam-agent-skills-1186980448 | 45% | 0% | 0% | 45% | 57% | 85% |
 | ai-ide-pingwu-maca-1052450090 | 45% | 29% | 0% | 30% | 21% | 100% |
 | ai-ide-21stdigital-statamic-cloudinary-418524345 | 45% | 0% | 0% | 100% | 0% | 70% |
-| ai-ide-azyrn-pulsesms-1182848438 | 100% | 0% | 0% | 30% | 0% | 85% |
-| ai-ide-sps-l-joulie-1221127426 | 45% | 0% | 0% | 30% | 79% | 85% |
 | dev-infra-mobsf-mobile-security-framework-mobsf | 45% | 0% | 0% | 30% | 79% | 85% |
-| dev-infra-ktlint-ktlint | 45% | 0% | 0% | 30% | 79% | 85% |
 | dev-infra-slick-slick | 100% | 0% | 0% | 10% | 29% | 85% |
 | dev-infra-semaphoreio-semaphore | 65% | 0% | 0% | 85% | 0% | 65% |
 | dev-infra-kipdata-kitesql | 45% | 0% | 0% | 45% | 57% | 85% |
-| dev-infra-sonarsource-sonarlint-intellij | 45% | 0% | 0% | 30% | 79% | 85% |
 | money-printer-turbo | 10% | 0% | 0% | 50% | 79% | 100% |
 | llms-from-scratch | 10% | 0% | 0% | 50% | 79% | 100% |
 | qlib | 10% | 0% | 0% | 35% | 100% | 100% |
@@ -2597,6 +2607,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | deepfakes-faceswap | 10% | 0% | 0% | 60% | 79% | 85% |
 | hkuds-cli-anything | 10% | 0% | 0% | 60% | 57% | 100% |
 | cathrynlavery-diagram-design | 10% | 71% | 0% | 0% | 79% | 85% |
+| lysine-dev-okhttp | 10% | 0% | 0% | 60% | 79% | 85% |
 | deusdata-codebase-memory-mcp | 10% | 0% | 0% | 60% | 79% | 85% |
 | aykutsarac-jsoncrack-com | 10% | 0% | 0% | 100% | 50% | 65% |
 | fuellabs-fuels-rs | 10% | 0% | 0% | 75% | 57% | 85% |
@@ -2648,6 +2659,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-cube2222-octosql | 10% | 0% | 0% | 75% | 57% | 85% |
 | dev-infra-catfan-medoo | 10% | 0% | 0% | 75% | 79% | 70% |
 | dev-infra-typedb-typedb | 10% | 0% | 0% | 75% | 57% | 85% |
+| dev-infra-triple-t-gradle-play-publisher | 10% | 0% | 0% | 60% | 79% | 85% |
 | dev-infra-upper-db | 10% | 0% | 0% | 75% | 57% | 85% |
 | dev-infra-olric-data-olric | 10% | 0% | 0% | 75% | 57% | 85% |
 | dev-infra-inducer-pudb | 5% | 0% | 0% | 80% | 79% | 70% |
@@ -2683,6 +2695,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-geotools-geotools | 10% | 0% | 0% | 75% | 57% | 85% |
 | geospatial-xeokit-xeokit-sdk | 10% | 0% | 0% | 60% | 57% | 100% |
 | geospatial-protomaps-basemaps | 10% | 0% | 0% | 60% | 79% | 85% |
+| geospatial-ev-map-evmap | 10% | 0% | 0% | 60% | 79% | 85% |
 | geospatial-osm-americana-openstreetmap-americana | 10% | 0% | 0% | 75% | 57% | 85% |
 | geospatial-gkjohnson-three-geojson | 10% | 0% | 0% | 65% | 50% | 100% |
 | geospatial-stiles-streetview-dl | 10% | 0% | 0% | 75% | 57% | 85% |
@@ -2760,7 +2773,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-semantic-release-semantic-release | 10% | 0% | 0% | 55% | 57% | 100% |
 | dev-infra-sqlalchemy-sqlalchemy | 5% | 0% | 0% | 75% | 79% | 70% |
 | dev-infra-ducaale-xh | 10% | 0% | 0% | 75% | 50% | 85% |
-| dev-infra-diffplug-spotless | 10% | 0% | 0% | 70% | 57% | 85% |
 | dev-infra-devtron-labs-devtron | 10% | 0% | 0% | 75% | 29% | 100% |
 | dev-infra-xerial-sqlite-jdbc | 5% | 0% | 0% | 75% | 57% | 85% |
 | dev-infra-blade-build-blade-build | 10% | 0% | 0% | 55% | 79% | 85% |
@@ -2794,15 +2806,13 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | z-siqi-clash-for-windows-chinese | 45% | 0% | 0% | 40% | 57% | 75% |
 | katanaml-sparrow | 60% | 0% | 0% | 55% | 0% | 85% |
 | fstandhartinger-ralph-wiggum | 100% | 18% | 0% | 0% | 0% | 85% |
+| ai-ide-sebastianaigner-reelchest-441682344 | 45% | 0% | 0% | 60% | 29% | 75% |
 | ai-ide-daveinchy-autopython-base-1058175295 | 100% | 0% | 0% | 10% | 0% | 90% |
 | ai-ide-kafka0nkoffee-lvl5engineer-order-api-1226700214 | 45% | 0% | 0% | 40% | 57% | 75% |
 | ai-ide-softagram-sgraph-365001332 | 45% | 0% | 0% | 35% | 29% | 100% |
 | inviwo-inviwo | 65% | 0% | 0% | 10% | 57% | 85% |
 | delmic-odemis | 65% | 0% | 0% | 10% | 79% | 70% |
 | ngless-toolkit-ngless | 45% | 0% | 0% | 45% | 57% | 70% |
-| dev-infra-detekt-detekt | 45% | 0% | 0% | 30% | 57% | 85% |
-| dev-infra-objectbox-objectbox-java | 45% | 0% | 0% | 30% | 57% | 85% |
-| dev-infra-sonarsource-sonarqube-mcp-server | 45% | 0% | 0% | 30% | 57% | 85% |
 | whisper | 10% | 0% | 0% | 50% | 79% | 85% |
 | jspaint | 10% | 0% | 0% | 85% | 29% | 85% |
 | promptflow | 10% | 53% | 0% | 10% | 100% | 65% |
@@ -2811,9 +2821,11 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | mmagic | 10% | 0% | 0% | 35% | 79% | 100% |
 | fedml | 10% | 0% | 0% | 35% | 100% | 85% |
 | game-ai-wangdiandao-godot-devtool | 10% | 82% | 0% | 20% | 0% | 100% |
+| skylot-jadx | 10% | 0% | 0% | 70% | 29% | 100% |
 | gokumohandas-made-with-ml | 10% | 0% | 0% | 55% | 50% | 100% |
 | bigskysoftware-htmx | 10% | 0% | 0% | 65% | 57% | 85% |
 | phaserjs-phaser | 10% | 0% | 0% | 85% | 29% | 85% |
+| teamnewpipe-newpipe | 10% | 0% | 0% | 85% | 29% | 85% |
 | drawdb-io-drawdb | 10% | 0% | 0% | 40% | 71% | 100% |
 | numpy-numpy | 10% | 0% | 0% | 65% | 79% | 70% |
 | fishaudio-fish-speech | 10% | 0% | 0% | 55% | 50% | 100% |
@@ -2853,6 +2865,8 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-testem-testem | 10% | 0% | 0% | 85% | 50% | 70% |
 | dev-infra-phpmetrics-phpmetrics | 10% | 0% | 0% | 80% | 57% | 70% |
 | dev-infra-smallbets-userbase | 10% | 0% | 0% | 85% | 29% | 85% |
+| dev-infra-fwcd-kotlin-language-server | 10% | 0% | 0% | 85% | 29% | 85% |
+| dev-infra-cortinico-kotlin-android-template | 10% | 0% | 0% | 85% | 29% | 85% |
 | dev-infra-laminas-laminas-code | 10% | 0% | 0% | 85% | 29% | 85% |
 | dev-infra-davidanson-vscode-markdownlint | 10% | 0% | 0% | 65% | 57% | 85% |
 | dev-infra-zilliztech-vectordbbench | 10% | 0% | 0% | 50% | 79% | 85% |
@@ -2918,6 +2932,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | davidhdev-react-bits | 10% | 0% | 0% | 100% | 0% | 85% |
 | simplifyjobs-summer2027-internships | 10% | 0% | 0% | 60% | 50% | 90% |
 | coqui-ai-tts | 10% | 0% | 0% | 50% | 50% | 100% |
+| philjay-mpandroidchart | 10% | 0% | 0% | 60% | 57% | 85% |
 | 1panel-dev-1panel | 10% | 0% | 0% | 100% | 29% | 65% |
 | inkonchain-docs | 10% | 0% | 0% | 60% | 50% | 90% |
 | alibaba-easyexcel | 10% | 0% | 0% | 60% | 57% | 85% |
@@ -2926,6 +2941,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | xai-org-grok-build | 10% | 0% | 0% | 100% | 0% | 85% |
 | apolloauto-apollo | 10% | 0% | 0% | 100% | 0% | 85% |
 | localforage-localforage | 10% | 0% | 0% | 100% | 21% | 70% |
+| ibotpeaches-apktool | 10% | 0% | 0% | 60% | 57% | 85% |
 | keltonhalbert-sharplib | 10% | 0% | 0% | 60% | 79% | 70% |
 | qcscine-qcmaquis | 10% | 0% | 0% | 75% | 57% | 70% |
 | adaptiveparticles-libapr | 10% | 0% | 0% | 60% | 57% | 85% |
@@ -2940,6 +2956,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-haskell-haskell-language-server | 10% | 0% | 0% | 30% | 100% | 85% |
 | dev-infra-zuoyebang-bitalostored | 10% | 0% | 0% | 100% | 0% | 85% |
 | dev-infra-m14r41-pentestingeverything | 10% | 53% | 0% | 20% | 29% | 100% |
+| dev-infra-intellij-elixir-intellij-elixir | 10% | 0% | 0% | 60% | 57% | 85% |
 | dev-infra-cpplint-cpplint | 5% | 0% | 0% | 70% | 50% | 85% |
 | dev-infra-supervc-stack-vectorchord | 10% | 0% | 0% | 45% | 79% | 85% |
 | dev-infra-mgartner-pg-flame | 10% | 0% | 0% | 100% | 0% | 85% |
@@ -2984,6 +3001,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-mathifonseca-dotfiles-45560861 | 45% | 0% | 100% | 0% | 0% | 75% |
 | ai-ide-plumbline-studio-tool-maker-app-1214802901 | 45% | 0% | 0% | 50% | 29% | 75% |
 | ai-ide-r-shivansh01-orion-v1-1209830908 | 45% | 0% | 0% | 20% | 50% | 90% |
+| ai-ide-xusysysy-pyvandroid-1323687187 | 45% | 0% | 0% | 60% | 0% | 85% |
 | dev-infra-pybuilder-pybuilder | 45% | 53% | 0% | 10% | 29% | 70% |
 | dev-infra-nette-tracy | 40% | 0% | 0% | 55% | 50% | 60% |
 | geospatial-hyperknot-openfreemap | 45% | 0% | 0% | 60% | 0% | 85% |
@@ -2993,6 +3011,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | fairseq | 10% | 0% | 0% | 25% | 100% | 85% |
 | ml-agents | 5% | 0% | 0% | 60% | 79% | 70% |
 | plandex | 10% | 0% | 0% | 60% | 29% | 100% |
+| needle | 10% | 0% | 0% | 40% | 57% | 100% |
 | openllm | 10% | 0% | 0% | 45% | 50% | 100% |
 | bytebot | 10% | 0% | 0% | 60% | 29% | 100% |
 | aichat | 10% | 0% | 0% | 35% | 79% | 90% |
@@ -3012,7 +3031,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | glanceapp-glance | 10% | 0% | 0% | 75% | 29% | 85% |
 | mpv-player-mpv | 10% | 0% | 0% | 50% | 100% | 60% |
 | netty-netty | 10% | 0% | 0% | 60% | 50% | 85% |
-| bumptech-glide | 10% | 0% | 0% | 55% | 57% | 85% |
 | ehang-io-nps | 10% | 0% | 0% | 75% | 29% | 85% |
 | serenityos-serenity | 10% | 0% | 0% | 25% | 100% | 85% |
 | facebook-rocksdb | 30% | 0% | 0% | 40% | 50% | 85% |
@@ -3045,7 +3063,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | earthdaily-geosyspy | 10% | 0% | 0% | 35% | 79% | 90% |
 | cap-n-proud-robogarden | 10% | 0% | 0% | 85% | 57% | 55% |
 | dev-infra-spicetify-cli | 10% | 0% | 0% | 60% | 50% | 85% |
-| dev-infra-mockito-mockito | 10% | 0% | 0% | 55% | 57% | 85% |
 | dev-infra-dbcli-pgcli | 5% | 0% | 0% | 80% | 50% | 70% |
 | dev-infra-onsi-ginkgo | 10% | 0% | 0% | 75% | 29% | 85% |
 | dev-infra-cookiey-yearning | 10% | 0% | 0% | 75% | 29% | 85% |
@@ -3126,7 +3143,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | game-ai-mathis-14-hackathon-mistral-distral | 10% | 0% | 0% | 85% | 0% | 90% |
 | opencv-opencv | 10% | 0% | 0% | 55% | 29% | 100% |
 | angular-angular-js | 10% | 0% | 0% | 35% | 79% | 85% |
-| skylot-jadx | 10% | 0% | 0% | 55% | 29% | 100% |
 | dcloudio-uni-app | 10% | 0% | 0% | 40% | 50% | 100% |
 | gyulyvgc-sniffnet | 10% | 0% | 0% | 45% | 79% | 75% |
 | lapce-lapce | 10% | 0% | 0% | 35% | 79% | 85% |
@@ -3135,6 +3151,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | open-mmlab-mmdetection | 10% | 0% | 0% | 40% | 50% | 100% |
 | codex-team-editor-js | 10% | 0% | 0% | 55% | 50% | 85% |
 | sampotts-plyr | 30% | 0% | 0% | 20% | 50% | 100% |
+| signalapp-signal-android | 10% | 0% | 0% | 55% | 50% | 85% |
 | standard-standard | 10% | 0% | 0% | 65% | 57% | 70% |
 | alibaba-fastjson | 10% | 0% | 0% | 60% | 57% | 75% |
 | internlm-mindsearch | 10% | 0% | 0% | 60% | 21% | 100% |
@@ -3172,6 +3189,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-dechristopher-xyz | 10% | 0% | 0% | 35% | 57% | 100% |
 | geospatial-kotobamedia-jpksj-to-sql | 10% | 0% | 0% | 35% | 79% | 85% |
 | geospatial-ybubnov-torch-geopooling | 10% | 0% | 0% | 50% | 79% | 70% |
+| geospatial-chris-hatton-geojson-kotlin | 10% | 0% | 0% | 60% | 57% | 75% |
 | geospatial-gden173-geotiff | 10% | 0% | 0% | 75% | 57% | 60% |
 | game-ai-praydog-re-engine-mcp | 65% | 0% | 0% | 20% | 0% | 87% |
 | game-ai-grovegs-behaviourtree | 45% | 0% | 0% | 30% | 29% | 85% |
@@ -3217,7 +3235,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | eternity4719-howtolivebetter | 30% | 53% | 0% | 0% | 29% | 85% |
 | elemefe-element | 10% | 0% | 0% | 65% | 29% | 85% |
 | poteto-hiring-without-whiteboards | 10% | 0% | 0% | 30% | 57% | 100% |
-| lysine-dev-okhttp | 10% | 0% | 0% | 30% | 79% | 85% |
 | unitech-pm2 | 10% | 0% | 0% | 60% | 57% | 70% |
 | curl-curl | 10% | 0% | 0% | 30% | 79% | 85% |
 | php-php-src | 30% | 0% | 0% | 10% | 79% | 85% |
@@ -3237,8 +3254,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | nasaharvest-crop-maml | 10% | 0% | 0% | 55% | 57% | 75% |
 | dev-infra-vadimdemedes-ink | 5% | 0% | 0% | 75% | 57% | 60% |
 | dev-infra-pocoproject-poco | 10% | 0% | 0% | 30% | 79% | 85% |
-| dev-infra-robolectric-robolectric | 10% | 0% | 0% | 30% | 79% | 85% |
-| dev-infra-triple-t-gradle-play-publisher | 10% | 0% | 0% | 30% | 79% | 85% |
 | dev-infra-heavyai-heavydb | 10% | 0% | 0% | 35% | 100% | 65% |
 | dev-infra-tencent-codeanalysis | 10% | 0% | 0% | 85% | 29% | 65% |
 | dev-infra-aarzilli-gdlv | 10% | 0% | 0% | 75% | 29% | 75% |
@@ -3254,7 +3269,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-randomfractals-geo-data-viewer | 10% | 0% | 0% | 85% | 0% | 85% |
 | geospatial-thepirat000-cachingframework-redis | 10% | 0% | 0% | 30% | 79% | 85% |
 | geospatial-korywka-mapbox-controls | 10% | 0% | 0% | 60% | 50% | 75% |
-| geospatial-ev-map-evmap | 10% | 0% | 0% | 30% | 79% | 85% |
 | geospatial-thegeekyasian-geo-assist | 10% | 0% | 0% | 85% | 0% | 85% |
 | geospatial-21re-rust-geo-booleanop | 10% | 0% | 0% | 45% | 79% | 70% |
 | geospatial-dippermap-dippermap | 10% | 0% | 0% | 100% | 21% | 55% |
@@ -3305,6 +3319,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | yuan1z0825-nature-skills | 10% | 0% | 0% | 40% | 57% | 85% |
 | httpie-cli | 10% | 0% | 0% | 40% | 57% | 85% |
 | pdfmathtranslate-pdfmathtranslate | 10% | 0% | 0% | 10% | 100% | 85% |
+| shadowsocks-shadowsocks-android | 10% | 0% | 0% | 60% | 29% | 85% |
 | typicode-husky | 10% | 0% | 0% | 10% | 100% | 85% |
 | xkcoding-spring-boot-demo | 10% | 0% | 0% | 60% | 29% | 85% |
 | vscodium-vscodium | 10% | 0% | 0% | 45% | 29% | 100% |
@@ -3314,6 +3329,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | sortablejs-sortable | 10% | 0% | 0% | 40% | 57% | 85% |
 | openssl-openssl | 10% | 0% | 0% | 10% | 100% | 85% |
 | foundation-yeti | 10% | 0% | 0% | 40% | 57% | 85% |
+| junkfood02-seal | 10% | 0% | 0% | 60% | 29% | 85% |
 | alibaba-spring-cloud-alibaba | 10% | 0% | 0% | 60% | 57% | 65% |
 | ymfe-yapi | 10% | 0% | 0% | 80% | 0% | 85% |
 | nawfalmotii79-plfm-radar | 10% | 0% | 0% | 50% | 79% | 60% |
@@ -3324,6 +3340,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | zhkl0228-unidbg | 10% | 0% | 0% | 60% | 29% | 85% |
 | nageoffer-ragent | 10% | 0% | 0% | 100% | 0% | 65% |
 | firecrawl-open-agent-builder | 10% | 0% | 0% | 75% | 0% | 90% |
+| astroimagej-astroimagej | 10% | 0% | 0% | 60% | 29% | 85% |
 | gao-lab-slat | 10% | 0% | 0% | 60% | 50% | 70% |
 | nel-lab-mesmerize-core | 10% | 0% | 0% | 10% | 79% | 100% |
 | bioio-devs-bioio-ome-zarr | 10% | 0% | 0% | 45% | 50% | 85% |
@@ -3356,6 +3373,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-deepfence-yarahunter | 10% | 0% | 0% | 60% | 29% | 85% |
 | dev-infra-spatie-laravel-schemaless-attributes | 10% | 0% | 0% | 40% | 57% | 85% |
 | dev-infra-patrikx3-redis-ui | 10% | 0% | 0% | 40% | 57% | 85% |
+| dev-infra-detekt-detekt-intellij-plugin | 10% | 0% | 0% | 60% | 29% | 85% |
 | dev-infra-wemake-services-flake8-eradicate | 10% | 0% | 0% | 10% | 79% | 100% |
 | geospatial-w3reality-three-geo | 10% | 0% | 0% | 40% | 57% | 85% |
 | geospatial-opengisch-qfield | 10% | 0% | 0% | 10% | 100% | 85% |
@@ -3393,7 +3411,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | game-ai-ivanmurzak-unity-ai-cinemachine | 45% | 0% | 0% | 0% | 57% | 85% |
 | octane0411-open-vibe-island | 45% | 0% | 0% | 0% | 57% | 85% |
 | ai-ide-workersio-skills-1157564896 | 45% | 0% | 71% | 0% | 0% | 75% |
-| ai-ide-sebastianaigner-reelchest-441682344 | 45% | 0% | 0% | 30% | 29% | 75% |
 | ai-ide-jedipi-quick-stocktaker-333262843 | 45% | 0% | 0% | 20% | 29% | 85% |
 | ai-ide-elhabashylab-3dclans-988903214 | 45% | 0% | 0% | 40% | 0% | 85% |
 | ai-ide-jagadish-k-video-gif-creator-1068635093 | 45% | 0% | 0% | 20% | 29% | 85% |
@@ -3408,6 +3425,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | game-ai-r1n7aro-locus | 10% | 0% | 0% | 60% | 0% | 100% |
 | game-ai-tomyud1-godot-mcp | 10% | 0% | 0% | 60% | 0% | 100% |
 | game-ai-beckettlab-beckett-godot-mcp | 10% | 0% | 0% | 10% | 79% | 87% |
+| game-ai-simonlucas-planet-wars-rts | 10% | 0% | 0% | 60% | 0% | 100% |
 | game-ai-scrdest-cranium | 10% | 0% | 0% | 35% | 57% | 85% |
 | game-ai-qimidandapigu-dsh-xiaotangyuan-game | 10% | 0% | 0% | 60% | 0% | 100% |
 | game-ai-aivrar-ai-character-engine | 10% | 0% | 0% | 60% | 0% | 100% |
@@ -3415,7 +3433,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | 2dust-v2rayn | 10% | 0% | 0% | 20% | 79% | 85% |
 | nolimits4web-swiper | 10% | 0% | 0% | 75% | 0% | 85% |
 | facebookresearch-faiss | 10% | 0% | 0% | 35% | 79% | 70% |
-| teamnewpipe-newpipe | 10% | 0% | 0% | 55% | 29% | 85% |
 | tencentarc-gfpgan | 10% | 0% | 0% | 10% | 71% | 100% |
 | xinntao-real-esrgan | 10% | 0% | 0% | 10% | 71% | 100% |
 | facebookresearch-detectron2 | 10% | 0% | 0% | 35% | 79% | 70% |
@@ -3511,7 +3528,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | jellyfin-jellyfin | 10% | 0% | 0% | 30% | 57% | 85% |
 | jgm-pandoc | 10% | 0% | 0% | 10% | 79% | 90% |
 | justvugg-colibri | 10% | 0% | 0% | 30% | 79% | 70% |
-| philjay-mpandroidchart | 10% | 0% | 0% | 30% | 57% | 85% |
 | airbnb-lottie-android | 10% | 0% | 0% | 30% | 57% | 85% |
 | xx-net-xx-net | 10% | 0% | 0% | 40% | 57% | 75% |
 | shadps4-emu-shadps4 | 30% | 0% | 0% | 10% | 57% | 85% |
@@ -3521,7 +3537,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | yeasy-docker-practice | 10% | 0% | 0% | 40% | 57% | 75% |
 | googlechromelabs-squoosh | 10% | 0% | 0% | 35% | 50% | 85% |
 | ycm-core-youcompleteme | 10% | 0% | 0% | 40% | 57% | 75% |
-| ibotpeaches-apktool | 10% | 0% | 0% | 30% | 57% | 85% |
 | lofcz-llmtornado | 10% | 0% | 0% | 30% | 57% | 85% |
 | p90-rushb-agentark | 10% | 53% | 0% | 10% | 0% | 100% |
 | refresh-bio-famsa | 10% | 0% | 0% | 30% | 57% | 85% |
@@ -3539,7 +3554,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-lukeed-uvu | 5% | 0% | 0% | 60% | 57% | 60% |
 | dev-infra-debugswift-debugswift | 10% | 0% | 0% | 0% | 79% | 100% |
 | dev-infra-oracle-node-oracledb | 10% | 0% | 0% | 65% | 29% | 70% |
-| dev-infra-intellij-elixir-intellij-elixir | 10% | 0% | 0% | 30% | 57% | 85% |
 | dev-infra-dtmilano-androidviewclient | 10% | 0% | 0% | 40% | 29% | 87% |
 | dev-infra-moonsharp-devs-moonsharp | 10% | 0% | 0% | 30% | 57% | 85% |
 | dev-infra-scalameta-scalafmt | 25% | 0% | 0% | 25% | 57% | 75% |
@@ -3595,7 +3609,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | ai-ide-kodicw-nixspirit-1215340672 | 45% | 0% | 0% | 10% | 21% | 85% |
 | ai-ide-lucashe952-voxvault-1181543590 | 45% | 0% | 0% | 10% | 0% | 100% |
 | ai-ide-rohitbarnwal-student-logging-1048889397 | 45% | 0% | 0% | 50% | 0% | 65% |
-| ai-ide-xusysysy-pyvandroid-1323687187 | 45% | 0% | 0% | 30% | 0% | 85% |
 | juliaocean-aibecs-jl | 40% | 0% | 0% | 10% | 29% | 85% |
 | pwwang-plotthis | 45% | 0% | 0% | 10% | 29% | 85% |
 | realistic-farming-fs25-soilfertilizer | 45% | 0% | 0% | 10% | 29% | 85% |
@@ -3659,7 +3672,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | xuxueli-xxl-job | 10% | 0% | 0% | 60% | 29% | 65% |
 | chinabugotech-hutool | 10% | 0% | 0% | 60% | 0% | 85% |
 | encode-django-rest-framework | 10% | 0% | 0% | 40% | 50% | 70% |
-| signalapp-signal-android | 10% | 0% | 0% | 30% | 50% | 85% |
 | google-python-fire | 10% | 0% | 0% | 40% | 29% | 85% |
 | ungoogled-software-ungoogled-chromium | 10% | 0% | 0% | 10% | 79% | 85% |
 | vernesong-openclash | 10% | 53% | 0% | 0% | 29% | 85% |
@@ -3808,7 +3820,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-openstates-openstates-geo | 10% | 0% | 0% | 30% | 50% | 85% |
 | geospatial-genericmappingtools-remotes-jl | 10% | 0% | 0% | 10% | 79% | 85% |
 | geospatial-autonull-spimedb | 10% | 0% | 0% | 60% | 0% | 85% |
-| geospatial-chris-hatton-geojson-kotlin | 10% | 0% | 0% | 30% | 57% | 75% |
 | geospatial-innovatario-yondar-mono | 10% | 0% | 0% | 45% | 0% | 100% |
 | game-ai-haxxorcialtion-simpletool | 65% | 0% | 0% | 10% | 0% | 75% |
 | game-ai-ivanmurzak-unity-ai-tools-template | 45% | 0% | 0% | 0% | 29% | 85% |
@@ -3880,10 +3891,12 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-gohouse-gorose | 5% | 0% | 0% | 75% | 0% | 70% |
 | dev-infra-rxswiftcommunity-rxrealm | 10% | 0% | 0% | 0% | 79% | 85% |
 | dev-infra-zopefoundation-zodb | 5% | 0% | 0% | 40% | 50% | 70% |
+| dev-infra-feysh-group-corax-community | 5% | 0% | 0% | 60% | 0% | 85% |
 | dev-infra-ultroned-xray-react | 10% | 0% | 0% | 40% | 21% | 85% |
 | geospatial-jblindsay-whitebox-tools | 10% | 0% | 0% | 35% | 29% | 85% |
 | geospatial-genericmappingtools-gmt | 10% | 0% | 0% | 10% | 79% | 75% |
 | geospatial-tudelft3d-3dfier | 10% | 0% | 0% | 20% | 50% | 85% |
+| geospatial-apache-sis | 10% | 0% | 0% | 55% | 0% | 85% |
 | geospatial-geotiff-geotiff-io | 10% | 0% | 0% | 35% | 29% | 85% |
 | geospatial-mapzen-android | 10% | 0% | 0% | 55% | 0% | 85% |
 | geospatial-zaczero-osm-relatify | 10% | 0% | 0% | 40% | 0% | 100% |
@@ -3948,7 +3961,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | chubin-cheat-sh | 10% | 0% | 0% | 10% | 57% | 85% |
 | pbatard-rufus | 10% | 0% | 0% | 30% | 29% | 85% |
 | google-ai-edge-mediapipe | 10% | 0% | 0% | 30% | 29% | 85% |
-| shadowsocks-shadowsocks-android | 10% | 0% | 0% | 30% | 29% | 85% |
 | hankcs-hanlp | 10% | 0% | 0% | 10% | 57% | 85% |
 | yuliskov-smarttube | 10% | 0% | 0% | 30% | 29% | 85% |
 | openai-clip | 10% | 0% | 0% | 10% | 57% | 85% |
@@ -3958,18 +3970,18 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | karpathy-llm-c | 10% | 0% | 0% | 10% | 57% | 85% |
 | facebook-folly | 10% | 0% | 0% | 10% | 57% | 85% |
 | hpcaitech-open-sora | 10% | 0% | 0% | 0% | 50% | 100% |
-| junkfood02-seal | 10% | 0% | 0% | 30% | 29% | 85% |
 | postgrest-postgrest | 10% | 0% | 0% | 10% | 57% | 85% |
 | huggingface-open-r1 | 10% | 0% | 0% | 10% | 57% | 85% |
 | credittone-hooker | 10% | 71% | 0% | 0% | 0% | 75% |
 | miromindai-miroflow | 10% | 0% | 0% | 0% | 50% | 100% |
 | scisharp-botsharp | 10% | 0% | 0% | 30% | 57% | 65% |
+| ahmedeltaher-agnentic-voice-ai-sdk | 10% | 0% | 0% | 60% | 0% | 75% |
 | disler-pi-vs-claude-code | 30% | 18% | 0% | 0% | 0% | 100% |
 | anandchowdhary-continuous-claude | 10% | 0% | 0% | 10% | 57% | 85% |
+| coral-protocol-anemoi | 10% | 0% | 0% | 60% | 0% | 75% |
 | openmole-openmole | 10% | 0% | 0% | 10% | 57% | 85% |
 | frankkramer-lab-miscnn | 10% | 0% | 0% | 10% | 57% | 85% |
 | bremor-bureau-of-meteorology | 10% | 0% | 0% | 10% | 57% | 85% |
-| astroimagej-astroimagej | 10% | 0% | 0% | 30% | 29% | 85% |
 | ecojulia-diversity-jl | 10% | 0% | 0% | 10% | 57% | 85% |
 | x1shang-wetbulb-calculator | 10% | 0% | 0% | 10% | 57% | 85% |
 | scidart-scidart | 10% | 0% | 0% | 10% | 57% | 85% |
@@ -3997,6 +4009,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | robinck-zroshua | 10% | 0% | 0% | 60% | 0% | 75% |
 | sowaiba-01-agrovision-net | 10% | 0% | 0% | 10% | 57% | 85% |
 | shivpratapsinghpanwar-krishidisha-ai | 5% | 0% | 0% | 40% | 0% | 100% |
+| ishara-madu-plant-doctor-ai-disease-identifier-android | 10% | 0% | 0% | 60% | 0% | 75% |
 | julius-amt-cropify | 10% | 0% | 0% | 45% | 0% | 90% |
 | game-ale-smart-farmer | 10% | 0% | 0% | 10% | 57% | 85% |
 | geckse-hydroponic-iot-app | 10% | 0% | 0% | 60% | 0% | 75% |
@@ -4011,8 +4024,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-jslint-org-jslint | 10% | 0% | 0% | 30% | 29% | 85% |
 | dev-infra-expert-lsp-expert | 10% | 0% | 0% | 10% | 57% | 85% |
 | dev-infra-beam-community-ex-machina | 10% | 0% | 0% | 10% | 57% | 85% |
-| dev-infra-fwcd-kotlin-language-server | 10% | 0% | 0% | 30% | 29% | 85% |
-| dev-infra-cortinico-kotlin-android-template | 10% | 0% | 0% | 30% | 29% | 85% |
 | dev-infra-clj-kondo-clj-kondo | 10% | 0% | 0% | 10% | 57% | 85% |
 | dev-infra-emmylua-intellij-emmylua | 10% | 0% | 0% | 30% | 29% | 85% |
 | dev-infra-elixir-lsp-elixir-ls | 10% | 0% | 0% | 10% | 57% | 85% |
@@ -4024,7 +4035,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-sheharyarn-memento | 10% | 0% | 0% | 10% | 57% | 85% |
 | dev-infra-facebook-sparta | 10% | 0% | 0% | 10% | 57% | 85% |
 | dev-infra-aurora-opensource-au | 10% | 0% | 0% | 10% | 57% | 85% |
-| dev-infra-detekt-detekt-intellij-plugin | 10% | 0% | 0% | 30% | 29% | 85% |
 | geospatial-marceloprates-prettymaps | 10% | 0% | 0% | 10% | 57% | 85% |
 | geospatial-uber-h3 | 10% | 0% | 0% | 10% | 57% | 85% |
 | geospatial-talkingdata-inmap | 10% | 0% | 0% | 65% | 0% | 70% |
@@ -4319,7 +4329,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | geospatial-waysidemapping-pinhead | 10% | 0% | 0% | 15% | 29% | 85% |
 | geospatial-amonranet-qgeoview | 10% | 0% | 0% | 0% | 50% | 85% |
 | geospatial-rinigus-osmscout-server | 10% | 0% | 0% | 0% | 50% | 85% |
-| geospatial-apache-sis | 10% | 0% | 0% | 35% | 0% | 85% |
 | geospatial-strukturart-o-map | 10% | 0% | 0% | 0% | 29% | 100% |
 | geospatial-opengeos-aws-open-data | 10% | 0% | 0% | 0% | 29% | 100% |
 | geospatial-bellingcat-avoc | 10% | 0% | 0% | 0% | 29% | 100% |
@@ -4496,7 +4505,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | llm-action | 10% | 0% | 0% | 10% | 0% | 100% |
 | game-ai-linyilyi-snake-ai | 10% | 0% | 0% | 10% | 0% | 100% |
 | game-ai-tensor2023-openpixel-rpg | 10% | 0% | 0% | 20% | 0% | 90% |
-| game-ai-simonlucas-planet-wars-rts | 10% | 0% | 0% | 10% | 0% | 100% |
 | game-ai-xqbjs-avalongame | 10% | 0% | 0% | 10% | 0% | 100% |
 | game-ai-grigoriuspompeus-python-chess-engine | 10% | 0% | 0% | 40% | 0% | 70% |
 | game-ai-kedar49-snake-apple | 10% | 0% | 0% | 10% | 0% | 100% |
@@ -4545,7 +4553,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | dev-infra-cyber-buddy-apkhunt | 10% | 0% | 0% | 10% | 0% | 100% |
 | dev-infra-standard-snazzy | 10% | 0% | 0% | 30% | 29% | 60% |
 | dev-infra-orange-cyberdefense-grepmarx | 10% | 0% | 0% | 25% | 29% | 65% |
-| dev-infra-feysh-group-corax-community | 5% | 0% | 0% | 30% | 0% | 85% |
 | geospatial-felixpalmer-procedural-gl-js | 10% | 0% | 0% | 25% | 0% | 85% |
 | geospatial-ispring-webglobe | 10% | 0% | 0% | 50% | 0% | 60% |
 | geospatial-arthur-e-wicket | 10% | 0% | 0% | 40% | 0% | 70% |
@@ -4629,9 +4636,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | cloudflare-security-audit-skill | 10% | 0% | 0% | 30% | 0% | 75% |
 | rethinkdb-rethinkdb | 10% | 0% | 0% | 10% | 29% | 75% |
 | fuxicodex-fuxi | 10% | 0% | 0% | 10% | 0% | 87% |
-| ahmedeltaher-agnentic-voice-ai-sdk | 10% | 0% | 0% | 30% | 0% | 75% |
 | startuphakk-openmonoagent-ai | 10% | 0% | 0% | 20% | 0% | 85% |
-| coral-protocol-anemoi | 10% | 0% | 0% | 30% | 0% | 75% |
 | ai-sns-ai-sns | 5% | 0% | 0% | 10% | 0% | 100% |
 | ai-ide-raliclo-lzfse2-1266052110 | 30% | 0% | 0% | 0% | 0% | 85% |
 | edwardberman-shopt | 10% | 0% | 0% | 0% | 29% | 85% |
@@ -4669,7 +4674,6 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | sustainable-robotics-base-for-crops-nav-arbitration | 10% | 0% | 0% | 0% | 29% | 85% |
 | sustainable-robotics-base-for-crops-srbc-robot-description | 10% | 0% | 0% | 0% | 29% | 85% |
 | sustainable-robotics-base-for-crops-um982-gnss | 10% | 0% | 0% | 0% | 29% | 85% |
-| ishara-madu-plant-doctor-ai-disease-identifier-android | 10% | 0% | 0% | 30% | 0% | 75% |
 | stndcx-ibs | 10% | 0% | 0% | 0% | 29% | 85% |
 | sustainable-robotics-base-for-crops-nav-line-matcher | 10% | 0% | 0% | 0% | 29% | 85% |
 | sustainable-robotics-base-for-crops-zed-f9p-gnss | 10% | 0% | 0% | 0% | 29% | 85% |
@@ -4757,6 +4761,7 @@ _Percent earned per dimension, `harness-score@1.12.3`._
 | game-ai-dashidhy-danlm | 10% | 0% | 0% | 0% | 0% | 100% |
 | game-ai-rainingcomputers-nes-punchout-ai | 10% | 0% | 0% | 25% | 0% | 75% |
 | game-ai-nhanphamthanh-it-wumpus-world-game | 10% | 0% | 0% | 0% | 0% | 100% |
+| game-ai-xander100891-super-mario-bros-v0 | 10% | 0% | 0% | 0% | 0% | 100% |
 | game-ai-anmoljagetia-oreillyai-gamebots | 10% | 0% | 0% | 0% | 0% | 100% |
 | game-ai-undergroundai-dm-multibot | 10% | 0% | 0% | 0% | 0% | 100% |
 | game-ai-ykaitao-the-elements-of-reinforcement-learning | 10% | 0% | 0% | 0% | 0% | 100% |

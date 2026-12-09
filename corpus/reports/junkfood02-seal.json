@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\junkfood02-seal",
+  "root": "/corpus/junkfood02-seal",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -34,9 +34,9 @@
     "capped": false
   },
   "score": {
-    "earned": 29,
+    "earned": 35,
     "max": 105,
-    "percent": 28
+    "percent": 33
   },
   "dimensions": [
     {
@@ -66,9 +66,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 6,
+      "earned": 12,
       "max": 20,
-      "percent": 30,
+      "percent": 60,
       "applicable": true
     },
     {
@@ -341,9 +341,9 @@
       "dimension": "sensors",
       "title": "Test runner configured",
       "points": 6,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Found 1 test file(s), e.g. app/src/test/java/com/junkfood/seal/ExampleUnitTest.kt, but no test runner or standard entry point detected.",
+      "earned": 6,
+      "passed": true,
+      "evidence": "Gradle test configuration in app/build.gradle.kts.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -568,9 +568,9 @@
       "capped": false
     },
     "score": {
-      "earned": 29,
+      "earned": 35,
       "max": 105,
-      "percent": 28
+      "percent": 33
     },
     "dimensions": [
       {
@@ -600,9 +600,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 6,
+        "earned": 12,
         "max": 20,
-        "percent": 30,
+        "percent": 60,
         "applicable": true
       },
       {
@@ -875,9 +875,9 @@
         "dimension": "sensors",
         "title": "Test runner configured",
         "points": 6,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Found 1 test file(s), e.g. app/src/test/java/com/junkfood/seal/ExampleUnitTest.kt, but no test runner or standard entry point detected.",
+        "earned": 6,
+        "passed": true,
+        "evidence": "Gradle test configuration in app/build.gradle.kts.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",

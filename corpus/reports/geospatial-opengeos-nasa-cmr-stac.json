@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-geospatial-opengeos-nasa-cmr-stac.AF6Eyx",
+  "root": "/corpus/geospatial-opengeos-nasa-cmr-stac",
   "truncated": false,
   "verdicts": {
     "maturity": {

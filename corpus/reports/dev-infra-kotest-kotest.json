@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\dev-infra-kotest-kotest",
+  "root": "/corpus/dev-infra-kotest-kotest",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -29,17 +29,18 @@
     "copilot"
   ],
   "level": {
-    "index": 2,
-    "name": "Guided",
+    "index": 3,
+    "name": "Sensing",
     "nextLevelGaps": [
-      "sensors ≥ 60%"
+      "hooks ≥ 70%",
+      "total ≥ 80%"
     ],
     "capped": false
   },
   "score": {
-    "earned": 60,
+    "earned": 66,
     "max": 105,
-    "percent": 57
+    "percent": 63
   },
   "dimensions": [
     {
@@ -69,9 +70,9 @@
     {
       "id": "sensors",
       "title": "Sensors & Feedback",
-      "earned": 6,
+      "earned": 12,
       "max": 20,
-      "percent": 30,
+      "percent": 60,
       "applicable": true
     },
     {
@@ -344,9 +345,9 @@
       "dimension": "sensors",
       "title": "Test runner configured",
       "points": 6,
-      "earned": 0,
-      "passed": false,
-      "evidence": "Found 271 test file(s), e.g. kotest-assertions/kotest-assertions-json/src/jvmTest/kotlin/com/sksamuel/kotest/tests/json/ClazzTest.kt, but no test runner or standard entry point detected.",
+      "earned": 6,
+      "passed": true,
+      "evidence": "Gradle test configuration in kotest-framework/kotest-framework-plugin-gradle/build.gradle.kts.",
       "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
       "severity": "error",
@@ -563,17 +564,18 @@
   ],
   "effective": {
     "level": {
-      "index": 2,
-      "name": "Guided",
+      "index": 3,
+      "name": "Sensing",
       "nextLevelGaps": [
-        "sensors ≥ 60%"
+        "hooks ≥ 70%",
+        "total ≥ 80%"
       ],
       "capped": false
     },
     "score": {
-      "earned": 60,
+      "earned": 66,
       "max": 105,
-      "percent": 57
+      "percent": 63
     },
     "dimensions": [
       {
@@ -603,9 +605,9 @@
       {
         "id": "sensors",
         "title": "Sensors & Feedback",
-        "earned": 6,
+        "earned": 12,
         "max": 20,
-        "percent": 30,
+        "percent": 60,
         "applicable": true
       },
       {
@@ -878,9 +880,9 @@
         "dimension": "sensors",
         "title": "Test runner configured",
         "points": 6,
-        "earned": 0,
-        "passed": false,
-        "evidence": "Found 271 test file(s), e.g. kotest-assertions/kotest-assertions-json/src/jvmTest/kotlin/com/sksamuel/kotest/tests/json/ClazzTest.kt, but no test runner or standard entry point detected.",
+        "earned": 6,
+        "passed": true,
+        "evidence": "Gradle test configuration in kotest-framework/kotest-framework-plugin-gradle/build.gradle.kts.",
         "remediation": "Wire up a test runner (vitest/jest, pytest, go test, cargo test, node --test…) with a standard entry point — tests are the strongest feedback sensor an agent can run on its own work.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#sns-01",
         "severity": "error",

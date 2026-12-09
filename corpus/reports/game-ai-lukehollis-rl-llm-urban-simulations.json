@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\game-ai-lukehollis-rl-llm-urban-simulations",
+  "root": "/corpus/game-ai-lukehollis-rl-llm-urban-simulations",
   "truncated": false,
   "verdicts": {
     "maturity": {

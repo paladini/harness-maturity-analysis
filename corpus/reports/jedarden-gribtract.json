@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-jedarden-gribtract.PVSdm9",
+  "root": "/corpus/jedarden-gribtract",
   "truncated": false,
   "verdicts": {
     "maturity": {

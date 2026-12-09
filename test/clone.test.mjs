@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { pinnedClone } from '../corpus/lib/scan.mjs';
+import { compactPinnedCheckout, pinnedClone } from '../corpus/lib/scan.mjs';
 
 const tempRoots = [];
 const inheritedGitEnvironment = new Map();
@@ -74,6 +74,14 @@ describe('pinned clone integrity', () => {
 
     writeFileSync(checkedOutFile, 'modified fixture\n');
     expect(pinnedClone(source, sha, dest).reused).toBe(false);
+    expect(readFileSync(checkedOutFile, 'utf8')).toBe('tracked fixture\n');
+
+    compactPinnedCheckout(dest);
+    expect(existsSync(checkedOutFile)).toBe(false);
+    // Restoration has no access to the original Git repository.
+    const offlineSource = path.join(root, 'offline');
+    git(dest, ['remote', 'set-url', 'origin', offlineSource]);
+    expect(pinnedClone(offlineSource, sha, dest).reused).toBe(true);
     expect(readFileSync(checkedOutFile, 'utf8')).toBe('tracked fixture\n');
   }, 30_000);
 });

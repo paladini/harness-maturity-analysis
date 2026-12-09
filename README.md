@@ -7,7 +7,7 @@ repositories** — scored deterministically with
 a blind human read of the same repos, and used to find what harness-score's
 maturity model still gets wrong.
 
-> **Status: Phase 1H complete; corpus rescored on 2026-12-06 with harness-score@1.12.3.** The manifest contains 6,002 pinned repositories: 5,974 have complete scores and 28 previously marked unavailable remain unscored. The Phase 1H cohort added 500 repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. Popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery, and the [v1.12.3 release](https://github.com/paladini/harness-score/releases/tag/v1.12.3) for scanner changes.
+> **Status: Phase 1H complete; corpus rescored on 2026-12-09 with harness-score@1.12.5.** The manifest contains 6,002 pinned repositories: 5,979 have complete scores and 23 are recorded as unavailable or unable to produce a complete verdict. Every published score is backed by the pinned commit and a verified report hash. The Phase 1H cohort added 500 repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. Popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery, and the [v1.12.5 release](https://github.com/paladini/harness-score/releases/tag/v1.12.5) for scanner changes.
 
 ## Why this exists
 
@@ -51,18 +51,30 @@ level. See also the
 [`results/leaderboard.csv`](results/leaderboard.csv), and
 [`results/score-history.md`](results/score-history.md).
 
-To refresh the full pinned corpus without retaining thousands of checkout
-trees, run `npm run corpus:run:parallel -- --jobs 8`. It batches the manifest,
-reuses any matching `.cache/repos` entries, and removes newly fetched
-checkouts after scoring. Each fetch requests only the exact pinned commit at
-depth one when the host supports it; the complete commit history and other
-branches are not needed for the normal path. Report roots use the physical
-cache path when a worktree cache is linked elsewhere. Per-batch logs are kept in
-`.cache/logs`, and the runner records history only after every report matches
-the scanner version in the manifest. Then run `npm run corpus:build` and
-`npm run site:build`. If a run is interrupted or a batch fails, repeat it with
-`npm run corpus:run:parallel -- --jobs 8 --resume`; current-version reports
-are kept and only missing or stale entries are scanned again.
+Install the locked scanner with `npm ci`. The corpus uses this installation
+when it matches the version in `corpus/manifest.json`.
+
+```bash
+HARNESS_CORPUS_CACHE_DIR=/path/to/harness-corpus-cache npm run corpus:run:parallel -- --jobs 8 --keep-cache --resume
+npm run corpus:build
+npm run site:build
+```
+
+Set `HARNESS_CORPUS_CACHE_DIR` to a dedicated directory shared across worktrees
+and use it from one run at a time. On Windows, set `$env:HARNESS_CORPUS_CACHE_DIR`
+before running the npm command. With `--keep-cache`, matching verified
+checkouts are reused across scanner versions. Use `--compact-cache` to keep
+Git objects and restore the working trees locally for each scan. This reduces
+disk usage on large corpora. By default, the runner removes new checkouts
+after scoring. Each pinned fetch downloads only the requested
+commit at depth one, with automatic tag fetching disabled; no other branches
+are fetched. Use a
+case-sensitive filesystem for the cache when running the full corpus on Linux
+or WSL. Reports store corpus-relative scan roots. If a batch fails or is
+interrupted, `--resume` preserves current reports and retries missing or stale
+reports, missing exact-SHA receipts, or receipts whose report hash no longer
+matches. Successful receipts record the pin and report hash before the
+temporary checkout is removed. Logs are in `.cache/logs`.
 For pinned repositories whose paths Windows cannot check out, run
 `npm run corpus:run:linux-fallback -- --only repo-one,repo-two` from Linux or
 WSL. The fallback still verifies the exact commit and writes a receipt with

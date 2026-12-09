@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\max-pfeiffer-irrigation-pi",
+  "root": "/corpus/max-pfeiffer-irrigation-pi",
   "truncated": false,
   "verdicts": {
     "maturity": {

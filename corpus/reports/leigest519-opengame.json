@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\leigest519-opengame",
+  "root": "/corpus/leigest519-opengame",
   "truncated": false,
   "verdicts": {
     "maturity": {

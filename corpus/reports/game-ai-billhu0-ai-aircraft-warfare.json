@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\game-ai-billhu0-ai-aircraft-warfare",
+  "root": "/corpus/game-ai-billhu0-ai-aircraft-warfare",
   "truncated": false,
   "verdicts": {
     "maturity": {

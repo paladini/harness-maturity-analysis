@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\remotion-dev-remotion",
+  "root": "/corpus/remotion-dev-remotion",
   "truncated": false,
   "verdicts": {
     "maturity": {
@@ -246,7 +246,7 @@
       "points": 2,
       "earned": 0,
       "passed": false,
-      "evidence": "Skills with short/missing descriptions: .agents/skills/add-sfx/SKILL.md, .agents/skills/release/SKILL.md, .agents/skills/video-report/SKILL.md",
+      "evidence": "Skills with short/missing descriptions: .agents/skills/add-sfx/SKILL.md, .agents/skills/flake/SKILL.md, .agents/skills/release/SKILL.md, .agents/skills/video-report/SKILL.md",
       "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
       "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
       "severity": "error",
@@ -780,7 +780,7 @@
         "points": 2,
         "earned": 0,
         "passed": false,
-        "evidence": "Skills with short/missing descriptions: .agents/skills/add-sfx/SKILL.md, .agents/skills/release/SKILL.md, .agents/skills/video-report/SKILL.md",
+        "evidence": "Skills with short/missing descriptions: .agents/skills/add-sfx/SKILL.md, .agents/skills/flake/SKILL.md, .agents/skills/release/SKILL.md, .agents/skills/video-report/SKILL.md",
         "remediation": "Write skill descriptions of 40+ characters that say when to use the skill (\"Use when…\"), not just what it is — vague descriptions never trigger.",
         "docsUrl": "https://paladini.github.io/harness-score/guide/measure-and-improve#skl-04",
         "severity": "error",

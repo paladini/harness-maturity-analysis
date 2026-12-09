@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "D:\\code\\harness-maturity-analysis-1-10-0-refresh\\.cache\\repos\\ai-ide-sh1v4mkum4r-ai-compliance-monitor-1207614403",
+  "root": "/corpus/ai-ide-sh1v4mkum4r-ai-compliance-monitor-1207614403",
   "truncated": false,
   "verdicts": {
     "maturity": {

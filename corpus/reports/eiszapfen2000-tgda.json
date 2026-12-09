@@ -1,9 +1,9 @@
 {
   "tool": {
     "name": "harness-score",
-    "version": "1.12.3"
+    "version": "1.12.5"
   },
-  "root": "/tmp/harness-score-eiszapfen2000-tgda.91rgSl",
+  "root": "/corpus/eiszapfen2000-tgda",
   "truncated": false,
   "verdicts": {
     "maturity": {
