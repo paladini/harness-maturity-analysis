@@ -13,7 +13,11 @@
 2. **Low scores are not failures.** A geospatial library or a game-AI research repo has little reason to ship agent hooks. L0 means "no detectable agent harness", not "bad project".
 3. **Correlation only.** Nothing here shows that a higher level produces better agent output. The corpus has no outcome data.
 4. **Level thresholds are built from the same dimensions I use to describe levels.** "Higher levels have more skills and hooks" is partly true by definition. I flag where that applies.
-5. **Scanner drift.** The corpus was scored with 1.12.5. The current release is 1.16.0. A full rescore (about 6,000 clones) was not run. Instead, a seeded random sample of **90 repos was rescored with 1.16.0 at the same commits**: 0 of 90 changed score, level or any check result; 11 of 90 changed only the *list of detected harness tools*. That supports, but does not prove, that the headline numbers hold on 1.16.0. Harness-tool counts (section 6) are the figures most likely to move. The sample list is in [`state-of-harness/drift-sample-1.16.0.txt`](state-of-harness/drift-sample-1.16.0.txt).
+5. **Scanner drift.** The corpus was scored with 1.12.5; the current release is 1.16.0. A full rescore (about 6,000 clones) was not run. Instead, a seeded random sample of **90 repos was rescored at the same commits**:
+   - With the released **1.16.0**: 0 of 90 changed score, level or any check result; 11 changed only the *list of detected harness tools*.
+   - With **current `main` of harness-score (1.16.0 plus unreleased PRs #245 and #257, at `752bd97`)**: 0 of 90 changed level, but **26 of 90 (29%) changed score** (24 up, 2 down; mean +1.5 percentage points). The changed checks were mostly sensors (SNS-01/03/04/05) and CI (CI-01/02/03), because those PRs credit Swift, Dart, C/C++, Elixir, Scala, Terraform and per-package tooling in monorepos.
+   - So the headline level counts look stable, but **the sensor and CI pass rates in sections 4 and 5 (SNS-01, SNS-02, SNS-04, CI-02, CI-03) are understated relative to the next scanner release** and will rise. Harness-tool counts (section 6) are also likely to move. A 90-repo sample cannot size these shifts precisely.
+   - The sample list is in [`state-of-harness/drift-sample-1.16.0.txt`](state-of-harness/drift-sample-1.16.0.txt).
 
 ## 1. The headline: most repos are invisible to agents, and the rest mostly stop at one file
 
@@ -131,7 +135,7 @@ Pooled Spearman correlation between stars and score is 0.44, but **within each c
 - Presence, not effectiveness. No agent success metrics, no human outcome data. The blind human-rating study (Q1 in METHODOLOGY.md) is still open, so **external validity is unproven**.
 - Filesystem-only scan at pinned commits; monorepos are scanned as configured in the manifest; one scan root per entry.
 - 23 repos had no complete verdict and are excluded.
-- Corpus scored with 1.12.5; 90-repo drift check against 1.16.0 only.
+- Corpus scored with 1.12.5; 90-repo drift checks against 1.16.0 and unreleased `main` only.
 - Repo categories are small and uneven; cohort-level comparisons are descriptive, not tests of significance.
 - Aggregates only. This report names no individual low-scoring project.
 
