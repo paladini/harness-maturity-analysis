@@ -139,7 +139,7 @@ Pooled Spearman correlation between stars and score is 0.44, but **within each c
 
 ```bash
 npm ci
-npm run analysis:state-of-harness      # regenerates analysis/state-of-harness/data.json and prints it
+npm run analysis:state-of-harness      # regenerates analysis/state-of-harness/data.json and (formatted with Biome)
 # Drift check (any repo from the sample, scoring is read-only):
 npx harness-score@1.16.0 <path-to-checkout-at-pinned-commit> --json
 ```

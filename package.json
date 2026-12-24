@@ -11,7 +11,7 @@
     "corpus:history": "node corpus/record-history.mjs",
     "corpus:discover-ai": "node corpus/discover-ai.mjs",
     "corpus:build": "node corpus/build-results.mjs",
-    "analysis:state-of-harness": "node corpus/state-of-harness.mjs",
+    "analysis:state-of-harness": "node corpus/state-of-harness.mjs > /dev/null && biome format --write analysis/state-of-harness/data.json",
     "site:build": "node corpus/build-site.mjs",
     "corpus": "npm run corpus:run && npm run corpus:build && npm run site:build",
     "score": "node corpus/score-adhoc.mjs",
