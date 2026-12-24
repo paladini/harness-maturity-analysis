@@ -9,6 +9,8 @@ maturity model still gets wrong.
 
 > **Status: Phase 1H complete; corpus rescored on 2026-12-09 with harness-score@1.12.5.** The manifest contains 6,002 pinned repositories: 5,979 have complete scores and 23 are recorded as unavailable or unable to produce a complete verdict. Every published score is backed by the pinned commit and a verified report hash. The Phase 1H cohort added 500 repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. Popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery, and the [v1.12.5 release](https://github.com/paladini/harness-score/releases/tag/v1.12.5) for scanner changes.
 
+> **New:** [State of Harness 2026](analysis/state-of-harness-2026.md), a cohort-by-cohort report built from this corpus (`npm run analysis:state-of-harness`).
+
 ## Why this exists
 
 harness-score's own roadmap flags real-world corpus analysis as the thing
