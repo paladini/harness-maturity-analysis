@@ -1,0 +1,21 @@
+{
+  "note": "Pre-registration. Written before any rating exists. The key itself is withheld; analyze.mjs checks it against keySha256.",
+  "seed": "harness-human-validation-v1",
+  "perLevel": 20,
+  "raters": 6,
+  "perItem": 3,
+  "manifestRunId": "scanner-refresh-1-12-5",
+  "toolVersion": "harness-score@1.12.5",
+  "populationByLevel": {
+    "0": 4069,
+    "1": 1470,
+    "2": 107,
+    "3": 253,
+    "4": 55
+  },
+  "shortfall": {},
+  "items": 100,
+  "itemsSha256": "ee29ff2dd02738dcd7d9b47f71959c62a8eaae316eb083b5f5b68d3210473e12",
+  "assignmentsSha256": "d1944967bebd9822e72474045f78da32bba03c3d7613c789a48bacc9fab64e00",
+  "keySha256": "66c5bdf1fdd54e1ec0bd4233e881065e4f14eeb38b2aec06fe01e9c65a8bf657"
+}

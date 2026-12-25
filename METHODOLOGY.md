@@ -213,6 +213,9 @@ human ratings. Its reports are not Q1 agreement evidence. Independent raters
 can apply this protocol to a future, report-free sample; results must not be
 called blind if a rater has already seen the scanner output.
 
+The statistical version of this protocol (sampler, rater packets, agreement analysis)
+is in [validation/](validation/PROTOCOL.md); it has no ratings yet.
+
 `analysis/external-validity.md` can synthesize agreement and disagreement
 only once a valid blind-rating cohort exists.
 
