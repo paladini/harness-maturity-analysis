@@ -34,8 +34,7 @@ export function krippendorffOrdinal(units) {
   for (const u of units) {
     const m = u.length;
     if (m < 2) continue;
-    for (let i = 0; i < m; i++)
-      for (let j = 0; j < m; j++) if (i !== j) o[u[i]][u[j]] += 1 / (m - 1);
+    for (let i = 0; i < m; i++) for (let j = 0; j < m; j++) if (i !== j) o[u[i]][u[j]] += 1 / (m - 1);
   }
   const nc = o.map((row) => row.reduce((s, x) => s + x, 0));
   const n = nc.reduce((s, x) => s + x, 0);

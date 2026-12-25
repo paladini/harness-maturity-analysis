@@ -10,14 +10,35 @@ const dir = process.argv[2] ?? join(here, 'sample');
 const out = process.argv[3] ?? join(here, 'packets');
 
 export const RUBRIC = [
-  [0, 'Unharnessed', 'Nothing for an agent: no context file, no rules, no enforced checks. Every session starts from scratch.'],
-  [1, 'Documented', 'A substantive context file (AGENTS.md or equivalent): what the project is, how to build and test, the conventions.'],
-  [2, 'Guided', 'Guidance has structure: scoped rules, and the start of procedural knowledge (skills, commands, subagents) or hooks. Basics like ignored env files and no committed secrets hold.'],
-  [3, 'Sensing', 'The feedback loop exists: tests an agent can run, a linter, type checking, and CI that re-verifies every push.'],
-  [4, 'Self-correcting', 'The loop closes at runtime: gate hooks block destructive actions, feedback hooks lint and format on every edit, and guides, sensors and guardrails all cover the repo.'],
+  [
+    0,
+    'Unharnessed',
+    'Nothing for an agent: no context file, no rules, no enforced checks. Every session starts from scratch.',
+  ],
+  [
+    1,
+    'Documented',
+    'A substantive context file (AGENTS.md or equivalent): what the project is, how to build and test, the conventions.',
+  ],
+  [
+    2,
+    'Guided',
+    'Guidance has structure: scoped rules, and the start of procedural knowledge (skills, commands, subagents) or hooks. Basics like ignored env files and no committed secrets hold.',
+  ],
+  [
+    3,
+    'Sensing',
+    'The feedback loop exists: tests an agent can run, a linter, type checking, and CI that re-verifies every push.',
+  ],
+  [
+    4,
+    'Self-correcting',
+    'The loop closes at runtime: gate hooks block destructive actions, feedback hooks lint and format on every edit, and guides, sensors and guardrails all cover the repo.',
+  ],
 ];
 
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const esc = (s) =>
+  String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 
 export function packetHtml(rater, items) {
   const rubric = RUBRIC.map(([n, name, d]) => `<li><b>L${n} ${esc(name)}</b> — ${esc(d)}</li>`).join('');

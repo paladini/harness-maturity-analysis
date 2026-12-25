@@ -11,19 +11,27 @@ export function parseCsv(text) {
   for (let i = 0; i < text.length; i++) {
     const c = text[i];
     if (q) {
-      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
-      else if (c === '"') q = false;
+      if (c === '"' && text[i + 1] === '"') {
+        cell += '"';
+        i++;
+      } else if (c === '"') q = false;
       else cell += c;
     } else if (c === '"') q = true;
-    else if (c === ',') { row.push(cell); cell = ''; }
-    else if (c === '\n' || c === '\r') {
+    else if (c === ',') {
+      row.push(cell);
+      cell = '';
+    } else if (c === '\n' || c === '\r') {
       if (c === '\r' && text[i + 1] === '\n') i++;
-      row.push(cell); cell = '';
+      row.push(cell);
+      cell = '';
       if (row.some((x) => x !== '')) rows.push(row);
       row = [];
     } else cell += c;
   }
-  if (cell !== '' || row.length) { row.push(cell); if (row.some((x) => x !== '')) rows.push(row); }
+  if (cell !== '' || row.length) {
+    row.push(cell);
+    if (row.some((x) => x !== '')) rows.push(row);
+  }
   const [head, ...body] = rows;
   return body.map((r) => Object.fromEntries(head.map((h, i) => [h.trim(), r[i] ?? ''])));
 }
@@ -46,7 +54,14 @@ export function cleanRatings(rows, { itemIds, assignments }) {
     })();
     seen.add(`${r.rater}|${r.item}`);
     if (why) rejected.push({ item: r.item, rater: r.rater, reason: why });
-    else ok.push({ item: r.item, rater: r.rater, level: Number(r.level), confidence: r.confidence, minutes: Number(r.minutes) || null });
+    else
+      ok.push({
+        item: r.item,
+        rater: r.rater,
+        level: Number(r.level),
+        confidence: r.confidence,
+        minutes: Number(r.minutes) || null,
+      });
   }
   return { ok, rejected };
 }
@@ -60,7 +75,12 @@ export function analyze({ ratings, key, seed = 'analysis' }) {
   const keyById = new Map(key.map((k) => [k.id, k]));
   const units = [...byItem.entries()]
     .filter(([, rs]) => rs.length >= 2)
-    .map(([id, rs]) => ({ id, levels: rs.map((r) => r.level), scanner: keyById.get(id).level, scorePercent: keyById.get(id).scorePercent }));
+    .map(([id, rs]) => ({
+      id,
+      levels: rs.map((r) => r.level),
+      scanner: keyById.get(id).level,
+      scorePercent: keyById.get(id).scorePercent,
+    }));
   const raters = new Set(ratings.map((r) => r.rater));
   const consensus = units.map((u) => Math.round(median(u.levels)));
   const scanner = units.map((u) => u.scanner);
@@ -80,16 +100,23 @@ export function analyze({ ratings, key, seed = 'analysis' }) {
       for (const [, rs] of byItem) {
         const ra = rs.find((r) => r.rater === rl[a]);
         const rb = rs.find((r) => r.rater === rl[b]);
-        if (ra && rb) { xs.push(ra.level); ys.push(rb.level); }
+        if (ra && rb) {
+          xs.push(ra.level);
+          ys.push(rb.level);
+        }
       }
       if (xs.length >= 10) pairKappas.push(weightedKappa(xs, ys));
     }
   const valid = pairKappas.filter((x) => x !== null);
 
   const confusion = Array.from({ length: 5 }, () => new Array(5).fill(0)); // [scanner][consensus]
-  units.forEach((u, i) => confusion[u.scanner][consensus[i]]++);
+  for (const [i, u] of units.entries()) confusion[u.scanner][consensus[i]]++;
 
-  const kappaConsensus = (idx) => weightedKappa(idx.map((i) => consensus[i]), idx.map((i) => scanner[i]));
+  const kappaConsensus = (idx) =>
+    weightedKappa(
+      idx.map((i) => consensus[i]),
+      idx.map((i) => scanner[i]),
+    );
   const exactConsensus = (idx) => idx.filter((i) => consensus[i] === scanner[i]).length / idx.length;
 
   const meanRaterLevel = units.map((u) => u.levels.reduce((s, x) => s + x, 0) / u.levels.length);
@@ -103,7 +130,10 @@ export function analyze({ ratings, key, seed = 'analysis' }) {
       within1: units.filter((_, i) => Math.abs(consensus[i] - scanner[i]) <= 1).length / units.length,
       weightedKappa: kappaConsensus([...units.keys()]),
       weightedKappaCI: bootstrap(units.length, kappaConsensus, { seed }),
-      spearmanMeanRaterVsScorePercent: spearman(meanRaterLevel, units.map((u) => u.scorePercent)),
+      spearmanMeanRaterVsScorePercent: spearman(
+        meanRaterLevel,
+        units.map((u) => u.scorePercent),
+      ),
     },
     scannerVsSingleRater: { exact: exact(pairs), within1: within1(pairs), n: pairs.length },
     interRater: {
@@ -112,7 +142,9 @@ export function analyze({ ratings, key, seed = 'analysis' }) {
       pairs: valid.length,
     },
     confusionScannerRowsConsensusCols: confusion,
-    needsAdjudication: units.filter((u) => Math.max(...u.levels) - Math.min(...u.levels) >= 2).map((u) => u.id),
+    needsAdjudication: units
+      .filter((u) => Math.max(...u.levels) - Math.min(...u.levels) >= 2)
+      .map((u) => u.id),
     meanRatersPerItem: units.reduce((s, u) => s + u.levels.length, 0) / units.length,
   };
 }

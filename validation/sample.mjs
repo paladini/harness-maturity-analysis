@@ -4,7 +4,7 @@
 //   sample/assignments.json which rater rates which items.
 //   sample/commitment.json  hashes + parameters, committed BEFORE rating starts (pre-registration).
 //   sample/key.json         id -> scanner level/score. WITHHELD from raters (gitignored).
-import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { sha256 } from './lib/rng.mjs';
@@ -14,7 +14,13 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 
 export function parseArgs(argv) {
-  const o = { seed: 'harness-human-validation-v1', perLevel: 20, raters: 6, perItem: 3, out: join(here, 'sample') };
+  const o = {
+    seed: 'harness-human-validation-v1',
+    perLevel: 20,
+    raters: 6,
+    perItem: 3,
+    out: join(here, 'sample'),
+  };
   for (let i = 0; i < argv.length; i += 2) {
     const k = argv[i].replace(/^--/, '');
     const v = argv[i + 1];
@@ -39,9 +45,16 @@ function main() {
 
   const rows = eligible(manifest.entries, reports);
   const { items, shortfall, populationByLevel } = stratifiedSample(rows, opts);
-  const assignments = assign(items.map((i) => i.id), opts);
+  const assignments = assign(
+    items.map((i) => i.id),
+    opts,
+  );
 
-  const publicItems = items.map((i) => ({ id: i.id, repoUrl: i.row.entry.repoUrl, commit: i.row.entry.commit }));
+  const publicItems = items.map((i) => ({
+    id: i.id,
+    repoUrl: i.row.entry.repoUrl,
+    commit: i.row.entry.commit,
+  }));
   const key = items.map((i) => ({
     id: i.id,
     name: i.row.entry.name,
@@ -75,7 +88,11 @@ function main() {
   writeFileSync(join(opts.out, 'key.json'), keyJson);
   writeFileSync(join(opts.out, 'commitment.json'), `${JSON.stringify(commitment, null, 2)}\n`);
   console.log(`${items.length} items, ${opts.raters} raters x ${opts.perItem} per item`);
-  console.log('population by level', populationByLevel, Object.keys(shortfall).length ? `shortfall ${JSON.stringify(shortfall)}` : '');
+  console.log(
+    'population by level',
+    populationByLevel,
+    Object.keys(shortfall).length ? `shortfall ${JSON.stringify(shortfall)}` : '',
+  );
   console.log(`wrote ${opts.out} (key.json must stay private)`);
 }
 

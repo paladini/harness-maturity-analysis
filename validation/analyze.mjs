@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // node validation/analyze.mjs <ratings-dir-with-csvs> [sampleDir] [out.md]
 // Unblinds ONLY after ratings are collected: needs sample/key.json and checks it against commitment.json.
-import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { analyze, cleanRatings, parseCsv, verdict } from './lib/analyze.mjs';
@@ -15,11 +15,15 @@ if (!ratingsDir) {
 }
 const read = (f) => readFileSync(join(sampleDir, f), 'utf8');
 const commitment = JSON.parse(read('commitment.json'));
-if (sha256(read('key.json')) !== commitment.keySha256) throw new Error('key.json does not match the pre-registered commitment');
-if (sha256(read('assignments.json')) !== commitment.assignmentsSha256) throw new Error('assignments.json changed after commitment');
+if (sha256(read('key.json')) !== commitment.keySha256)
+  throw new Error('key.json does not match the pre-registered commitment');
+if (sha256(read('assignments.json')) !== commitment.assignmentsSha256)
+  throw new Error('assignments.json changed after commitment');
 const key = JSON.parse(read('key.json'));
 const assignments = JSON.parse(read('assignments.json'));
-const rows = readdirSync(ratingsDir).filter((f) => f.endsWith('.csv')).flatMap((f) => parseCsv(readFileSync(join(ratingsDir, f), 'utf8')));
+const rows = readdirSync(ratingsDir)
+  .filter((f) => f.endsWith('.csv'))
+  .flatMap((f) => parseCsv(readFileSync(join(ratingsDir, f), 'utf8')));
 const { ok, rejected } = cleanRatings(rows, { itemIds: new Set(key.map((k) => k.id)), assignments });
 const res = analyze({ ratings: ok, key, seed: commitment.seed });
 
@@ -69,7 +73,16 @@ ${res.needsAdjudication.length ? res.needsAdjudication.join(', ') : 'none'}
 
 | item | repo | scanner level | ratings |
 |---|---|---|---|
-${key.filter((k) => ok.some((r) => r.item === k.id)).map((k) => `| ${k.id} | ${k.name} | ${k.level} | ${ok.filter((r) => r.item === k.id).map((r) => `${r.rater}:${r.level}`).join(' ')} |`).join('\n')}
+${key
+  .filter((k) => ok.some((r) => r.item === k.id))
+  .map(
+    (k) =>
+      `| ${k.id} | ${k.name} | ${k.level} | ${ok
+        .filter((r) => r.item === k.id)
+        .map((r) => `${r.rater}:${r.level}`)
+        .join(' ')} |`,
+  )
+  .join('\n')}
 `;
 if (outFile) writeFileSync(outFile, md);
 else process.stdout.write(md);
