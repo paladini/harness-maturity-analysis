@@ -1,0 +1,245 @@
+{
+  "from": "harness-score@1.12.5 (2026-12-09)",
+  "to": "harness-score@1.22.0",
+  "comparedRepos": 5954,
+  "sameLevel": 5920,
+  "levelUp": 33,
+  "levelDown": 1,
+  "levelMoves": {
+    "L2->L3": 23,
+    "L3->L4": 3,
+    "L2->L4": 3,
+    "L1->L2": 1,
+    "L3->L1": 1,
+    "L0->L1": 2,
+    "L1->L3": 1
+  },
+  "sameScorePercent": 4361,
+  "scoreDelta": {
+    "mean": 1.26,
+    "min": -7,
+    "max": 23,
+    "median": 0,
+    "up": 1275,
+    "down": 318
+  },
+  "detectedToolListChanged": 484,
+  "checkPointChanges": {
+    "SNS-04 +": 528,
+    "SNS-01 +": 483,
+    "SNS-03 +": 444,
+    "CI-03 -": 416,
+    "SNS-02 +": 217,
+    "HYG-05 +": 178,
+    "CI-01 +": 173,
+    "SNS-05 +": 144,
+    "CI-02 +": 90,
+    "CI-02 -": 69,
+    "HKS-03 +": 44,
+    "CI-03 +": 32,
+    "AGT-01 +": 8,
+    "AGT-02 +": 8,
+    "HKS-05 +": 7,
+    "HYG-08 -": 5,
+    "CTX-04 -": 3,
+    "SKL-03 +": 3,
+    "SKL-01 +": 3,
+    "HYG-08 +": 3,
+    "CTX-03 +": 2,
+    "CTX-04 +": 2,
+    "CTX-05 +": 2,
+    "CTX-06 +": 2,
+    "AGT-02 -": 2,
+    "SKL-02 +": 2,
+    "SKL-04 +": 2,
+    "SKL-02 -": 1,
+    "SKL-04 -": 1,
+    "CTX-05 -": 1,
+    "HKS-01 +": 1,
+    "HKS-02 +": 1,
+    "HKS-04 +": 1,
+    "SNS-03 -": 1
+  },
+  "checkPassFlips": {
+    "SNS-04 fail->pass": 528,
+    "SNS-01 fail->pass": 483,
+    "SNS-03 fail->pass": 444,
+    "CI-03 pass->fail": 416,
+    "SNS-02 fail->pass": 217,
+    "HYG-05 fail->pass": 178,
+    "CI-01 fail->pass": 173,
+    "SNS-05 fail->pass": 144,
+    "CI-02 fail->pass": 90,
+    "CI-02 pass->fail": 69,
+    "HKS-03 fail->pass": 44,
+    "CI-03 fail->pass": 32,
+    "AGT-01 fail->pass": 8,
+    "AGT-02 fail->pass": 8,
+    "HKS-05 fail->pass": 7,
+    "HYG-08 pass->fail": 5,
+    "CTX-04 pass->fail": 3,
+    "SKL-03 fail->pass": 3,
+    "SKL-01 fail->pass": 3,
+    "HYG-08 fail->pass": 3,
+    "CTX-03 fail->pass": 2,
+    "CTX-04 fail->pass": 2,
+    "CTX-05 fail->pass": 2,
+    "CTX-06 fail->pass": 2,
+    "AGT-02 pass->fail": 2,
+    "SKL-02 fail->pass": 2,
+    "SKL-04 fail->pass": 2,
+    "SKL-02 pass->fail": 1,
+    "SKL-04 pass->fail": 1,
+    "CTX-05 pass->fail": 1,
+    "HKS-01 fail->pass": 1,
+    "HKS-02 fail->pass": 1,
+    "HKS-04 fail->pass": 1,
+    "SNS-03 pass->fail": 1
+  },
+  "passRate": {
+    "CTX-01": {
+      "from": 30.8,
+      "to": 30.8
+    },
+    "CTX-02": {
+      "from": 27.6,
+      "to": 27.6
+    },
+    "CTX-03": {
+      "from": 15.7,
+      "to": 15.7
+    },
+    "CTX-04": {
+      "from": 14.7,
+      "to": 14.7
+    },
+    "CTX-05": {
+      "from": 15.5,
+      "to": 15.5
+    },
+    "CTX-06": {
+      "from": 14,
+      "to": 14
+    },
+    "CTX-07": {
+      "from": 96.8,
+      "to": 96.8
+    },
+    "CTX-08": {
+      "from": 99.9,
+      "to": 99.9
+    },
+    "SKL-01": {
+      "from": 11.9,
+      "to": 11.9
+    },
+    "SKL-02": {
+      "from": 11.2,
+      "to": 11.2
+    },
+    "SKL-03": {
+      "from": 3.9,
+      "to": 3.9
+    },
+    "SKL-04": {
+      "from": 11,
+      "to": 11.1
+    },
+    "AGT-01": {
+      "from": 2.6,
+      "to": 2.8
+    },
+    "AGT-02": {
+      "from": 2.3,
+      "to": 2.4
+    },
+    "HKS-01": {
+      "from": 3,
+      "to": 3.1
+    },
+    "HKS-02": {
+      "from": 2.9,
+      "to": 2.9
+    },
+    "HKS-03": {
+      "from": 1.6,
+      "to": 2.3
+    },
+    "HKS-04": {
+      "from": 1.8,
+      "to": 1.8
+    },
+    "HKS-05": {
+      "from": 2,
+      "to": 2.1
+    },
+    "SNS-01": {
+      "from": 49.6,
+      "to": 57.7
+    },
+    "SNS-02": {
+      "from": 39.4,
+      "to": 43
+    },
+    "SNS-03": {
+      "from": 49.8,
+      "to": 57.2
+    },
+    "SNS-04": {
+      "from": 38.4,
+      "to": 47.3
+    },
+    "SNS-05": {
+      "from": 71.7,
+      "to": 74.1
+    },
+    "CI-01": {
+      "from": 68.4,
+      "to": 71.3
+    },
+    "CI-02": {
+      "from": 50.2,
+      "to": 50.6
+    },
+    "CI-03": {
+      "from": 37.3,
+      "to": 30.8
+    },
+    "CI-04": {
+      "from": 19.9,
+      "to": 19.9
+    },
+    "HYG-01": {
+      "from": 91.8,
+      "to": 91.8
+    },
+    "HYG-02": {
+      "from": 38.9,
+      "to": 38.9
+    },
+    "HYG-03": {
+      "from": 94.2,
+      "to": 94.2
+    },
+    "HYG-04": {
+      "from": 100,
+      "to": 100
+    },
+    "HYG-05": {
+      "from": 85.7,
+      "to": 88.7
+    },
+    "HYG-06": {
+      "from": 99.6,
+      "to": 99.6
+    },
+    "HYG-07": {
+      "from": 86,
+      "to": 86
+    },
+    "HYG-08": {
+      "from": 94.5,
+      "to": 92.3
+    }
+  }
+}
