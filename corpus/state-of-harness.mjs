@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Deterministic: derives every number in analysis/state-of-harness-2026.md from
 // corpus/reports/*.json + corpus/manifest.json + results/leaderboard.csv.
-// Usage: node corpus/state-of-harness.mjs  -> writes analysis/state-of-harness/data.json
+// Usage: node corpus/state-of-harness.mjs  -> writes analysis/state-of-harness/data.json (SOH_SOURCE=reports -> data-1.12.5.json)
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -45,10 +45,56 @@ const COHORT_LABEL = {
 const OTHER = 'Small topical cohorts (AI, media, crypto)';
 const cohortOf = (c) => COHORT_LABEL[c] ?? OTHER;
 
+// Source of the per-repo results. Default: the published rescore bundle
+// (analysis/state-of-harness/rescore-*.json, harness-score from npm). Set
+// SOH_SOURCE=reports to rebuild the original 1.12.5 numbers from corpus/reports.
+const RESCORE_PATH = path.join(
+  ROOT,
+  process.env.SOH_RESCORE ?? 'analysis/state-of-harness/rescore-1.22.0.json',
+);
+const SOURCE = process.env.SOH_SOURCE ?? 'rescore';
+const OUT_PATH = path.join(
+  ROOT,
+  SOURCE === 'reports' ? 'analysis/state-of-harness/data-1.12.5.json' : 'analysis/state-of-harness/data.json',
+);
+
+function reportFromBundle(bundle, repo) {
+  return {
+    tool: { name: 'harness-score', version: bundle.scanner.split('@')[1] },
+    level: { index: repo.level, nextLevelGaps: repo.gaps },
+    score: { percent: repo.percent },
+    detectedHarnesses: repo.detected,
+    dimensions: Object.entries(repo.dims).map(([id, d]) => ({ id, percent: d[3] })),
+    checks: Object.entries(repo.checks).map(([id, c]) => ({
+      id,
+      title: bundle.checkMeta[id][0],
+      dimension: bundle.checkMeta[id][1],
+      points: c[1],
+      earned: c[0],
+      passed: c[2] === 1,
+      applicable: c[3] === 1,
+    })),
+  };
+}
+
+const bundle = SOURCE === 'reports' ? null : JSON.parse(readFileSync(RESCORE_PATH, 'utf8'));
+const bundleRepos = bundle ? new Map(bundle.repos.map((r) => [r.name, r])) : null;
 const recs = [];
+const notScored = {};
 for (const [name, m] of meta) {
-  const report = JSON.parse(readFileSync(path.join(__dirname, 'reports', `${name}.json`), 'utf8'));
-  if (report.tool.version !== '1.12.5') throw new Error(`${name}: ${report.tool.version}`);
+  let report;
+  if (bundle) {
+    const repo = bundleRepos.get(name);
+    if (!repo) throw new Error(`${name}: missing from rescore bundle`);
+    if (repo.status !== 'scored') {
+      notScored[repo.status] = (notScored[repo.status] ?? 0) + 1;
+      continue;
+    }
+    report = reportFromBundle(bundle, repo);
+  } else {
+    report = JSON.parse(readFileSync(path.join(__dirname, 'reports', `${name}.json`), 'utf8'));
+    if (report.tool.version !== '1.12.5') throw new Error(`${name}: ${report.tool.version}`);
+  }
   recs.push({
     name,
     m,
@@ -115,8 +161,9 @@ function checkRate(rs, id) {
 }
 
 const out = {
-  scanner: manifest.toolVersion,
-  runDate: manifest.runDate,
+  scanner: bundle ? bundle.scanner : manifest.toolVersion,
+  runDate: bundle ? bundle.scanDate : manifest.runDate,
+  notScored: bundle ? notScored : undefined,
   manifestEntries: manifest.entries.length,
   scored: recs.length,
   unscored: manifest.entries.length - recs.length,
@@ -323,5 +370,5 @@ out.percentiles = Object.fromEntries(
   }),
 );
 
-writeFileSync(path.join(ROOT, 'analysis/state-of-harness/data.json'), `${JSON.stringify(out, null, 2)}\n`);
+writeFileSync(OUT_PATH, `${JSON.stringify(out, null, 2)}\n`);
 process.stdout.write(`${JSON.stringify(out, null, 1)}\n`);
