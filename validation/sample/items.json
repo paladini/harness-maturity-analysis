@@ -1,0 +1,502 @@
+[
+  {
+    "id": "R-a569040e",
+    "repoUrl": "https://github.com/promptfoo/promptfoo.git",
+    "commit": "688a90561180a6045ce3c8e8805d04bc23811bd7"
+  },
+  {
+    "id": "R-0fa29b4f",
+    "repoUrl": "https://github.com/presubmit/ai-reviewer.git",
+    "commit": "aa176b708fa8386ff7d35389d5197e9555277929"
+  },
+  {
+    "id": "R-307750fd",
+    "repoUrl": "https://github.com/MRCalderon3D/everything-game-dev-code.git",
+    "commit": "1d83212e5084fe3b8000a8ae3c62bf972ad19f78"
+  },
+  {
+    "id": "R-5bc7f10a",
+    "repoUrl": "https://github.com/paperclipai/paperclip.git",
+    "commit": "0e37a385e678d1a568f483c31ae1c19024d2df98"
+  },
+  {
+    "id": "R-b4c4fe78",
+    "repoUrl": "https://github.com/rstlix0x0/aiassisted.git",
+    "commit": "8a8d7c79ad268a202fb201a5534135b6e0309848"
+  },
+  {
+    "id": "R-12216420",
+    "repoUrl": "https://github.com/facebook/zstd.git",
+    "commit": "49cf51799ea051457f57243527aa2058f999f005"
+  },
+  {
+    "id": "R-d0f99964",
+    "repoUrl": "https://github.com/terryyin/translate-python.git",
+    "commit": "e2328dab46048630a34aa50b0b1ad9edd4048dcb"
+  },
+  {
+    "id": "R-3c4534ab",
+    "repoUrl": "https://github.com/shayarnett/love2d-mcp.git",
+    "commit": "d5c857f8b95ed9f818db7e16c3c38ebd05abea55"
+  },
+  {
+    "id": "R-0b8ae755",
+    "repoUrl": "https://github.com/GCWing/OpenBitFun.git",
+    "commit": "3957ef6fed525c5f93e5fca04bc03420942354f1"
+  },
+  {
+    "id": "R-8e4df0f6",
+    "repoUrl": "https://github.com/zombiezen/go-sqlite.git",
+    "commit": "ca2041ed3dd2d58fd8745170449dd7b61d17e3ee"
+  },
+  {
+    "id": "R-97833eb4",
+    "repoUrl": "https://github.com/jaakla/openmapstack-skills.git",
+    "commit": "861ed60dfba5c0893b75789ef68aaf1d8b800957"
+  },
+  {
+    "id": "R-77492517",
+    "repoUrl": "https://github.com/thephoeron/quantum-python-game-engine.git",
+    "commit": "95f7f74b92805cd016f732e30fe886ec548ecffd"
+  },
+  {
+    "id": "R-a3073f6a",
+    "repoUrl": "https://github.com/supabase/supabase.git",
+    "commit": "8617532ae1a41571d5d557cd24c6f5f2565d9230"
+  },
+  {
+    "id": "R-26e633de",
+    "repoUrl": "https://github.com/antvis/LarkMap.git",
+    "commit": "c14508fdfc3bca251b12ed8f099fe247a8a2b51d"
+  },
+  {
+    "id": "R-7a6325d9",
+    "repoUrl": "https://github.com/agentscope-ai/agentscope-java.git",
+    "commit": "da3b867af4978de2c6690f46ebc45817f0ef0d7b"
+  },
+  {
+    "id": "R-a858d2e2",
+    "repoUrl": "https://github.com/aazuspan/wxee.git",
+    "commit": "33b79185953e9fc64ad5508f66137992620afec4"
+  },
+  {
+    "id": "R-5914bea4",
+    "repoUrl": "https://github.com/code-yeongyu/oh-my-openagent.git",
+    "commit": "acdc869c14b051e415e325abbade0a0442dd1bc3"
+  },
+  {
+    "id": "R-a7e73dad",
+    "repoUrl": "https://github.com/kangnam7654/Game-NPC-with-LLM.git",
+    "commit": "1bda7386786673c9524c91d7fed9087a7c68bd51"
+  },
+  {
+    "id": "R-9071eecd",
+    "repoUrl": "https://github.com/actualbudget/actual.git",
+    "commit": "0728f1a30c568414167a7fccc38b4261484b727e"
+  },
+  {
+    "id": "R-1227e097",
+    "repoUrl": "https://github.com/finos/morphir-dotnet.git",
+    "commit": "7c0c06d1fe0c9d1fcb3b793f5342a4dac58518ad"
+  },
+  {
+    "id": "R-9c937d3c",
+    "repoUrl": "https://github.com/zhiming-dev/Roster.git",
+    "commit": "2bc0749104de8f38334ad87bb1964f265cc5ba2c"
+  },
+  {
+    "id": "R-565d2b7d",
+    "repoUrl": "https://github.com/aaddrick/attention-control.git",
+    "commit": "3c8a2a8a38f163aa85ad325812b5ce3ba330ad27"
+  },
+  {
+    "id": "R-09ed6bf0",
+    "repoUrl": "https://github.com/shakacode/react_on_rails.git",
+    "commit": "9fe6fc5b46b0e8f3266cccc240aa50383d26b931"
+  },
+  {
+    "id": "R-d7d52bbc",
+    "repoUrl": "https://github.com/PyAutoLabs/PyAutoLens.git",
+    "commit": "33a5bf1c6d0ec6a9f1bad8f7d62f570465afc109"
+  },
+  {
+    "id": "R-1efdead1",
+    "repoUrl": "https://github.com/multica-ai/multica.git",
+    "commit": "c8d6a1fad03d20a020ca90d1e50257d9f060ee87"
+  },
+  {
+    "id": "R-5f8e4c9e",
+    "repoUrl": "https://github.com/square/leakcanary.git",
+    "commit": "00880a8fb66eb4046a0124bff8303a04874bc07e"
+  },
+  {
+    "id": "R-7a9b32f0",
+    "repoUrl": "https://github.com/hail-is/hail.git",
+    "commit": "bffda154c5a4d2d746750881c82826de5d706350"
+  },
+  {
+    "id": "R-cc00dbf4",
+    "repoUrl": "https://github.com/phodal/auto-dev.git",
+    "commit": "e8b99f936d73bb97c6f85a8b005d035fa21b878a"
+  },
+  {
+    "id": "R-f1edc071",
+    "repoUrl": "https://github.com/microsoft/RD-Agent.git",
+    "commit": "484776c211e4fbbeef03e0ec00d6bbee7362a4f4"
+  },
+  {
+    "id": "R-3ec2db7c",
+    "repoUrl": "https://github.com/logancyang/obsidian-copilot.git",
+    "commit": "cd873037c357d6a4d60a90ddb9e33705b65f6865"
+  },
+  {
+    "id": "R-d19f7c17",
+    "repoUrl": "https://github.com/rasbt/reasoning-from-scratch.git",
+    "commit": "a788466dc85cfe8617b6c0b809ed4ab9084485de"
+  },
+  {
+    "id": "R-4d4ad399",
+    "repoUrl": "https://github.com/vitali87/code-graph-rag.git",
+    "commit": "5acc10dc90804d0d1986df542d68a3fa1bae594a"
+  },
+  {
+    "id": "R-62422e93",
+    "repoUrl": "https://github.com/0xJacky/nginx-ui.git",
+    "commit": "db15caf4c9b339f677eabaa918b8cc9e37380f74"
+  },
+  {
+    "id": "R-4afddd33",
+    "repoUrl": "https://github.com/dyad-sh/dyad.git",
+    "commit": "4764c7f20b764b66ead32b836480965efcf8f970"
+  },
+  {
+    "id": "R-56db8acf",
+    "repoUrl": "https://github.com/QuantumNous/new-api.git",
+    "commit": "0f38a14a5e8e322ea741478b0e49878be3130e1d"
+  },
+  {
+    "id": "R-1e899e33",
+    "repoUrl": "https://github.com/heygen-com/hyperframes.git",
+    "commit": "bb9e507e8408d7098aefc1b8bad418b5e8e12c92"
+  },
+  {
+    "id": "R-43e6b05a",
+    "repoUrl": "https://github.com/oritera/Cairn.git",
+    "commit": "8e7e0ea67552383851dfcabfba0c4e9c8d007878"
+  },
+  {
+    "id": "R-9ccbbf49",
+    "repoUrl": "https://github.com/CaviraOSS/LongMemory.git",
+    "commit": "9ee2c8e1ed42d83eb788afb9ffc3a82b84405da5"
+  },
+  {
+    "id": "R-b2ffe6ca",
+    "repoUrl": "https://github.com/asaf5767/kai.git",
+    "commit": "3de4b4436375a69743ed022cb59717376b5a1602"
+  },
+  {
+    "id": "R-dbd5b9e8",
+    "repoUrl": "https://github.com/dagster-io/dagster.git",
+    "commit": "2ecaed2ba3f408f2e3692224f10c025e2a36d6fc"
+  },
+  {
+    "id": "R-894cb12b",
+    "repoUrl": "https://github.com/microsoft/agent-framework.git",
+    "commit": "fd52de71579162a888fb2dd7510c57c6014dcdfc"
+  },
+  {
+    "id": "R-21ad3ada",
+    "repoUrl": "https://github.com/vishipayyallore/speaker-series-2026.git",
+    "commit": "6f1ca1f4806466382fb765495c94d4c4709dff64"
+  },
+  {
+    "id": "R-5f2ab19c",
+    "repoUrl": "https://github.com/diegosouzapw/OmniRoute.git",
+    "commit": "048d9e2f2a281c4c98edf1f061702de46079a3f9"
+  },
+  {
+    "id": "R-21b88891",
+    "repoUrl": "https://github.com/ldanh270/dev-core-erp.git",
+    "commit": "9853183e28fda066791352f7e61d9ddc9f0e2494"
+  },
+  {
+    "id": "R-f1414938",
+    "repoUrl": "https://github.com/affaan-m/ECC.git",
+    "commit": "ef648e01899ba3e8dc6371642deaaf64b4477775"
+  },
+  {
+    "id": "R-6b7136ef",
+    "repoUrl": "https://github.com/mwt/inteq.git",
+    "commit": "fa4b6c339e39d4263b3cf1415fdd7ca04cf918ed"
+  },
+  {
+    "id": "R-df2257b4",
+    "repoUrl": "https://github.com/novuhq/novu.git",
+    "commit": "c4d3eda128c0a2da19c5b674305bdebd0deccb62"
+  },
+  {
+    "id": "R-dd42d910",
+    "repoUrl": "https://github.com/prest/prest.git",
+    "commit": "eadb641a6dcd784c5a0a14f0db3e274db297d862"
+  },
+  {
+    "id": "R-ee22059b",
+    "repoUrl": "https://github.com/macro-inc/macro.git",
+    "commit": "b06250aac2e7649385af6c0d3eafc426d8a3368d"
+  },
+  {
+    "id": "R-c989aff3",
+    "repoUrl": "https://github.com/InsForge/InsForge.git",
+    "commit": "2ec64b6734e331119979a88883336fce6e30b9ba"
+  },
+  {
+    "id": "R-fc0e5505",
+    "repoUrl": "https://github.com/LMCache/LMCache.git",
+    "commit": "ee68e5ba955cb51147767c207fc462932b87ab04"
+  },
+  {
+    "id": "R-9324c070",
+    "repoUrl": "https://github.com/hakimel/reveal.js.git",
+    "commit": "e240e175232fa2de660a02bc0d7bf5f655b159bb"
+  },
+  {
+    "id": "R-5fea9b97",
+    "repoUrl": "https://github.com/ChatGPTNextWeb/NextChat.git",
+    "commit": "839a24df5d655eb8c3477fb35e8da578dc206f39"
+  },
+  {
+    "id": "R-fb052d8c",
+    "repoUrl": "https://github.com/jaharris87/agentic-dev-framework.git",
+    "commit": "d9e73875feb9384539b00fd0bc458ffa2f546910"
+  },
+  {
+    "id": "R-4a0b97f4",
+    "repoUrl": "https://github.com/andrecodexvictor/Reverse-API-scrapper-agent.git",
+    "commit": "8015a4cd3ccb598fe26927bdcf6bee52ebf29604"
+  },
+  {
+    "id": "R-ad3e7a34",
+    "repoUrl": "https://github.com/yudai/gotty.git",
+    "commit": "a080c85cbc59226c94c6941ad8c395232d72d517"
+  },
+  {
+    "id": "R-829387d2",
+    "repoUrl": "https://github.com/Tristan578/project-forge.git",
+    "commit": "43b8a4a5adf6646c83dc53ce14f03233e5a15eac"
+  },
+  {
+    "id": "R-720e255d",
+    "repoUrl": "https://github.com/ubarsc/tuiview.git",
+    "commit": "8f09291ea5a2b293933fd8d8adf1b6551acf31d6"
+  },
+  {
+    "id": "R-154ea971",
+    "repoUrl": "https://github.com/alex-jordan547/renforge-mcp.git",
+    "commit": "806bcc61a79ee3349266a62891aedf925c833847"
+  },
+  {
+    "id": "R-661c181f",
+    "repoUrl": "https://github.com/nrwl/nx.git",
+    "commit": "200edc8fb5c0ec17825c8d511c8b3ac66e66e8e8"
+  },
+  {
+    "id": "R-9e632121",
+    "repoUrl": "https://github.com/heikopanjas/big-bad-feed-machine.git",
+    "commit": "770796c9a8695417198a95feafe17b5a93868948"
+  },
+  {
+    "id": "R-8498721c",
+    "repoUrl": "https://github.com/roberthead/agentic-engineering-kit.git",
+    "commit": "53154d111bd2333c80f154a92e51317ef95b2e27"
+  },
+  {
+    "id": "R-5e2aa430",
+    "repoUrl": "https://github.com/eppeters/agentic-dev-project-template.git",
+    "commit": "91fbfa32abf831b49b4d93aef97db81a5d4f194f"
+  },
+  {
+    "id": "R-83f16f53",
+    "repoUrl": "https://github.com/seleniumbase/SeleniumBase.git",
+    "commit": "9b86429e27712a1ee7b199ee7b54fddb3a705a3f"
+  },
+  {
+    "id": "R-7d5c4ab3",
+    "repoUrl": "https://github.com/Gestusition/KdView.git",
+    "commit": "d9b8f2ecc53870f8c0cb79d544942eb5fb4ff9c5"
+  },
+  {
+    "id": "R-445860c7",
+    "repoUrl": "https://github.com/HamidRezaRezaeiGitHub/man-agent-ment.git",
+    "commit": "014e9d9cd01337aa4db93663ef6b5018b30dbcc2"
+  },
+  {
+    "id": "R-0db863e8",
+    "repoUrl": "https://github.com/H-mmer/pentest-agents.git",
+    "commit": "41d49b644e1bc0f3031819410fc5406918360c4e"
+  },
+  {
+    "id": "R-e18032c9",
+    "repoUrl": "https://github.com/idavidov13/agentic-playwright.git",
+    "commit": "f6cbf35b64f60d6f1337ab799118c2577e390260"
+  },
+  {
+    "id": "R-58ee39ef",
+    "repoUrl": "https://github.com/ClickHouse/ClickHouse.git",
+    "commit": "55e900cf4b7e51328cf9fbd68b42143cfe6ddd33"
+  },
+  {
+    "id": "R-ff560b3c",
+    "repoUrl": "https://github.com/GigaxGames/gigax.git",
+    "commit": "c3c209de6290f9f3f2f9395625bb2e8094122531"
+  },
+  {
+    "id": "R-367ebd62",
+    "repoUrl": "https://github.com/The-PR-Agent/pr-agent.git",
+    "commit": "668b9bd6eb2a6f37d38f6e536fec7ce38764d995"
+  },
+  {
+    "id": "R-d53a41f7",
+    "repoUrl": "https://github.com/openvinotoolkit/openvino.git",
+    "commit": "d3c3a1b09fc06ae57ed4181c873b362f34400513"
+  },
+  {
+    "id": "R-38539fb6",
+    "repoUrl": "https://github.com/deepmodeling/deepmd-kit.git",
+    "commit": "64d32661861ef6c621bee326c851b84ff501b287"
+  },
+  {
+    "id": "R-e893ee25",
+    "repoUrl": "https://github.com/BoldGrid/boldgrid-backup.git",
+    "commit": "a6c00b25c6be26b84fe66a99a1ac33c32925dfb8"
+  },
+  {
+    "id": "R-77ecec33",
+    "repoUrl": "https://github.com/Yeachan-Heo/oh-my-claudecode.git",
+    "commit": "454bae017356ed1d056182cd929b6eb6cf6143ad"
+  },
+  {
+    "id": "R-cc63646e",
+    "repoUrl": "https://github.com/K1XE/InterviewForge.git",
+    "commit": "f0d954b948766f71f41441e1c0871c963eea39fb"
+  },
+  {
+    "id": "R-bcc1bf1a",
+    "repoUrl": "https://github.com/climateconnect/climatehub.git",
+    "commit": "3bf1a77a047ad1c9c34fab6962febd1fbb78b520"
+  },
+  {
+    "id": "R-d860e0fa",
+    "repoUrl": "https://github.com/streamlit/streamlit.git",
+    "commit": "d54a3f557f6e4bc77c2a09f06fe1e38e31ac44ea"
+  },
+  {
+    "id": "R-86be74bc",
+    "repoUrl": "https://github.com/ChintanTrivedi/DeepGamingAI_FIFA.git",
+    "commit": "b79a5b670756056b7b6aedd2c5c84fd5f59d569e"
+  },
+  {
+    "id": "R-100711bb",
+    "repoUrl": "https://github.com/juanfont/headscale.git",
+    "commit": "a8d6f5be81e578a078001b908e41611ec03ce69e"
+  },
+  {
+    "id": "R-efec2b18",
+    "repoUrl": "https://github.com/Static-Analyzer-Factory/static-analyzer-factory.git",
+    "commit": "5c875b7a7cdb22c00e724144ae3fb0fd5a54008c"
+  },
+  {
+    "id": "R-8795413c",
+    "repoUrl": "https://github.com/makeplane/plane.git",
+    "commit": "bab49bb978ccb56af1d78dec6c6d54dfe8d03c1c"
+  },
+  {
+    "id": "R-689a4f4e",
+    "repoUrl": "https://github.com/dreadnode/agent-lens.git",
+    "commit": "9eab2b0ca729947cbfed3ecd8cab3f45521447cf"
+  },
+  {
+    "id": "R-d59188f2",
+    "repoUrl": "https://github.com/superzero11/OpenFarm.git",
+    "commit": "884a61567dd0d149214090baf9edebc533a2a0df"
+  },
+  {
+    "id": "R-4a34c360",
+    "repoUrl": "https://github.com/tw93/Mole.git",
+    "commit": "383a037ff5d6b77f0ebc2a8aec100a46b6d3417c"
+  },
+  {
+    "id": "R-9db0ce11",
+    "repoUrl": "https://github.com/tianma-if/edgeever.git",
+    "commit": "0ef9a1df9c849a64047aba64c70331c2badf8b39"
+  },
+  {
+    "id": "R-ad622588",
+    "repoUrl": "https://github.com/DevPossible/lcd-possible.git",
+    "commit": "770b87ebfe7ec41424eb607171ad8a5b1c78d49b"
+  },
+  {
+    "id": "R-4166e0e0",
+    "repoUrl": "https://github.com/os-factory/har.git",
+    "commit": "874e9a1127e00d8d07524aca6b3c52cc62270111"
+  },
+  {
+    "id": "R-3de2a439",
+    "repoUrl": "https://github.com/nikmcfly/MiroFish-Offline.git",
+    "commit": "313fe642853ff9fff05e3ecae2e439886c2d29f4"
+  },
+  {
+    "id": "R-ea3db890",
+    "repoUrl": "https://github.com/agentjido/jido.git",
+    "commit": "10937a2f85d57f662910be3c0ceca70ee30672ca"
+  },
+  {
+    "id": "R-49f7228b",
+    "repoUrl": "https://github.com/trevor-nichols/agentrules-architect.git",
+    "commit": "e0194e8fff417d5658f5d1ffa85f88d32b8b01f1"
+  },
+  {
+    "id": "R-9fedcff1",
+    "repoUrl": "https://github.com/yvgude/lean-ctx.git",
+    "commit": "6194b1f952c9511156dae1e705846f5e25fd3015"
+  },
+  {
+    "id": "R-f32fb413",
+    "repoUrl": "https://github.com/ruvnet/RuView.git",
+    "commit": "0ef6b96fe15e30b4a086992e47e18081a0ba37ce"
+  },
+  {
+    "id": "R-dff152a9",
+    "repoUrl": "https://github.com/winoooops/vimeflow.git",
+    "commit": "91e45b1c8f381385093813d0b4eb1d9daeb2d563"
+  },
+  {
+    "id": "R-a01cec87",
+    "repoUrl": "https://github.com/ManuelHuber-Github/Agricultural-SandboxNL.git",
+    "commit": "5d1a33f5a5a45a08c22a0b9486f9f6e9e7d38fee"
+  },
+  {
+    "id": "R-dfe13b36",
+    "repoUrl": "https://github.com/jnMetaCode/agency-agents-zh.git",
+    "commit": "e5a6c0a730878aaa871ec5b95859aec2c2728475"
+  },
+  {
+    "id": "R-be37c667",
+    "repoUrl": "https://github.com/GetBindu/Bindu.git",
+    "commit": "d4efe4816cbe48423e7e7fb707824a71344ca234"
+  },
+  {
+    "id": "R-15390881",
+    "repoUrl": "https://github.com/paternogbc/sensiPhy.git",
+    "commit": "e20b0003f9b9d8c98786afc6772f83f16f5d7c07"
+  },
+  {
+    "id": "R-3dd123ec",
+    "repoUrl": "https://github.com/JaWeilBaum/pyqtlet2.git",
+    "commit": "0e9fdd819abd24dfecfd3449dbf5002e7b626410"
+  },
+  {
+    "id": "R-300037ff",
+    "repoUrl": "https://github.com/kshishtovsky/fluint.git",
+    "commit": "1db52e8a184aab204529b926f33cd820037d0fe9"
+  }
+]
