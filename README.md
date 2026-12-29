@@ -3,9 +3,10 @@
 <a href="https://paladini.io/harness-score/guide/maturity-model#l4-%C2%B7-self-correcting" title="Harness Score — AI coding harness maturity"><img alt="Harness Score L4 (Self-correcting): measures AI-assisted development harness maturity with harness-score" src="https://paladini.github.io/harness-score/maturity/badge-l4.svg" height="20"></a>
 **A reproducible study of AI-harness maturity across notable public
 repositories** — scored deterministically with
-[harness-score](https://github.com/paladini/harness-score), checked against
-a blind human read of the same repos, and used to find what harness-score's
-maturity model still gets wrong.
+[harness-score](https://github.com/paladini/harness-score), and used to find
+what harness-score's maturity model still gets wrong. A blind human rating
+study is designed ([protocol](METHODOLOGY.md#blind-human-rating-q1-protocol))
+but has not run: no human ratings exist yet.
 
 > **Status: Phase 1H complete; corpus rescored on 2026-12-25 with harness-score@1.22.0** (the first full run, on 2026-12-09, used 1.12.5; the raw per-repo reports under `corpus/` and `results/` are still that run, and the 1.22.0 results are in `analysis/state-of-harness/rescore-1.22.0.json`). The manifest contains 6,002 pinned repositories. The 1.22.0 rescore scored 5,954 of them; 24 pinned commits are no longer served and 1 repository is refused as an incomplete verdict. The 1.12.5 run had 5,979 complete scores, with 23 recorded as unavailable or unable to produce a complete verdict. Every published score is backed by the pinned commit and a verified report hash. The Phase 1H cohort added 500 repositories selected from bounded GitHub code searches for AI coding-agent and IDE instruction files. Popularity and the zero-star sample are selection metadata, not score inputs. See [issue #20](https://github.com/paladini/harness-maturity-analysis/issues/20) for the selection evidence and delivery, and the [v1.12.5 release](https://github.com/paladini/harness-score/releases/tag/v1.12.5) for scanner changes.
 
