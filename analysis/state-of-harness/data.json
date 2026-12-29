@@ -1,0 +1,1607 @@
+{
+  "scanner": "harness-score@1.12.5",
+  "runDate": "2026-12-09",
+  "manifestEntries": 6002,
+  "scored": 5979,
+  "unscored": 23,
+  "levelOverall": {
+    "n": 5979,
+    "counts": [4074, 1481, 107, 261, 56],
+    "pct": [68.1, 24.8, 1.8, 4.4, 0.9]
+  },
+  "byCohort": {
+    "Curated early phases (AI labs, exemplars, showcases)": {
+      "n": 1601,
+      "counts": [1234, 266, 7, 83, 11],
+      "pct": [77.1, 16.6, 0.4, 5.2, 0.7],
+      "medianPercent": 30,
+      "hasContextFile": 21.4,
+      "hasHooks": 1.9,
+      "hasSkills": 10,
+      "hasGateHook": 0.7,
+      "ciRunsTests": 44,
+      "anyHarness": 22.5
+    },
+    "GitHub top software (by stars)": {
+      "n": 999,
+      "counts": [627, 272, 19, 67, 14],
+      "pct": [62.8, 27.2, 1.9, 6.7, 1.4],
+      "medianPercent": 43,
+      "hasContextFile": 34.7,
+      "hasHooks": 4.3,
+      "hasSkills": 16,
+      "hasGateHook": 1.8,
+      "ciRunsTests": 65.7,
+      "anyHarness": 35.2
+    },
+    "Small topical cohorts (AI, media, crypto)": {
+      "n": 79,
+      "counts": [48, 26, 0, 4, 1],
+      "pct": [60.8, 32.9, 0, 5.1, 1.3],
+      "medianPercent": 47,
+      "hasContextFile": 41.8,
+      "hasHooks": 3.8,
+      "hasSkills": 15.2,
+      "hasGateHook": 1.3,
+      "ciRunsTests": 72.2,
+      "anyHarness": 36.7
+    },
+    "Agent ecosystem (by stars)": {
+      "n": 499,
+      "counts": [202, 226, 15, 43, 13],
+      "pct": [40.5, 45.3, 3, 8.6, 2.6],
+      "medianPercent": 51,
+      "hasContextFile": 57.3,
+      "hasHooks": 7,
+      "hasSkills": 27.5,
+      "hasGateHook": 3.8,
+      "ciRunsTests": 70.5,
+      "anyHarness": 61.7
+    },
+    "Has an AI instruction file (selected on it)": {
+      "n": 488,
+      "counts": [15, 399, 42, 22, 10],
+      "pct": [3.1, 81.8, 8.6, 4.5, 2],
+      "medianPercent": 49,
+      "hasContextFile": 98.8,
+      "hasHooks": 7.8,
+      "hasSkills": 22.5,
+      "hasGateHook": 5.1,
+      "ciRunsTests": 48.4,
+      "anyHarness": 84
+    },
+    "Developer infrastructure (by stars)": {
+      "n": 815,
+      "counts": [628, 140, 13, 29, 5],
+      "pct": [77.1, 17.2, 1.6, 3.6, 0.6],
+      "medianPercent": 40,
+      "hasContextFile": 22.1,
+      "hasHooks": 2.2,
+      "hasSkills": 9.4,
+      "hasGateHook": 1,
+      "ciRunsTests": 67.2,
+      "anyHarness": 23.3
+    },
+    "Video-game AI (by stars)": {
+      "n": 498,
+      "counts": [413, 71, 8, 4, 2],
+      "pct": [82.9, 14.3, 1.6, 0.8, 0.4],
+      "medianPercent": 21,
+      "hasContextFile": 17.9,
+      "hasHooks": 2.4,
+      "hasSkills": 6.8,
+      "hasGateHook": 1.8,
+      "ciRunsTests": 19.3,
+      "anyHarness": 18.9
+    },
+    "Geospatial & mapping (by stars)": {
+      "n": 1000,
+      "counts": [907, 81, 3, 9, 0],
+      "pct": [90.7, 8.1, 0.3, 0.9, 0],
+      "medianPercent": 28,
+      "hasContextFile": 8.9,
+      "hasHooks": 0.4,
+      "hasSkills": 2.2,
+      "hasGateHook": 0.4,
+      "ciRunsTests": 34.7,
+      "anyHarness": 8.1
+    }
+  },
+  "checks": [
+    {
+      "id": "CTX-01",
+      "title": "Agent context file present (AGENTS.md)",
+      "dimension": "context",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 1848,
+        "pct": 30.9
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 347,
+        "pct": 34.7
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 482,
+        "pct": 98.8
+      }
+    },
+    {
+      "id": "CTX-02",
+      "title": "Agent context file is substantive",
+      "dimension": "context",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 1660,
+        "pct": 27.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 313,
+        "pct": 31.3
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 458,
+        "pct": 93.9
+      }
+    },
+    {
+      "id": "CTX-03",
+      "title": "Scoped rules in use",
+      "dimension": "context",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 940,
+        "pct": 15.7
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 205,
+        "pct": 20.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 214,
+        "pct": 43.9
+      }
+    },
+    {
+      "id": "CTX-04",
+      "title": "Rules have valid frontmatter",
+      "dimension": "context",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 882,
+        "pct": 14.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 192,
+        "pct": 19.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 193,
+        "pct": 39.5
+      }
+    },
+    {
+      "id": "CTX-05",
+      "title": "Rules are scoped, not all always-on",
+      "dimension": "context",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 927,
+        "pct": 15.5
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 205,
+        "pct": 20.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 207,
+        "pct": 42.4
+      }
+    },
+    {
+      "id": "CTX-06",
+      "title": "No bloated rules (≤500 lines each)",
+      "dimension": "context",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 836,
+        "pct": 14
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 181,
+        "pct": 18.1
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 192,
+        "pct": 39.3
+      }
+    },
+    {
+      "id": "CTX-07",
+      "title": "README present",
+      "dimension": "context",
+      "points": 1,
+      "all": {
+        "applicable": 5979,
+        "passed": 5789,
+        "pct": 96.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 995,
+        "pct": 99.6
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 477,
+        "pct": 97.7
+      }
+    },
+    {
+      "id": "CTX-08",
+      "title": "No legacy .cursorrules file",
+      "dimension": "context",
+      "points": 1,
+      "all": {
+        "applicable": 5979,
+        "passed": 5970,
+        "pct": 99.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 996,
+        "pct": 99.7
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 487,
+        "pct": 99.8
+      }
+    },
+    {
+      "id": "SKL-01",
+      "title": "At least one agent skill defined",
+      "dimension": "skills",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 712,
+        "pct": 11.9
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 160,
+        "pct": 16
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 110,
+        "pct": 22.5
+      }
+    },
+    {
+      "id": "SKL-02",
+      "title": "Skills declare name and description",
+      "dimension": "skills",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 673,
+        "pct": 11.3
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 154,
+        "pct": 15.4
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 105,
+        "pct": 21.5
+      }
+    },
+    {
+      "id": "SKL-03",
+      "title": "Explicit workflows/commands defined",
+      "dimension": "skills",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 235,
+        "pct": 3.9
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 45,
+        "pct": 4.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 64,
+        "pct": 13.1
+      }
+    },
+    {
+      "id": "SKL-04",
+      "title": "Skill descriptions are trigger-worthy",
+      "dimension": "skills",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 663,
+        "pct": 11.1
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 149,
+        "pct": 14.9
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 101,
+        "pct": 20.7
+      }
+    },
+    {
+      "id": "AGT-01",
+      "title": "Custom subagent defined",
+      "dimension": "skills",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 160,
+        "pct": 2.7
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 25,
+        "pct": 2.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 52,
+        "pct": 10.7
+      }
+    },
+    {
+      "id": "AGT-02",
+      "title": "Subagents declare name and description",
+      "dimension": "skills",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 140,
+        "pct": 2.3
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 22,
+        "pct": 2.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 41,
+        "pct": 8.4
+      }
+    },
+    {
+      "id": "HKS-01",
+      "title": "Hooks configuration present and valid JSON",
+      "dimension": "hooks",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 183,
+        "pct": 3.1
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 43,
+        "pct": 4.3
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 38,
+        "pct": 7.8
+      }
+    },
+    {
+      "id": "HKS-02",
+      "title": "Hook events and handlers are structurally valid",
+      "dimension": "hooks",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 175,
+        "pct": 2.9
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 42,
+        "pct": 4.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 37,
+        "pct": 7.6
+      }
+    },
+    {
+      "id": "HKS-03",
+      "title": "Gate hook guards risky operations",
+      "dimension": "hooks",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 96,
+        "pct": 1.6
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 18,
+        "pct": 1.8
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 25,
+        "pct": 5.1
+      }
+    },
+    {
+      "id": "HKS-04",
+      "title": "Feedback hook observes agent output",
+      "dimension": "hooks",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 110,
+        "pct": 1.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 26,
+        "pct": 2.6
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 21,
+        "pct": 4.3
+      }
+    },
+    {
+      "id": "HKS-05",
+      "title": "Hook scripts exist in the repository",
+      "dimension": "hooks",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 121,
+        "pct": 2
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 32,
+        "pct": 3.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 27,
+        "pct": 5.5
+      }
+    },
+    {
+      "id": "SNS-01",
+      "title": "Test runner configured",
+      "dimension": "sensors",
+      "points": 6,
+      "all": {
+        "applicable": 5979,
+        "passed": 2967,
+        "pct": 49.6
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 624,
+        "pct": 62.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 261,
+        "pct": 53.5
+      }
+    },
+    {
+      "id": "SNS-02",
+      "title": "Linter configured",
+      "dimension": "sensors",
+      "points": 5,
+      "all": {
+        "applicable": 5979,
+        "passed": 2354,
+        "pct": 39.4
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 514,
+        "pct": 51.5
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 192,
+        "pct": 39.3
+      }
+    },
+    {
+      "id": "SNS-03",
+      "title": "Type checking in place",
+      "dimension": "sensors",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 2979,
+        "pct": 49.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 627,
+        "pct": 62.8
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 279,
+        "pct": 57.2
+      }
+    },
+    {
+      "id": "SNS-04",
+      "title": "Formatter configured",
+      "dimension": "sensors",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 2301,
+        "pct": 38.5
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 509,
+        "pct": 51
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 189,
+        "pct": 38.7
+      }
+    },
+    {
+      "id": "SNS-05",
+      "title": "Test files actually exist",
+      "dimension": "sensors",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 4289,
+        "pct": 71.7
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 820,
+        "pct": 82.1
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 363,
+        "pct": 74.4
+      }
+    },
+    {
+      "id": "CI-01",
+      "title": "CI pipeline configured",
+      "dimension": "ci",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 4086,
+        "pct": 68.3
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 873,
+        "pct": 87.4
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 344,
+        "pct": 70.5
+      }
+    },
+    {
+      "id": "CI-02",
+      "title": "CI runs the test suite",
+      "dimension": "ci",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 2996,
+        "pct": 50.1
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 656,
+        "pct": 65.7
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 236,
+        "pct": 48.4
+      }
+    },
+    {
+      "id": "CI-03",
+      "title": "CI runs lint / type checks",
+      "dimension": "ci",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 2225,
+        "pct": 37.2
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 527,
+        "pct": 52.8
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 178,
+        "pct": 36.5
+      }
+    },
+    {
+      "id": "CI-04",
+      "title": "Pre-commit checks installed",
+      "dimension": "ci",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 1188,
+        "pct": 19.9
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 274,
+        "pct": 27.4
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 97,
+        "pct": 19.9
+      }
+    },
+    {
+      "id": "HYG-01",
+      "title": ".gitignore present",
+      "dimension": "hygiene",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 5488,
+        "pct": 91.8
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 971,
+        "pct": 97.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 474,
+        "pct": 97.1
+      }
+    },
+    {
+      "id": "HYG-02",
+      "title": ".gitignore covers environment files",
+      "dimension": "hygiene",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 2332,
+        "pct": 39
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 317,
+        "pct": 31.7
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 280,
+        "pct": 57.4
+      }
+    },
+    {
+      "id": "HYG-03",
+      "title": "No unprotected .env files in the tree",
+      "dimension": "hygiene",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 5630,
+        "pct": 94.2
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 895,
+        "pct": 89.6
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 470,
+        "pct": 96.3
+      }
+    },
+    {
+      "id": "HYG-04",
+      "title": "MCP configuration free of credentials",
+      "dimension": "hygiene",
+      "points": 4,
+      "all": {
+        "applicable": 5979,
+        "passed": 5978,
+        "pct": 100
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 999,
+        "pct": 100
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 488,
+        "pct": 100
+      }
+    },
+    {
+      "id": "HYG-05",
+      "title": "License present",
+      "dimension": "hygiene",
+      "points": 2,
+      "all": {
+        "applicable": 5972,
+        "passed": 5115,
+        "pct": 85.6
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 921,
+        "pct": 92.2
+      },
+      "aiInstructionCohort": {
+        "applicable": 484,
+        "passed": 375,
+        "pct": 77.5
+      }
+    },
+    {
+      "id": "HYG-06",
+      "title": "No credential signatures in harness files",
+      "dimension": "hygiene",
+      "points": 2,
+      "all": {
+        "applicable": 5979,
+        "passed": 5957,
+        "pct": 99.6
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 995,
+        "pct": 99.6
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 486,
+        "pct": 99.6
+      }
+    },
+    {
+      "id": "HYG-07",
+      "title": "Dependency lockfile committed",
+      "dimension": "hygiene",
+      "points": 3,
+      "all": {
+        "applicable": 5979,
+        "passed": 5144,
+        "pct": 86
+      },
+      "topSoftware": {
+        "applicable": 999,
+        "passed": 889,
+        "pct": 89
+      },
+      "aiInstructionCohort": {
+        "applicable": 488,
+        "passed": 442,
+        "pct": 90.6
+      }
+    },
+    {
+      "id": "HYG-08",
+      "title": "MCP config uses env interpolation for credentials",
+      "dimension": "hygiene",
+      "points": 3,
+      "all": {
+        "applicable": 256,
+        "passed": 242,
+        "pct": 94.5
+      },
+      "topSoftware": {
+        "applicable": 47,
+        "passed": 44,
+        "pct": 93.6
+      },
+      "aiInstructionCohort": {
+        "applicable": 41,
+        "passed": 38,
+        "pct": 92.7
+      }
+    }
+  ],
+  "separators": [
+    {
+      "id": "CTX-03",
+      "title": "Scoped rules in use",
+      "lowPct": 9.3,
+      "highPct": 100,
+      "gap": 90.7
+    },
+    {
+      "id": "CTX-05",
+      "title": "Rules are scoped, not all always-on",
+      "lowPct": 9.2,
+      "highPct": 99.4,
+      "gap": 90.2
+    },
+    {
+      "id": "SKL-01",
+      "title": "At least one agent skill defined",
+      "lowPct": 5.9,
+      "highPct": 93.1,
+      "gap": 87.2
+    },
+    {
+      "id": "CTX-04",
+      "title": "Rules have valid frontmatter",
+      "lowPct": 8.9,
+      "highPct": 93.4,
+      "gap": 84.5
+    },
+    {
+      "id": "SKL-02",
+      "title": "Skills declare name and description",
+      "lowPct": 5.5,
+      "highPct": 88.3,
+      "gap": 82.8
+    },
+    {
+      "id": "SKL-04",
+      "title": "Skill descriptions are trigger-worthy",
+      "lowPct": 5.5,
+      "highPct": 86.4,
+      "gap": 80.9
+    },
+    {
+      "id": "CTX-06",
+      "title": "No bloated rules (≤500 lines each)",
+      "lowPct": 8.6,
+      "highPct": 83.6,
+      "gap": 75
+    },
+    {
+      "id": "CTX-01",
+      "title": "Agent context file present (AGENTS.md)",
+      "lowPct": 26.3,
+      "highPct": 92.1,
+      "gap": 65.8
+    },
+    {
+      "id": "CTX-02",
+      "title": "Agent context file is substantive",
+      "lowPct": 23.4,
+      "highPct": 86.1,
+      "gap": 62.7
+    },
+    {
+      "id": "CI-03",
+      "title": "CI runs lint / type checks",
+      "lowPct": 34.3,
+      "highPct": 90.2,
+      "gap": 55.9
+    },
+    {
+      "id": "SNS-01",
+      "title": "Test runner configured",
+      "lowPct": 47.2,
+      "highPct": 98.4,
+      "gap": 51.2
+    },
+    {
+      "id": "SNS-03",
+      "title": "Type checking in place",
+      "lowPct": 47.3,
+      "highPct": 97.8,
+      "gap": 50.5
+    },
+    {
+      "id": "SNS-02",
+      "title": "Linter configured",
+      "lowPct": 37,
+      "highPct": 85.8,
+      "gap": 48.8
+    },
+    {
+      "id": "CI-02",
+      "title": "CI runs the test suite",
+      "lowPct": 47.7,
+      "highPct": 95.9,
+      "gap": 48.2
+    },
+    {
+      "id": "SNS-04",
+      "title": "Formatter configured",
+      "lowPct": 36.6,
+      "highPct": 79.2,
+      "gap": 42.6
+    },
+    {
+      "id": "CI-04",
+      "title": "Pre-commit checks installed",
+      "lowPct": 17.9,
+      "highPct": 55.8,
+      "gap": 37.9
+    },
+    {
+      "id": "CI-01",
+      "title": "CI pipeline configured",
+      "lowPct": 66.4,
+      "highPct": 100,
+      "gap": 33.6
+    },
+    {
+      "id": "HYG-02",
+      "title": ".gitignore covers environment files",
+      "lowPct": 37,
+      "highPct": 68.8,
+      "gap": 31.8
+    },
+    {
+      "id": "SNS-05",
+      "title": "Test files actually exist",
+      "lowPct": 70,
+      "highPct": 100,
+      "gap": 30
+    },
+    {
+      "id": "HKS-01",
+      "title": "Hooks configuration present and valid JSON",
+      "lowPct": 1,
+      "highPct": 29.7,
+      "gap": 28.7
+    },
+    {
+      "id": "HKS-02",
+      "title": "Hook events and handlers are structurally valid",
+      "lowPct": 1,
+      "highPct": 28.1,
+      "gap": 27.1
+    },
+    {
+      "id": "SKL-03",
+      "title": "Explicit workflows/commands defined",
+      "lowPct": 2.1,
+      "highPct": 26.2,
+      "gap": 24.1
+    },
+    {
+      "id": "HKS-05",
+      "title": "Hook scripts exist in the repository",
+      "lowPct": 0.7,
+      "highPct": 18.9,
+      "gap": 18.2
+    },
+    {
+      "id": "AGT-01",
+      "title": "Custom subagent defined",
+      "lowPct": 1.3,
+      "highPct": 19.2,
+      "gap": 17.9
+    },
+    {
+      "id": "HKS-04",
+      "title": "Feedback hook observes agent output",
+      "lowPct": 0.6,
+      "highPct": 17.7,
+      "gap": 17.1
+    },
+    {
+      "id": "HKS-03",
+      "title": "Gate hook guards risky operations",
+      "lowPct": 0.4,
+      "highPct": 17.4,
+      "gap": 17
+    },
+    {
+      "id": "AGT-02",
+      "title": "Subagents declare name and description",
+      "lowPct": 1.1,
+      "highPct": 17.4,
+      "gap": 16.3
+    },
+    {
+      "id": "HYG-05",
+      "title": "License present",
+      "lowPct": 85,
+      "highPct": 95.6,
+      "gap": 10.6
+    },
+    {
+      "id": "HYG-01",
+      "title": ".gitignore present",
+      "lowPct": 91.2,
+      "highPct": 99.7,
+      "gap": 8.5
+    },
+    {
+      "id": "HYG-07",
+      "title": "Dependency lockfile committed",
+      "lowPct": 85.5,
+      "highPct": 92.7,
+      "gap": 7.2
+    },
+    {
+      "id": "HYG-08",
+      "title": "MCP config uses env interpolation for credentials",
+      "lowPct": 92.8,
+      "highPct": 96.4,
+      "gap": 3.6
+    },
+    {
+      "id": "CTX-07",
+      "title": "README present",
+      "lowPct": 96.8,
+      "highPct": 98.1,
+      "gap": 1.3
+    },
+    {
+      "id": "CTX-08",
+      "title": "No legacy .cursorrules file",
+      "lowPct": 99.8,
+      "highPct": 100,
+      "gap": 0.2
+    },
+    {
+      "id": "HYG-04",
+      "title": "MCP configuration free of credentials",
+      "lowPct": 100,
+      "highPct": 100,
+      "gap": 0
+    },
+    {
+      "id": "HYG-06",
+      "title": "No credential signatures in harness files",
+      "lowPct": 99.7,
+      "highPct": 98.4,
+      "gap": -1.3
+    },
+    {
+      "id": "HYG-03",
+      "title": "No unprotected .env files in the tree",
+      "lowPct": 95,
+      "highPct": 79.2,
+      "gap": -15.8
+    }
+  ],
+  "separatorsN": {
+    "low": 5555,
+    "high": 317
+  },
+  "dimsByLevel": {
+    "L0": {
+      "n": 4074,
+      "context": 10,
+      "skills": 0,
+      "hooks": 0,
+      "sensors": 30,
+      "ci": 29,
+      "hygiene": 85
+    },
+    "L1": {
+      "n": 1481,
+      "context": 45,
+      "skills": 0,
+      "hooks": 0,
+      "sensors": 75,
+      "ci": 79,
+      "hygiene": 85
+    },
+    "L2": {
+      "n": 107,
+      "context": 95,
+      "skills": 53,
+      "hooks": 0,
+      "sensors": 30,
+      "ci": 50,
+      "hygiene": 87
+    },
+    "L3": {
+      "n": 261,
+      "context": 100,
+      "skills": 53,
+      "hooks": 0,
+      "sensors": 100,
+      "ci": 79,
+      "hygiene": 100
+    },
+    "L4": {
+      "n": 56,
+      "context": 100,
+      "skills": 71,
+      "hooks": 86,
+      "sensors": 100,
+      "ci": 100,
+      "hygiene": 100
+    }
+  },
+  "missing": [
+    {
+      "id": "HKS-03",
+      "title": "Gate hook guards risky operations",
+      "points": 4,
+      "failPct": 99.3,
+      "failing": 5621,
+      "applicable": 5662
+    },
+    {
+      "id": "HKS-04",
+      "title": "Feedback hook observes agent output",
+      "points": 2,
+      "failPct": 99,
+      "failing": 5608,
+      "applicable": 5662
+    },
+    {
+      "id": "HKS-05",
+      "title": "Hook scripts exist in the repository",
+      "points": 2,
+      "failPct": 98.9,
+      "failing": 5601,
+      "applicable": 5662
+    },
+    {
+      "id": "AGT-02",
+      "title": "Subagents declare name and description",
+      "points": 2,
+      "failPct": 98.5,
+      "failing": 5577,
+      "applicable": 5662
+    },
+    {
+      "id": "HKS-02",
+      "title": "Hook events and handlers are structurally valid",
+      "points": 2,
+      "failPct": 98.5,
+      "failing": 5576,
+      "applicable": 5662
+    },
+    {
+      "id": "HKS-01",
+      "title": "Hooks configuration present and valid JSON",
+      "points": 4,
+      "failPct": 98.4,
+      "failing": 5573,
+      "applicable": 5662
+    },
+    {
+      "id": "AGT-01",
+      "title": "Custom subagent defined",
+      "points": 3,
+      "failPct": 98.3,
+      "failing": 5563,
+      "applicable": 5662
+    },
+    {
+      "id": "SKL-03",
+      "title": "Explicit workflows/commands defined",
+      "points": 3,
+      "failPct": 97.3,
+      "failing": 5510,
+      "applicable": 5662
+    },
+    {
+      "id": "SKL-02",
+      "title": "Skills declare name and description",
+      "points": 3,
+      "failPct": 93.1,
+      "failing": 5269,
+      "applicable": 5662
+    },
+    {
+      "id": "SKL-04",
+      "title": "Skill descriptions are trigger-worthy",
+      "points": 2,
+      "failPct": 93.1,
+      "failing": 5273,
+      "applicable": 5662
+    },
+    {
+      "id": "SKL-01",
+      "title": "At least one agent skill defined",
+      "points": 4,
+      "failPct": 92.6,
+      "failing": 5245,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-06",
+      "title": "No bloated rules (≤500 lines each)",
+      "points": 2,
+      "failPct": 89.9,
+      "failing": 5091,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-04",
+      "title": "Rules have valid frontmatter",
+      "points": 3,
+      "failPct": 89.7,
+      "failing": 5076,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-05",
+      "title": "Rules are scoped, not all always-on",
+      "points": 2,
+      "failPct": 89.2,
+      "failing": 5050,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-03",
+      "title": "Scoped rules in use",
+      "points": 4,
+      "failPct": 89,
+      "failing": 5039,
+      "applicable": 5662
+    },
+    {
+      "id": "CI-04",
+      "title": "Pre-commit checks installed",
+      "points": 3,
+      "failPct": 82.1,
+      "failing": 4651,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-02",
+      "title": "Agent context file is substantive",
+      "points": 3,
+      "failPct": 75.5,
+      "failing": 4275,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-01",
+      "title": "Agent context file present (AGENTS.md)",
+      "points": 4,
+      "failPct": 72.5,
+      "failing": 4106,
+      "applicable": 5662
+    },
+    {
+      "id": "CI-03",
+      "title": "CI runs lint / type checks",
+      "points": 3,
+      "failPct": 65.8,
+      "failing": 3723,
+      "applicable": 5662
+    },
+    {
+      "id": "SNS-04",
+      "title": "Formatter configured",
+      "points": 3,
+      "failPct": 63.8,
+      "failing": 3612,
+      "applicable": 5662
+    },
+    {
+      "id": "SNS-02",
+      "title": "Linter configured",
+      "points": 5,
+      "failPct": 63.2,
+      "failing": 3580,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-02",
+      "title": ".gitignore covers environment files",
+      "points": 3,
+      "failPct": 62.7,
+      "failing": 3548,
+      "applicable": 5662
+    },
+    {
+      "id": "SNS-01",
+      "title": "Test runner configured",
+      "points": 6,
+      "failPct": 53.1,
+      "failing": 3007,
+      "applicable": 5662
+    },
+    {
+      "id": "SNS-03",
+      "title": "Type checking in place",
+      "points": 4,
+      "failPct": 52.9,
+      "failing": 2993,
+      "applicable": 5662
+    },
+    {
+      "id": "CI-02",
+      "title": "CI runs the test suite",
+      "points": 4,
+      "failPct": 52.5,
+      "failing": 2970,
+      "applicable": 5662
+    },
+    {
+      "id": "CI-01",
+      "title": "CI pipeline configured",
+      "points": 4,
+      "failPct": 33.4,
+      "failing": 1893,
+      "applicable": 5662
+    },
+    {
+      "id": "SNS-05",
+      "title": "Test files actually exist",
+      "points": 2,
+      "failPct": 29.8,
+      "failing": 1690,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-05",
+      "title": "License present",
+      "points": 2,
+      "failPct": 14.9,
+      "failing": 843,
+      "applicable": 5656
+    },
+    {
+      "id": "HYG-07",
+      "title": "Dependency lockfile committed",
+      "points": 3,
+      "failPct": 14.3,
+      "failing": 812,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-01",
+      "title": ".gitignore present",
+      "points": 2,
+      "failPct": 8.7,
+      "failing": 490,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-08",
+      "title": "MCP config uses env interpolation for credentials",
+      "points": 3,
+      "failPct": 6.4,
+      "failing": 11,
+      "applicable": 172
+    },
+    {
+      "id": "HYG-03",
+      "title": "No unprotected .env files in the tree",
+      "points": 4,
+      "failPct": 5,
+      "failing": 283,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-07",
+      "title": "README present",
+      "points": 1,
+      "failPct": 3.2,
+      "failing": 184,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-06",
+      "title": "No credential signatures in harness files",
+      "points": 2,
+      "failPct": 0.3,
+      "failing": 17,
+      "applicable": 5662
+    },
+    {
+      "id": "CTX-08",
+      "title": "No legacy .cursorrules file",
+      "points": 1,
+      "failPct": 0.2,
+      "failing": 9,
+      "applicable": 5662
+    },
+    {
+      "id": "HYG-04",
+      "title": "MCP configuration free of credentials",
+      "points": 4,
+      "failPct": 0,
+      "failing": 1,
+      "applicable": 5662
+    }
+  ],
+  "missingN": 5662,
+  "l0Gaps": [["context ≥ 40%", 4074]],
+  "l1Gaps": [["skills ≥ 30% or hooks ≥ 30%", 1233], ["context ≥ 60%", 984], ["hygiene ≥ 50%", 1]],
+  "starsSpearman": {
+    "pooledN": 3890,
+    "pooled": 0.438,
+    "byCohort": {
+      "GitHub top software (by stars)": {
+        "n": 999,
+        "rho": 0.145
+      },
+      "Small topical cohorts (AI, media, crypto)": {
+        "n": 79,
+        "rho": 0.564
+      },
+      "Agent ecosystem (by stars)": {
+        "n": 499,
+        "rho": 0.183
+      },
+      "Developer infrastructure (by stars)": {
+        "n": 815,
+        "rho": 0.174
+      },
+      "Video-game AI (by stars)": {
+        "n": 498,
+        "rho": 0.261
+      },
+      "Geospatial & mapping (by stars)": {
+        "n": 1000,
+        "rho": 0.132
+      }
+    }
+  },
+  "starTiers": [
+    {
+      "label": "< 1k",
+      "n": 1654,
+      "L0": 85.9,
+      "L2plus": 2.4,
+      "hasContextFile": 13.9,
+      "medianPercent": 28
+    },
+    {
+      "label": "1k–5k",
+      "n": 759,
+      "L0": 66.8,
+      "L2plus": 7.5,
+      "hasContextFile": 32.3,
+      "medianPercent": 43
+    },
+    {
+      "label": "5k–20k",
+      "n": 393,
+      "L0": 58.3,
+      "L2plus": 9.9,
+      "hasContextFile": 40.5,
+      "medianPercent": 48
+    },
+    {
+      "label": "20k+",
+      "n": 1084,
+      "L0": 61.7,
+      "L2plus": 10.5,
+      "hasContextFile": 36,
+      "medianPercent": 44
+    }
+  ],
+  "harnesses": [
+    {
+      "id": "claude-code",
+      "n": 1425,
+      "pct": 23.8
+    },
+    {
+      "id": "copilot",
+      "n": 861,
+      "pct": 14.4
+    },
+    {
+      "id": "codex",
+      "n": 676,
+      "pct": 11.3
+    },
+    {
+      "id": "devin",
+      "n": 673,
+      "pct": 11.3
+    },
+    {
+      "id": "opencode",
+      "n": 630,
+      "pct": 10.5
+    },
+    {
+      "id": "antigravity",
+      "n": 464,
+      "pct": 7.8
+    },
+    {
+      "id": "cline",
+      "n": 372,
+      "pct": 6.2
+    },
+    {
+      "id": "zed",
+      "n": 322,
+      "pct": 5.4
+    },
+    {
+      "id": "cursor",
+      "n": 203,
+      "pct": 3.4
+    },
+    {
+      "id": "windsurf",
+      "n": 26,
+      "pct": 0.4
+    },
+    {
+      "id": "continue",
+      "n": 5,
+      "pct": 0.1
+    }
+  ],
+  "noHarness": 4155,
+  "hooks": {
+    "withHooks": 183,
+    "pctAll": 3.1,
+    "ofThoseWithContextFile": 9.4,
+    "gateHookAmongHooks": 52.5,
+    "hookScriptsResolveAmongHooks": 66.1
+  },
+  "contextOnly": {
+    "n": 1197,
+    "pctOfContextFile": 64.8
+  },
+  "percentiles": {
+    "p10": 18,
+    "p25": 24,
+    "p50": 36,
+    "p75": 50,
+    "p90": 64,
+    "p99": 84
+  }
+}
